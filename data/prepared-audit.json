@@ -1,0 +1,45 @@
+{
+  "status": "pass",
+  "errors": [],
+  "summary": {
+    "prepared": {
+      "entries": 1167,
+      "unique_posts": 550,
+      "raw_questions": 8989,
+      "projects": 542,
+      "by_dataset": {
+        "agent": {
+          "entries": 372,
+          "questions": {
+            "theory": 2004,
+            "project": 1837
+          }
+        },
+        "backend": {
+          "entries": 402,
+          "questions": {
+            "theory": 2737,
+            "project": 915
+          }
+        },
+        "general": {
+          "entries": 393,
+          "questions": {
+            "theory": 1005,
+            "coding": 452,
+            "project": 39
+          }
+        }
+      },
+      "by_kind": {
+        "theory": 5746,
+        "project": 2791,
+        "coding": 452
+      },
+      "explicit_followups": 1008,
+      "issues": 0,
+      "batches": 28
+    }
+  },
+  "limits": "Structural/source-coverage checks only; semantic correctness requires model review."
+}
