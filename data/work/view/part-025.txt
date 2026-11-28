@@ -1,0 +1,452 @@
+# part-025.md  输入指纹 acec94aedacc
+格式：R编号 [类型] 原文（→ 追问 R编号 / 项目背景）
+
+
+== post 6a155597000000003601fea3 | backend | 美图 | 后端服务器开发 | 2026-05-26 | 2
+   标题: 美图后端服务器开发一面
+Rd68d6304b78c [theory #1] HashMap 底层原理以及 put 流程是什么？
+R48d234d40ae0 [theory #2] 怎么解决 HashMap 线程不安全问题？
+R31f94677ffce [theory #3] JMM 是什么？
+R82108cd1e422 [theory #4] 讲讲联合索引？
+R74e67c2fe750 [theory #5] 索引失效的原因有哪些？
+R5f70aa248b90 [theory #6] Spring 循环依赖怎么解决？
+Rf3e8546b1acf [theory #7] 三级缓存的底层原理是什么？
+R2286cfc0635a [theory #8] Redis 三大问题以及解决方案是什么？
+R60e41b3490d7 [theory #9] 消息队列消息消费失败怎么处理？
+
+== post 69fc9160000000003701c31c | backend | 阿里数字国际 | AI应用开发 | 2026-05-07 | 2
+   标题: 阿里数字国际ai应用开发一面(凉经)
+R591c191a825f [theory #1] MySQL 中的索引结构是什么？
+R71fdc8cd58cd [theory #2] 为什么用 B+ 树？
+   [项目] 数据同步项目（backend:69fc9160000000003701c31c:project:0）
+   背景: 面试以项目拷打为主，围绕数据同步的全量与增量链路展开。
+R845a780276d3 [project #1] 数据同步流程的难点是什么？
+R2c1e94e2883c [project #2] 增量消息是怎么获取的？
+Rd6779a6659cd [project #3] 增量消息同步失败会是什么原因？  追问← R2c1e94e2883c
+R5cb9ea3154fa [project #4] 全量同步流程是怎么做的？
+R9d83582c9c16 [project #5] 如果 MySQL 中数据有万亿级，全量同步会出现什么问题？  追问← R5cb9ea3154fa
+R0b81f7200133 [project #6] 整个流程会出现什么问题？如何解决？
+R4bf11d51b137 [theory #1] 设计模式了解哪些？
+
+== post 6aad623d000000002a02e37b | backend | 虾皮 | 服务端研发 | 2026-09-19 | 2
+   标题: 秋招虾皮一面
+Rcf4a17a63936 [theory #1] 说说 Redis 的持久化机制有哪些？
+R1f5177f35ee3 [theory #2] 你提到了 RDB 文件，都知道有哪些命令吗？
+R5a2f3f3b25cf [theory #3] Redis 的三大问题是什么？分别有什么解决方案？
+R411207a0cad8 [theory #4] Redis 的 ZSet 底层数据结构是什么？结合底层数据结构讲讲是怎么做的？
+R02d44bf07822 [theory #5] MySQL 的 InnoDB 引擎了解吗？底层是什么数据结构？
+R43abc7f6b0ed [theory #6] MySQL 之前还有过什么引擎？它们有什么区别？
+R0bbebee51350 [theory #7] MySQL 有哪些锁？分别在什么场景下会出现？
+R5f1f862193cd [theory #8] 线上出现了慢查询，你的排查思路是什么？
+Rdcfd67158471 [theory #9] 线程池用过吗？讲讲线程池。
+Rcd5cbfcd12ce [theory #10] 你提到非核心线程会被销毁，那核心线程会吗？
+R5996c19c19fc [theory #11] 场景题：有两条 update 语句，where 条件都是 id 和 status，其中 id 是主键、status 是普通索引，什么情况下会出现死锁？
+R8be3c649d6fc [coding #1] 手撕：LeetCode 32 最长有效括号
+
+== post 6ad32445000000001403b346 | backend | 拼多多 | 服务端研发工程师 | 2026-10-17 | 2
+   标题: 拼多多服务端研发工程师一面面经
+R3514417e353a [theory #1] Java 中线程有哪些状态？
+R900975624163 [theory #2] Java 中线程状态和操作系统的线程状态如何映射？
+R03565cbe493e [theory #3] 线程池的核心参数有哪些？
+R6f6aa0b6bd39 [theory #4] 泛型是什么？泛型擦除是什么？在哪个阶段完成的？
+Rf1c8b4d9bb7a [theory #5] Java 的动态绑定机制是什么？
+Rb46c9148ee93 [theory #6] Redis 和 MySQL 单实例的并发数量级分别是多少？
+Rc817cb4676cd [theory #7] MySQL 中常见的存储引擎是什么？有哪些特点？
+R682eb3b4ba31 [theory #8] MySQL 的默认事务隔离级别是什么？
+R020f476e9532 [theory #9] 可重复读是什么？底层如何实现的？
+R4cc2126eea8d [theory #1] 2GB 内存，有 100 个 100MB 的字符串，如何完成这 100 个字符串的去重处理？
+Rddc1b19623eb [coding #1] 手撕 HashMap，实现基础的 put()、get()、remove()
+
+== post 69c73aa7000000002103b5b5 | backend | 美团 | 后端开发 | 2026-03-28 | 2
+   标题: 美团27届暑期实习后端开发一面
+   [项目] 个人项目（Redis 缓存 + Lua 脚本）（backend:69c73aa7000000002103b5b5:project:0）
+   背景: 未提供
+Ra8b7e2e6a5cd [project #1] Lua 脚本在项目中怎么用的？解决什么问题？
+Rc57bfea25fba [project #2] 有没有做高并发压测？怎么验证系统效果？
+Rd376701107e9 [project #3] 在压测过程中，如何观测系统表现的？  追问← Rc57bfea25fba
+Rcd9e15a8db22 [project #4] 缓存命中率怎么监测的？
+R9b316ac024ff [project #5] 如果要改数据，用什么机制去改？初始化缓存的状态、写入的初始动作是什么？缓存如何加载，是启动时加载还是动态加载？
+R87193f200b87 [project #6] 缓存数据更新怎么做的？  追问← R9b316ac024ff
+Rfa663e31c53b [project #7] 为什么不用「先删缓存再更新数据库」？  追问← R87193f200b87
+R55c623ad6274 [project #8] 这个机制有必要服务启动时就加载吗？懒加载机制需要启动时加载吗？  追问← R9b316ac024ff
+R69a564a85c60 [project #9] 项目中缓存的是什么数据？为什么适合缓存？
+Ra6bb18941326 [theory #1] 动态规划的实际应用场景有哪些？
+Rcb6ddeef491d [theory #2] 访问电商平台站点建立连接时，建立的是什么连接？为什么？
+R6e19b0e70c4f [coding #1] 算法：LC72. 编辑距离（mid，动态规划）。
+
+== post 69b907230000000022000274 | backend | 京东健康 | 后端开发 | 2026-03-17 | 2
+   标题: 京东健康JDY后端开发实习三面
+   [项目] 简历项目（backend:69b907230000000022000274:project:0）
+   背景: 未提供
+Rf5160fb8da1f [project #1] 讲一下自己对这些项目进行优化的点。
+Rec7f6210597a [project #2] 项目的高并发有进行压测吗？  追问← Rf5160fb8da1f
+
+== post 69b2646b000000001d0263b6 | backend | 京东健康 | 后端开发 | 2026-03-12 | 2
+   标题: 京东健康JDY后端开发实习二面
+   [项目] 简历项目（backend:69b2646b000000001d0263b6:project:0）
+   背景: 未提供
+Rfcaeb7202bed [project #1] 密码的加密存储用的什么方案？可能有哪些问题？有没有了解更优的方案？
+Rb3fdce86e991 [project #2] 公共字段的填充为什么要引入 AOP？怎么实现的？有什么作用？
+Rb749420f9f96 [project #3] Redis 具体是怎么缓存数据的（数据类型、存储的内容等）？
+R3d640760cfc1 [project #4] 怎么保证 MySQL 和 Redis 的数据一致性？  追问← Rb749420f9f96
+R06478ccbd55e [project #5] 有没有了解更好的方案保证数据一致性？  追问← R3d640760cfc1
+
+== post 698456a600000000220385b4 | backend | 百度 | 后台开发 | 2026-02-05 | 2
+   标题: 百度国际化后台开发日常实习二面
+R166355ad4f89 [theory #1] MySQL 的主从复制过程是什么？是同步的吗？
+R474931b573a9 [theory #2] 查询数据库时，针对主从同步的延迟问题，如何从业务层设计优化？
+Rce3ed96483ea [theory #3] 大数据量的分页查询会出现什么问题？怎么解决？
+R6c99e93a0e25 [theory #4] Redis 的分布式锁如何实现？SETNX 的 value 可以随便传吗？有什么要求？
+R9c54119512e3 [theory #5] 如果使用 SETNX 实现的锁在业务还没处理完就到达 TTL，怎么办？
+R2c6faa6b2533 [theory #6] 使用 HTTP 设计接口时，针对可能出现的请求丢失问题，怎么从业务层设计优化（从状态性、幂等性、限流等角度）？
+   [项目] 秒杀项目（backend:698456a600000000220385b4:project:0）
+   背景: 未提供
+Rfd03e959a358 [project #1] 项目如何实现防止超卖的？为什么用 Redis 和 Lua 脚本，而不用锁实现？
+Rb48d159093ba [project #2] 异步秒杀如何实现的？  追问← Rfd03e959a358
+R37fa81a6dbe4 [project #3] 项目如何保障数据库和缓存的一致性？
+Ra77a56a88b31 [project #4] 如果消息队列发送消息失败，怎么处理？有没有脏数据存留，怎么处理？  追问← Rb48d159093ba
+R487acab649a1 [project #5] 项目怎么解决缓存击穿问题的？
+R9cd951ab4c67 [project #6] 为什么使用逻辑过期方案，而不用互斥锁？  追问← R487acab649a1
+Rd4700d526e03 [theory #1] 使用 TCP 传输数据时丢包怎么办？
+R29de2434931f [coding #1] 算法：LC146. LRU 缓存（mid）。
+
+== post 6982c5d10000000021031556 | backend | 百度 | 后台开发 | 2026-02-04 | 2
+   标题: 百度国际化后台开发日常实习一面
+Rf9215b683473 [theory #1] MySQL 的事务是什么？有哪些特性？
+Rb3b572e4d860 [theory #2] MySQL 的原子性底层如何实现？
+Rf1890babb6cb [theory #3] 讲一下 MySQL 的 MVCC 机制的实现原理。
+R8bed9ec5af8b [theory #4] MySQL 的覆盖索引、前缀索引、索引下推分别是什么？
+R54147059c3af [theory #5] 如何定位和优化慢 SQL 语句？
+Rf275e8fd2b8f [theory #6] 使用 explain 分析慢 SQL 语句时，哪些字段比较重要？
+R417c32c8424a [theory #7] MySQL 的主从复制的数据同步流程是怎样的？
+Rd5996794834d [theory #8] 介绍下 Redis 的常用数据类型。
+R5b1ff716a0f4 [theory #9] SQL 题：表 t 有主键 id，值为 1、3、5、10、15、20。事务 A 执行 SELECT * FROM t WHERE id = 7 FOR UPDATE；事务 B 执行 INSERT INTO t VALUES (6, ...)、INSERT INTO t VALUES (8, ...)、INSERT INTO t VALUES (11, ...)。这两个事务同时执行，说明它们的执行流程，失败还是成功？
+R2cfcc1fabafe [theory #10] 如何使用 Kafka 解决消息丢失问题？
+R5ab778e735c6 [theory #11] 如何使用 Kafka 解决消息的重复消费问题？
+Rcd2daae7d534 [theory #12] Kafka 发送消息时，如果因为网络问题出现消息丢失，如何解决？
+   [项目] 简历项目（backend:6982c5d10000000021031556:project:0）
+   背景: 未提供
+R33b18f6a19de [project #1] 讲一下你项目中如何解决缓存穿透、缓存击穿和缓存一致性问题？
+R002c7b62df50 [theory #1] 从浏览器输入百度的网址访问网页的网络过程是怎样的？
+R0218ee5e7201 [theory #2] HTTP 和 HTTPS 的区别是什么？
+R69dff7b321ab [coding #1] 算法：LC3. 无重复字符的最长子串（mid，ACM 模式）。
+
+== post 6ae009050000000015022dba | backend | 字节跳动 | 全栈开发 | 2026-10-27 | 2
+   标题: 字节日常实习全栈开发一面
+R5bd602a2b457 [theory #1] 你用到了锁。Java 或操作系统中有哪些类型的锁？
+R67436ea07242 [theory #2] 什么是可重入锁？
+Rf16238407b15 [theory #3] 你理解信号量是怎么实现或工作的？
+R0a4f2ed5c970 [theory #4] 用 Java 写一个 Hello World，点击运行后在终端输出，中间经历了哪些阶段？
+R9e321a13be75 [theory #5] 说一下队列有容量上限、满时需要等待的实现思路。
+R25e854020c2f [theory #6] 假如不设置队列容量上限，你会怎么做？
+   [项目] 生活服务平台（backend:6ae009050000000015022dba:project:0）
+   背景: 未提供
+R5fa16654c7f5 [project #1] 做这个项目时，你是怎么考虑整体方案的？可以分成哪些技术部分，每一部分要解决什么问题？
+R85f2d499d180 [coding #1] 现场写一个生产者—消费者模型，大致实现它的代码。
+R2e0a6c792cb9 [coding #2] 现在只发送了两个数据，改成无限循环生产和消费，队列最大容量为 10，应该怎么实现？
+
+== post 6ad1e82f000000000b005eb4 | backend | 阿里巴巴 | AI 应用开发 | 2026-10-16 | 2
+   标题: 阿里ai应用开发一面
+R3bedd38f6ff3 [theory #1] 业务频次管理，例如同一用户 5 分钟领两次券，与技术限流，例如 5 秒窗口内控制 300 QPS，在设计侧重点上有什么不同？
+Rf45642367c1c [theory #2] 这件事放在 Lua 脚本里做，还是在应用代码里做更合适？你的判断依据是什么？
+R6553a91f15f6 [theory #3] 你认为 Lua 能保证操作原子性。从底层原理上，为什么它能做到，而应用代码不加锁就做不到？
+R77c3498fd868 [theory #4] 那在 Lua 脚本里就不会出现这个问题吗？
+R81b984bd7482 [theory #5] 从 Redis 底层设计看，多次写入时，究竟怎么保证这些写入操作的原子性？
+   [项目] 滑动窗口限流方案（本地学习项目）（backend:6ad1e82f000000000b005eb4:project:0）
+   背景: 本地学习项目：基于 Redis 的滑动窗口限流方案，使用 ZSet 存储、以 Lua 脚本与 Redis 交互。
+R415d4da7471a [project #1] 如果将这版滑动窗口方案放到线上生产环境，会有什么风险或隐患？
+R34c9db38c38d [project #2] 回到高并发限流场景，这个方案本身有哪些设计不足、风险或性能瓶颈？
+R2c72909827c7 [project #3] 当时为什么选择 Lua 脚本操作 Redis？
+
+== post 6adff4e5000000002203021f | backend | 快手 | 后端影像开发 | 2026-10-27 | 2
+   标题: 9.21 日常实习 快手  后端影像开发一面
+Rea47c5c94a7f [theory #1] 让你设计一个点赞收藏模块，你的设计思路是什么？
+Rd87cafd9e937 [theory #2] 用户从前端进来，看到的点赞状态和总数的来源是什么？如果用户 A 点赞，用户 B 那里会看到吗？
+R80fab19b9e4f [theory #3] 一条爆款内容点赞 QPS 极高，形成 Redis 热 key，你有哪些方案解决？
+R50493b323997 [theory #4] 遇到刷赞攻击怎么识别和防护？
+R122fcbfa8e92 [theory #5] 一个用户频繁点赞和取消点赞，会出现什么问题？你怎么解决？
+R5b4913d7a8e8 [theory #6] ZSet 跳表原理是什么？
+R7c13668129f4 [theory #7] 跳表层数怎么决定？
+   [项目] 秒杀系统（backend:6adff4e5000000002203021f:project:0）
+   背景: 秒杀链路中 Redis + Lua 脚本扣库存作为第一层防护，并通过 MQ 异步落单。
+R68e5d5419e82 [project #1] 引入 Redis Lua 脚本的目的是什么？
+R2e58ffc47ae8 [project #2] Redis + MQ 异步落单的目的是什么？
+R7c281d962360 [project #3] 你的整条秒杀链路的瓶颈在哪？
+R1bc780397d67 [project #4] Lua 只是第一层防护：Lua 扣库存通过，但发送消息失败，如何保证一致性？
+Rd7dbd90b54e8 [coding #1] 手撕：LeetCode Hot 100 有效括号。
+
+== post 6ad626290000000029019ced | backend | 百度 | 后端开发 | 2026-10-19 | 2
+   标题: 9.10 百度AI搜索产品后端一面
+Ra1ee5073f703 [theory #1] 基于 t_record 表结构，要求时间最近的一条排在前面。数据到千万级后查询出现问题，你怎么优化？
+Ra1f63b06e09d [theory #2] 每个用户查自己的订单数据，具体怎么加索引？哪个字段应该放在前面？
+R450d30defdc9 [theory #3] 联合索引之后，查询场景中只用到 time 这个字段，会走这个索引吗？
+Rfff2685b5b92 [theory #4] 加完索引之后数据量到了上亿，索引也解决不了问题了，应该怎么办？
+Rb5fc8b1c212b [theory #5] MySQL 主从同步了解吗？能简单讲一下过程吗？
+R576bbfccb192 [theory #6] 你用了布隆过滤器，它的底层原理是什么？
+Rb2d8a802753f [theory #7] 微博热搜是个排行榜场景，访问请求很高；如果某个明星出现爆数据导致访问量激增，这个 key 连 Redis 也扛不住，应该怎么处理？
+R819c82943d31 [theory #8] RabbitMQ 怎么保证不丢消息？如果想用它实现有序消费应该怎么做？
+Rd282e0db99f9 [theory #1] Linux 用过吗？如何查看一个进程有没有启动？具体用哪个命令？
+R4de0250ef45d [coding #1] 手撕 LeetCode Hot100：二叉树的层序遍历
+R26f7c9c99abc [coding #2] SQL 手写：表 t_record(user_id, type, money, time)，查询 type=0 和 type=1 各自的总金额。
+
+== post 6ad4cd01000000002900b5c7 | backend | 小红书 | 后端 | 2026-10-18 | 2
+   标题: 小红书｜后端日常实习二面面经
+R0cd2096b0257 [theory #1] MySQL 主从复制有哪些同步策略？一主三从的情况下，主库执行 UPDATE 后什么时候向客户端返回成功？
+R433bc092a1b6 [theory #2] InnoDB 的 redo log 和 binlog 分别有什么作用？写入顺序是什么？
+R54c5e68935ae [theory #3] 如果 redo log 已经写入，但 binlog 还没写入就发生宕机，会有什么问题？如何保证二者一致性？
+R1b4b51b909cc [theory #4] MySQL 有哪些锁？SELECT ... FOR UPDATE 加的是什么锁？
+R8cb67b76eb17 [theory #5] 如果 WHERE 条件字段没有索引，SELECT ... FOR UPDATE 会怎么加锁？和间隙锁、next-key lock 有什么关系？
+Rdd533a4eabd0 [theory #6] 除了 MySQL、Redis，还了解哪些数据库或存储系统？
+   [项目] 异步审核与发布项目（backend:6ad4cd01000000002900b5c7:project:0）
+   背景: 未提供
+R543697575cc4 [project #1] 异步审核过程中，如果文件从 Commit A 更新到了 Commit B，最终应该发布哪个版本？如何处理并发冲突？
+Ra1d3012f2069 [project #2] 为什么需要保存 commit SHA？只保存文件路径可以吗？  追问← R543697575cc4
+R2f14c536a970 [project #3] 如果调用外部 API 读取文件超时，发布流程应该怎么处理？  追问← R543697575cc4
+Rcf3cc58ba51b [project #4] 如何确保最终发布的文件就是之前审核通过的那份？  追问← R543697575cc4
+R9fa5d7a4fd89 [project #5] 安全审计需要关注哪些指标？
+R2120072d9ef8 [project #6] 如果客户端重复提交请求，如何保证幂等性？
+
+== post 6a849d55000000002803076d | backend | 世纪鲲鹏 | Java 后端 | 2026-08-19 | 2
+   标题: 世纪鲲鹏 Java 后端技术一面
+   [项目] 电商实习项目（backend:6a849d55000000002803076d:project:0）
+   背景: 未提供
+R678ae94f45be [project #1] 所负责业务的 QPS 和 TPS 分别是多少，有具体数值吗？
+R9164d40fcf7a [project #2] 流量是不是代理到你们这边？做了什么措施？  追问← R678ae94f45be
+R1434e36e4eed [project #3] 这个量级的 TPS 是精巧设计还是堆机器？  追问← R678ae94f45be
+R42aecbc972ad [project #4] 这个具体的 QPS 你是怎么统计出来的？为什么是这个值？  追问← R678ae94f45be
+R57eeb5f9f5d7 [project #5] 是否有完善的网关监控？如何实现预防或者限制这个量级的数据？  追问← R42aecbc972ad
+R05af5ba981f2 [project #6] 为何设计成主备而不是弹性扩容？备机也顶不住压力怎么办？  追问← R42aecbc972ad
+Rd9f3644faed2 [project #7] 数据同步为何慢、为何快，有什么好处？你这个方案是否遗留了什么问题？
+Rcfd5c53bd62c [project #8] 并行拉取、批量拉取、差分写，哪个阶段的收益最大？  追问← Rd9f3644faed2
+R78e744bd27d7 [project #9] 这个阶段写入 SQL 为什么会出现瓶颈？你这个方案是否会造成内存使用率波动过大？  追问← Rd9f3644faed2
+Rb7cbd9638ae9 [project #10] 优化后会不会影响你上面所说的同机微服务？如果让现在的你调整架构，会怎么做？  追问← R78e744bd27d7
+R4069695979e3 [project #11] 分表是你做的吗？这个量级是数据总量还是单表？这个表负责的是什么，原先因为什么性能差？
+R9fa1ce092abb [project #12] 分表何时快何时慢？当前场景的需求符合吗？  追问← R4069695979e3
+R1c7fda949a0f [project #13] 你当时调研了几个方案？对比之后选择分表的理由是什么？怎么说服你的主管使用这一方案？  追问← R4069695979e3
+R436f1347908c [project #14] 如果是数据挖掘该用什么存储？使用 MongoDB 就等于快吗？  追问← R4069695979e3
+   [项目] 云盘项目（毕设）（backend:6a849d55000000002803076d:project:1）
+   背景: 网关服务部署在服务器1，文件服务部署在服务器2；文件传输直连文件服务器并配置域名绕开网关服务，以打满带宽。
+R3075e18c6b23 [project #1] 文件如何做分片传输？这里是如何计算 MD5 做秒传的？
+Rb90c65ae70c7 [project #2] 上述这些云盘性能，如果带宽卡住还有意义吗？另外是如何做网关限流的？  追问← R3075e18c6b23
+R643d162f2ad5 [project #3] 分片策略除了按文件大小分片，还应该考虑什么？  追问← R3075e18c6b23
+
+== post 6a99137d000000001203f72b | backend | Seel | 后端开发实习生 | 2026-09-03 | 2
+   标题: Seel 后端开发实习生二面 + HR面
+   [项目] 会员增长与代理返点系统（backend:6a99137d000000001203f72b:project:0）
+   背景: 会员付费平台业务，含微信 Native 支付、邀请关系绑定、会员权益发放、代理返点与积分结算；用 Outbox 表 + XXL-JOB 异步投递返点事件，Redis 预占营销额度后再发放权益，MySQL 侧用 user_id + source_id + source_type 唯一索引做权益发放幂等，积分经一周风控期后才可兑换。
+R2409cde6c1f9 [project #1] 你们这个项目具体是什么业务场景？是电商还是什么？
+R8dbb0a82b042 [project #2] 你们这个系统有哪些用户？分别给这些用户解决什么问题、提供什么价值？
+R8117d0c1c23e [project #3] 介绍一下你做的结算模块，整体业务流程是怎样的？
+R1c44cb0e91b6 [project #4] 你这里说的订单，具体是什么订单？  追问← R8117d0c1c23e
+R9803ddec24cb [project #5] 用户买会员不是实时扣款吗？钱已经到你们账户了，为什么还需要做结算？  追问← R8117d0c1c23e
+R9ab10db5b4d7 [project #6] 代理和普通邀请人是一个概念吗？
+R9e72008c33e1 [project #7] 能不能把从用户被邀请、支付到代理返点的整个链路端到端讲一遍？
+Rcbfa54dd8530 [project #8] 为什么风控期设置成一周？
+R0cca5414829a [project #9] 也就是说积分不是立即可用，而是先冻结，一周以后才能使用？  追问← Rcbfa54dd8530
+Rd80bf76edb62 [project #10] 用户具体怎么邀请别人？邀请关系这一块怎么设计？
+R77d350d2cb80 [project #11] 邀请过程中你提到过死锁，具体为什么会死锁？  追问← Rd80bf76edb62
+R10c5f716bfc4 [project #12] 普通邀请成功以后，会员权益怎么发放？怎么保证不会重复发？
+R06e134831672 [project #13] 你具体怎么判断某个会员权益之前有没有发放过？  追问← R10c5f716bfc4
+Rf83bb319886a [project #14] 普通邀请双方加会员，这个和代理返点结算有什么关系？
+Rd8a8af8e7b3c [project #15] 那真正需要结算的是什么？  追问← Rf83bb319886a
+R6c284f2b4a87 [project #16] 用户下单到微信支付成功以后，后端具体怎么处理？
+Ree20aaf05ec8 [project #17] 代理返点是每笔订单实时把钱转给代理吗？
+R9fa0fef0ab91 [project #18] 也就是说一笔订单对应一笔返点明细，最后代理把多笔积分汇总起来申请兑换？  追问← Ree20aaf05ec8
+R9312d3944d10 [project #19] 这个模块开发过程中你遇到过哪些难点？
+R457ab6402cc8 [project #20] 优惠券、会员体验活动和代理返点是在同一条业务链路里吗？
+R1ed02ce811e5 [project #21] 为什么一定要把代理返点异步化？原来同步处理有什么实质问题？
+
+== post 6a97eab000000000120347d0 | backend | Seel | 后端开发实习生 | 2026-09-02 | 2
+   标题: SEEL 后端开发实习岗一面面经
+   [项目] 会员增长与代理返点系统（backend:6a97eab000000000120347d0:project:0）
+   背景: 代理返点与会员增长功能：微信支付回调后在同一事务里更新用户会员并发一条 Outbox 记录（事件 ID、业务唯一键、业务类型、订单号、微信支付单号）；定时扫描 Outbox 投递 RabbitMQ，生产端确认 + 消费端手动 ACK，Inbox 用消费者名称 + 事件 ID 唯一约束防重复消费；XXL-JOB 用数据库游标 + 短事务抢租约断点续跑；Redis 用 Lua 脚本原子预占活动额度（额度 key、用户预占 token、pending ZSET）。
+Rc214f68b8ead [project #1] 你之前在代理返点这个功能里面用了 Outbox，你的 Outbox 是怎么设计的？表结构大概长什么样？
+Rb1085d880c2d [project #2] Outbox 表是谁负责写入的？怎么写入？
+R15d3632ec19e [project #3] 如果 Outbox 投递失败，或者消费失败，你们怎么处理？
+Rd2a6644620f1 [project #4] 如果 XXL-JOB 任务执行到一半中断，怎么知道哪些数据已经处理、哪些还没处理？怎么避免重复处理？
+R08ef76a8ebee [project #5] 你刚才说的游标具体存在哪里？怎么让下一次任务知道从哪里继续？是在 XXL-JOB 的 task parameter 里吗？  追问← Rd2a6644620f1
+R493ee2ab24a2 [project #6] 你们的额度占用是怎么实现的？
+R3081f6a834db [project #7] 你先做 Redis 预占，假设 MySQL 那边处理失败了，这个额度怎么恢复？  追问← R493ee2ab24a2
+R5f06bec49c37 [project #8] 场景题：针对历史数据中币种、汇率等字段缺失造成的数据兼容问题，你的处理思路是什么？
+Rbf9473f654d3 [project #9] 第二个问题：历史数据该怎么补？汇率应该取什么样的汇率？  追问← R5f06bec49c37
+
+== post 6a8f1d8c000000002600493d | backend | 作业帮 | 后端开发 | 2026-08-27 | 2
+   标题: 作业帮后端开发日常实习一面面经
+R6c3a75b385f6 [theory #1] 你说 MQ 需要手动确认，是生产端还是消费端？分别什么时候确认？
+Rc9edb88ee1f0 [theory #2] 死信队列一般怎么处理？
+R6889cbad176f [theory #3] 如果要统计每天的 PV、UV 和日活，你有什么思路？
+R5225e915d036 [theory #4] 从实践上说，PV 的事件存在哪里？UV 的数据又怎么存、怎么去重？
+R811545a9fac9 [theory #5] 如果是日活过亿、PV 是日活几十倍的系统，单机 MySQL 存这些明细成本很高，怎么优化？
+Rfd80448b87cc [theory #6] 每天结束的时候，具体把什么数据落到数据库？
+Rcbe5425192bc [theory #7] 如果 UV 要画折线图，时间范围可以选几个小时，也可以选好几天，怎么做？
+R073e2ce891db [theory #8] 如果看 12 个小时，不能把 12 个小时的 UV 直接相加，因为同一个用户可能跨小时重复访问。跨时间范围怎么去重？
+Rdb74afbd79f7 [theory #9] 所以 Redis 里面存的是集合吗？
+Rd9da53b903de [theory #10] 如果是 1 亿日活，按照你这个 Redis 方案，大概需要多大内存？怎么估？
+   [项目] OfferContext（会员增长与代理返点业务）（backend:6a8f1d8c000000002600493d:project:0）
+   背景: 在北京丘野科技参与的 OfferContext 项目，负责会员增长和代理返点：好友邀请绑定唯一关系并给双方发放会员、支付后发放会员和代理返点、招聘季限量会员体验及优惠券的配置与发放；技术难点在领取或支付成功后的状态流转、幂等、并发控制和异常补偿。
+R50b1ae84674d [project #1] 讲一下好友邀请时，怎么保证邀请双方绑定唯一关系？
+R435e861122df [project #2] 你刚才说有几个场景会加锁，具体什么场景需要加锁？  追问← R50b1ae84674d
+Rcba562716f05 [project #3] 这个加锁动作具体是怎么做的？是执行完一行 SQL 再加锁吗？  追问← R435e861122df
+R561934c7dee7 [project #4] 如果加锁失败，一般是什么情况？  追问← Rcba562716f05
+R3d7f6cbef003 [project #5] 如果加锁失败，对用户来说会收到什么结果？  追问← R561934c7dee7
+R0b2ef0c96adb [project #6] 如果邀请奖励正在给用户加会员，同时用户又在充值会员，这两个并发会怎么样？
+R3ab56e239f6d [project #7] 如果这种并发导致一次支付或者充值行为失败，用户就有损失。如果让你重新设计，有什么更好的方案？  追问← R0b2ef0c96adb
+R696c0001f542 [theory #1] 从浏览器输入一个 URL 到最后页面展示出来，中间发生了什么？尽量详细说一下。
+Rfc5b8def1f6e [theory #2] TCP 三次握手和四次挥手对比，为什么挥手通常需要多一次？
+R5c35af000c00 [theory #3] 四次挥手里，服务端先 ACK，再等数据发完以后发 FIN，这两次能不能合成一次？
+R3add3d61f6cc [theory #4] TLS 握手大概是在做什么？
+
+== post 6acf79780000000015006a1c | backend | Java开发实习 | 2026-10-14 | 3
+   标题: 10.14某中厂java开发实习面经
+R69c92d902317 [theory #1] 什么是 Spring Boot？它解决了什么问题？你看过它的源码吗？
+Re42aaf6f6233 [theory #2] 那你知道什么是 Spring 吗？讲一下它的原理。
+R3ffe3c63e5ac [theory #3] 你用 Redis 具体有什么作用？Redis 有哪些常见数据类型？
+Rd7ed467a9091 [theory #4] 讲一下缓存穿透和布隆过滤器的原理，布隆过滤器里数组的长度是怎么确定的？
+Rc3421a6358e7 [theory #5] 缓存击穿是什么？和缓存穿透有什么区别？
+R51ff5d1ae417 [theory #6] 你有了解过线程池吗？里面有哪些常用参数？
+R840e0d11daae [theory #7] Java 有哪些基本类型？基本类型和包装类有什么区别？比如 int 和 Integer 都定义为 13，用「==」返回的是 true 还是 false？
+Rce0682edeea1 [theory #8] 知道 String、StringBuffer、StringBuilder 的区别吗？哪个是线程安全的？
+R2931e4757a96 [theory #9] 你有了解过 synchronized 吗？它和分布式锁的区别是什么？
+R75c52ba23e21 [theory #10] 了解过 HashMap 吗？底层是什么？线程安全吗？哪个 Map 是安全的？
+   [项目] 实习项目（backend:6acf79780000000015006a1c:project:0）
+   背景: 未提供
+R1a62c7898681 [project #1] 你在上一段实习里都做了什么？
+R09f80c30555c [project #2] 项目里的并发和异步是怎么实现的？  追问← R1a62c7898681
+
+== post 6a62134c000000000e0347fd | backend | 字节跳动 | 后端开发实习 | 2026-07-23 | 3
+   标题: 字节后端实习一面
+R98b7bf9b183a [theory #1] HashMap 为什么要有 2 的 n 次方这个限制？它在并发场景下不安全体现在哪里？
+Rc59ad7160116 [theory #2] HashMap 的 key 用 long 存，然后我用相同的值但是用 int 去取，能取出来吗？
+R602c4ade19e0 [theory #3] 介绍一下线程池的工作原理，项目中使用线程池了吗？线程池核心参数有哪些，如何判断每个参数的初始值该设置多少？
+R3bfc401ca643 [theory #4] Spring 想定义一个 Bean 有哪几种方式？在你的项目里一般用哪种？Spring 三级缓存是什么？
+R7173b650b0d5 [theory #5] Redis 渐进式 hash 是什么？
+Rbfe5c5be06b3 [theory #6] 讲一下跳表，Redis 为什么用跳表而不用 B+ 树？
+Rb4c0ca1bf608 [theory #7] 讲一下 Redis 的多路复用机制。
+R313ca52a1b4e [theory #8] 高并发场景扣减库存如何防止超卖？
+R8daaa1c9daea [theory #9] MQ 中的消息被消费者接收后，如何保证消息会被完整处理？
+   [项目] 实习项目（backend:6a62134c000000000e0347fd:project:0）
+   背景: 未提供
+Ra51c2a0b2ad1 [project #1] 实习拷打 20 分钟：你觉得有没有可以优化的地方？
+   [项目] 秒杀系统（backend:6a62134c000000000e0347fd:project:1）
+   背景: 未提供
+Ra5aa525c2d34 [project #1] 项目中秒杀性能优化为什么用 MQ？
+Rfe609a5f6209 [theory #1] TCP 三次握手为什么要三次？可靠性如何保证？拥塞控制的实现机制是什么？
+R1acb21a1f54b [theory #2] 进程和线程的区别是什么？
+Rd22ac5381e20 [coding #1] 算法：小于 n 的最大数。
+
+== post 6aaa826c000000000b001085 | backend | Momenta | 后端开发实习 | 2026-09-16 | 3
+   标题: Momenta 后端开发实习一面面经
+R934e8d38105b [theory #1] 数据库与缓存一致性有哪些常见方案？
+Rf478c92df468 [theory #2] Cache Aside 是什么？
+R295aa0698462 [theory #3] 为什么不能先删除 Cache 再更新 DB？
+R9625ea1e520e [theory #4] 延迟双删是什么？
+R6738bc5fe9a7 [theory #5] 如果让你自己设计一个灰度发布系统，你会怎么设计？
+R52f6bb3135df [theory #6] Redis 穿透、击穿、雪崩分别是什么？怎么解决？
+R126e5309bfa1 [theory #7] MySQL MVCC 的实现原理是什么？
+Rae62ebf2a087 [theory #8] Undo Log、Read View、版本链分别干什么？
+R2aae4fe1255d [theory #9] RR 隔离级别下主键查询已经走索引，为什么仍然可能非常慢？
+   [项目] 实习项目（backend:6aaa826c000000000b001085:project:0）
+   背景: 未提供
+Rc23953ab9342 [project #1] 介绍一个实习参与度比较高的项目：业务背景、问题、你负责的工作分别是什么？
+R7647d14adad8 [coding #1] LeetCode 22 括号生成。
+
+== post 6abb2d85000000000a01cdaf | backend | 2026-09-29 | 3
+   标题: 秋招第一面😆
+R5421d2f905d4 [theory #1] 你怎么理解 MySQL 数据库底层的数据引擎和 B+ 树？
+R7ec49b52dfdd [theory #2] 数据库事务并发会产生哪些问题？
+R0e6f17e35118 [theory #3] 怎么解决这些事务并发问题？
+R75445b065885 [theory #4] MVCC 的原理是什么？
+Reb3380989ba4 [theory #5] 数据库的三大日志以及它们的区别是什么？
+Rd42f2b6cd69e [theory #6] 怎么做分库分表？
+Rd30cc8cabe52 [theory #7] 怎么做 SQL 优化？
+R8591991bfc0d [theory #8] 为什么禁用 select *？它的原理是什么？
+R4d812ed7fe66 [theory #9] 详细讲一下最左匹配原则。
+R4a05ad0a5bce [theory #10] having 字段用索引会失效吗？
+R55c74d9eed4f [theory #11] Redis 有哪些应用场景？你用它遇到过什么问题？
+R81ed9ae8d2b0 [theory #12] Redis 锁、synchronized 锁和 ZooKeeper 锁的区别是什么？
+R6ff1953d678a [theory #13] 结合具体场景讲解一下这几种锁的区别。
+R6f84c7cfbbdd [theory #14] Bean 的生命周期是怎样的？
+R629c2f5ade34 [theory #15] 怎么解决循环依赖问题？
+R8f9127a9af97 [theory #16] Spring Boot 的自动装配原理是什么？
+R865fdab6456b [theory #17] 线程池的应用场景是什么？参数怎么配置，为什么这么配？
+R3913b9350bce [theory #18] 为什么要用二级缓存？
+Rbbc49d840a37 [theory #19] 怎么解决数据不一致问题？
+R512eb4778456 [theory #20] 缓存击穿怎么解决？
+Rd68fb2555e60 [theory #21] 为什么不直接更新缓存？
+R61f3de80048e [theory #22] 导出数据的时候遇到 OOM 怎么办？
+Rab03867584c3 [theory #23] 深分页有什么问题？怎么解决？
+
+== post 6acf8ab400000000120372ed | backend | 作业帮 | 后端开发实习 | 2026-10-14 | 3
+   标题: 作业帮后端实习一面面经（已挂）
+R1825974abe7d [theory #1] 临键锁是什么？二级索引是怎么加锁的？
+R10365d08390e [theory #2] 讲一下索引覆盖和索引下推。
+R0cd5281002dc [theory #3] 读已提交和可重复读有什么区别？
+Ra3250634f354 [theory #4] Redis 大 key 会带来什么问题？
+R2dde837bb879 [theory #5] 怎么设计一个大促抢预订名额的场景，高并发下怎么处理？
+Ra3e31a5ee06d [theory #6] MySQL 的 in 和 exists 怎么选型？
+R1372d76d59af [coding #1] 手撕：从一个字符串中找出最长的内部重复两遍的子串，例如满足「abbabb」这样的子串。
+
+== post 6a0c0e0a000000003501f225 | backend | 小红书 | Java开发实习 | 2026-05-19 | 3
+   标题: 小红书日常实习凉经-java开发
+R817e6060e629 [theory #1] 如果你的服务接收到了突发流量，你会怎么做？
+Re411dd26730e [theory #2] Kafka 有死信队列这个概念吗？
+Recca61d4dbc8 [theory #3] 文件上传量不大的情况，不使用 Kafka 怎么去实现一个异步处理？
+R6469d4b4c3ac [theory #4] Kafka 的高吞吐是怎么保证的？
+Rd82a492a49df [theory #5] Redis 的 key 存的用户信息，部分用户信息体积特别大，会带来什么问题？
+   [项目] 动态线程池（backend:6a0c0e0a000000003501f225:project:0）
+   背景: 未提供
+Re4377cee89d3 [project #1] 动态线程池的变化是根据什么变化的？
+R42499e50d8e1 [project #2] 当流量变大、线程数满了、任务队列越积越多的情况下，怎么去处理？  追问← Re4377cee89d3
+Rb9966502b66e [project #3] 增大线程数，但是 CPU 就那么大，增大线程数一定会改善吗？
+Re8ffa3b446dd [project #4] 线程池的拒绝策略可以调整吗？
+Ra3eef0173af6 [project #5] 你的服务接收到突发流量的时候你会做什么操作？
+   [项目] Kafka 文件异步处理项目（backend:6a0c0e0a000000003501f225:project:1）
+   背景: 未提供
+R5719556e16e8 [project #1] 项目里面 Kafka 怎么用的？
+R08460f74ac50 [project #2] 文件处理的状态，比如处理成功、处理失败，它的状态是怎么管理的？
+Ra17b0762ef98 [project #3] 文件处理失败是怎么管理的？  追问← R08460f74ac50
+R8e6a624ac729 [project #4] 死信队列是什么？
+R14c6d5bff6a1 [project #5] 为什么把处理失败的文件放在死信队列里？  追问← R8e6a624ac729
+R203659385ecc [project #6] 文件上传量不大的情况下，再用 Kafka 这个组件去解耦，会带来什么问题？
+R96840e6e1e79 [theory #1] 快排的时间复杂度是多少？
+Rac7e92821802 [coding #1] 数组中的第 k 大的元素。
+Re657e28be1f6 [coding #2] 快排怎么实现？
+R7cb5b3876ce1 [coding #3] 合并有序数组。
+
+== post 6a640f76000000000f03ecce | backend | 百度 | Java 实习 | 2026-07-25 | 3
+   标题: 百度智能客服Java实习面经
+Rf39e1daf415c [theory #1] JVM 内存分布是怎样的？
+R3ba9de4ef414 [theory #2] new 对象分配内存在哪里？
+Ra12389c6bc42 [theory #3] MySQL 的事务介绍一下有哪些，谈谈你的理解。
+R7c3b3d01cb57 [theory #4] MVCC 底层是怎么实现的，它是干什么的？
+Rfc7fd3f991dc [theory #5] 如何避免幻读，能避免全部幻读吗？
+R1eb8919c4bcb [theory #6] MVCC 主要在读操作还是写操作中起作用？
+Rf09b052643fc [theory #7] Redis 为什么这么快？
+R3a26efed97dd [theory #8] Redis 的基础数据类型底层是什么？
+R1ea983c4d28f [theory #9] 平时你的 list 是怎么控制长度大小的，怎么避免大 key 和热 key？
+R1e4c0be46c5a [theory #10] 如果在大量数据下，list 为什么性能比较低下，为什么需要避免大 key？
+R4ff69546603d [theory #11] Spring 的源码看过吗，了解里面使用了什么设计模式吗？
+Rd2081e9a7b16 [theory #12] Redis 的分布式锁谈谈你的理解。
+R56803c9500c1 [theory #13] 平时用过哪些 Redis 命令？
+R4c584883cae6 [theory #14] RocketMQ 你怎么设置消息重试的？
+Rc80a9096fed5 [theory #15] 平时使用 RocketMQ，用 Redis 保证幂等性使用的是什么数据结构，会出现大 key 的情况吗？
+R8743a4afba2c [theory #1] OSI 七层模型是什么，数据怎么在这七层模型中进行传输的？
+R04de10ea571c [theory #2] 在浏览器输入 URL 后经历了哪些变化？
+R0fe1629d501f [theory #3] epoll、select、poll 有什么区别？
+R6c5137ddc15a [coding #1] 手撕题：三数之和。
+
+== post 6ad08306000000001303f809 | backend | 影石 Insta360 | 后端开发实习 | 2026-10-15 | 3
+   标题: 影石后端开发实习一面凉经
+R1d55fa6072b7 [theory #1] 用一句话向不懂技术的产品经理或业务角色解释「什么是分布式锁」。
+
+== post 6a82b6280000000025002a0a | backend | Momenta | 后端开发实习 | 2026-08-17 | 3
+   标题: momenta后端日常实习一面面经
+R18091ea79266 [theory #1] 线程池的核心参数有哪些？任务的执行流程是怎样的？
+Rf51a73eab265 [theory #2] shutdown 和 shutdownNow 有什么区别？
+R7040d2af4f07 [theory #3] MySQL 的四大隔离级别是什么，InnoDB 默认是哪个级别？
+R4ee71f757a56 [theory #4] 可重复读是怎么实现的？
+R2ed9c6cdf785 [theory #5] Redis 的五种基础数据类型分别是什么？
+   [项目] 实习项目（文档处理）（backend:6a82b6280000000025002a0a:project:0）
+   背景: 实习项目涉及分片上传、流式下载、文档预处理与异常处理。
+Rad7aa2532533 [project #1] 介绍一下你的实习项目：分片上传、流式下载、文档预处理是怎么实现的，异常处理怎么做的？
+R9b0d6a6e49d4 [coding #1] 算法题：最大子数组和。

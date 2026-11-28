@@ -1,0 +1,1842 @@
+# 语义去重候选（仅供模型复核，不代表等价）
+
+原子题：9309
+
+## agent.arch（6 组完全同形）
+- `你项目里面用户在终端发一个指令到agent完成所有任务的整个链路`
+  - R2e65599bc60b:01 讲一下你项目里面用户在终端发一个指令，到 agent 完成所有任务的整个链路。
+  - R1e898b7fdb7c:01 讲一下你项目里面用户在终端发一个指令到 agent 完成所有任务的整个链路。
+- `任务恢复是什么意思怎么做的`
+  - R596530c5b572:01 任务恢复是什么意思？怎么做的？
+  - R29611edb6096:01 任务恢复是什么意思，怎么做的？
+- `pico怎么做恢复机制腾讯一面`
+  - R91f3285f9738:01 Pico 怎么做恢复机制？（腾讯一面）
+  - Rd7927f8b9e03:01 Pico 怎么做恢复机制？（腾讯一面）
+- `开发agent时踩过哪些坑`
+  - Rffc3691b79dd:01 开发 Agent 时踩过哪些坑？
+  - Rf0c7a4e42cd2:01 开发 Agent 时踩过哪些坑？
+- `react如何防止死循环调用`
+  - R4d85c7ec6bde:01 ReAct 如何防止死循环调用？
+  - R2a35820d249e:01 ReAct 如何防止死循环调用？
+- `agent的整体执行链路是怎样的`
+  - R5b8e254bccb0:01 Agent 的整体执行链路是怎样的？
+  - R25aaa106aba0:01 Agent 的整体执行链路是怎样的？
+
+## agent.basic（2 组完全同形）
+- `什么是agent`
+  - R87a0b6c449f3:01 什么是 Agent？
+  - R13bac03755ec:01 什么是 Agent？
+- `harness`
+  - R9d322cddc290:01 介绍一下 Harness。
+  - Rcca28f78f211:01 介绍一下 Harness。
+
+## agent.coding（2 组完全同形）
+- `为什么要自己搞一个codeagent这个过程中你觉得哪部分是比较有挑战的`
+  - R74118ebbcb5a:01 为什么要自己搞一个 code agent？这个过程中你觉得哪部分是比较有挑战的？
+  - R17bd1a074ef8:01 为什么要自己搞一个 code agent？这个过程中你觉得哪部分是比较有挑战的？
+- `claudecode源码泄漏了你有去看吗你自己这个项目有没有参考它的设计`
+  - Rbfe06f27f57d:01 Claude Code 源码泄漏了，你有去看吗？你自己这个项目有没有参考它的设计？
+  - R08a458d5cf24:01 Claude Code 源码泄漏了你有去看吗？你自己这个项目有没有参考它的设计？
+
+## agent.context（3 组完全同形）
+- `在做本地代码智能体时你采取了哪些措施来解决多轮任务中的「上下文膨胀」问题`
+  - R04c032fb8854:01 在做本地代码智能体时，你采取了哪些措施来解决多轮任务中的「上下文膨胀」问题？
+  - R5d888a920e6e:01 在做本地代码智能体时，你采取了哪些措施来解决多轮任务中的「上下文膨胀」问题？
+- `如果遇到特别大的工程文件比如一个超过一万行的java或c++类文件导致读取时上下文直接超限这种情况有什么办法解决你觉得应该提供给大模型哪些特定的工具来处理大文件或代码搜索场景`
+  - R565267924408:01 如果遇到特别大的工程文件（比如一个超过一万行的 Java 或 C++ 类文件），导致读取时上下文直接超限，这种情况有什么办法解决？你觉得应该提供给大模型哪些特定的工具来处理大文件或代码搜索场景？
+  - R277df7c1f392:01 如果遇到特别大的工程文件（比如一个超过一万行的 Java 或 C++ 类文件），导致读取时上下文直接超限，这种情况有什么办法解决？你觉得应该提供给大模型哪些特定的工具来处理大文件或代码搜索场景？
+- `上下文是如何压缩的字节一面`
+  - R4dd3e6d35077:01 上下文是如何压缩的？（字节一面）
+  - Rcf3e0f9e73db:01 上下文是如何压缩的？（字节一面）
+
+## agent.eval（1 组完全同形）
+- `压缩率怎么测试腾讯一面`
+  - R7cce9b97617d:01 压缩率怎么测试？（腾讯一面）
+  - R9d4f8492263e:01 压缩率怎么测试？（腾讯一面）
+
+## agent.exec.compare（3 组完全同形）
+- `你们用的agent框架是什么react还是plan-and-execute`
+  - R54b9a7f713b5:01 你们用的 Agent 框架是什么？ReAct 还是 Plan-and-Execute？
+  - Rfc1e09e09322:01 你们用的 Agent 框架是什么？ReAct 还是 Plan-and-Execute？
+- `agent和workflow有什么区别`
+  - R90ac4a292343:01 Agent 和 Workflow 有什么区别？
+  - Ra9c897f8482e:01 Agent 和 Workflow 有什么区别？
+- `workflow和agent有什么区别`
+  - Ra40055e0f42f:01 workflow 和 agent 有什么区别？
+  - R59f2298f8d48:01 Workflow 和 Agent 有什么区别？
+
+## agent.framework（2 组完全同形）
+- `langchain和langgraph的区别是什么`
+  - R8666d3f40092:01 LangChain 和 LangGraph 的区别是什么？
+  - R92cd5915a434:01 LangChain 和 LangGraph 的区别是什么？
+  - R25ad53e3ce93:01 LangChain 和 LangGraph 的区别是什么？
+- `langchain和langgraph有什么区别`
+  - R96c3b4302733:01 LangChain 和 LangGraph 有什么区别？
+  - R7f7c2529fa3e:01 LangChain 和 LangGraph 有什么区别？
+
+## agent.intent（1 组完全同形）
+- `并行化意图识别是什么为什么要做并行化你是如何实现的`
+  - R89f3f7da344e:01 并行化意图识别是什么？为什么要做并行化？你是如何实现的？
+  - Ra02878cba2d9:01 并行化意图识别是什么？为什么要做并行化？你是如何实现的？
+
+## agent.mcp（4 组完全同形）
+- `mcp是什么`
+  - R8deecf9efe7c:01 MCP 是什么？
+  - Ra6bcb84a24a6:01 MCP 是什么？
+- `mcp主要解决什么问题`
+  - R728f2a968481:01 MCP 主要解决什么问题？
+  - Rc75038bb6a92:01 MCP 主要解决什么问题？
+- `mcp怎么设计的`
+  - R732b63d58601:01 MCP 怎么设计的？
+  - R89bf2315a3c6:01 MCP 怎么设计的？
+- `mcp`
+  - R6335cd7108b4:01 讲讲 MCP。
+  - R6c245f04fcbc:01 介绍一下 MCP。
+
+## agent.multi（3 组完全同形）
+- `多智能体怎么协作比如一个写代码一个审查`
+  - R55e1652e85a0:01 多智能体怎么协作？比如一个写代码、一个审查。
+  - R747f099cfdf4:01 多智能体怎么协作？比如一个写代码、一个审查。
+- `plannerexecutor和critic分别负责什么`
+  - Reb092fdbf8fa:01 Planner、Executor 和 Critic 分别负责什么？
+  - R49eae07a4976:01 Planner、Executor 和 Critic 分别负责什么？
+- `critic在整个工作流中主要解决什么问题`
+  - Rd24e020a6a3a:01 Critic 在整个工作流中主要解决什么问题？
+  - R4e1fbacc50bf:01 Critic 在整个工作流中主要解决什么问题？
+
+## agent.prompt（1 组完全同形）
+- `prompt是怎么构建的`
+  - R97674e00b241:01 Prompt 是怎么构建的？
+  - R2a0a0a7993bc:01 Prompt 是怎么构建的？
+
+## agent.safety（2 组完全同形）
+- `怎么减少这个链路里面agent的幻觉`
+  - R2e33b89d4d58:01 怎么减少这个链路里面 Agent 的幻觉？
+  - R15e9f4144b15:01 怎么减少这个链路里面 Agent 的幻觉？
+- `隐私问题怎么处理腾讯一面`
+  - Rf035a98d75aa:01 隐私问题怎么处理？（腾讯一面）
+  - R0bb04fa3c94c:01 隐私问题怎么处理？（腾讯一面）
+
+## agent.skill（1 组完全同形）
+- `目前项目支不支持使用skill和mcp如果要给它引入skill/mcp的功能应该怎么设计`
+  - R149ad8422abf:01 目前项目支不支持使用 skill 和 mcp？如果要给它引入 skill/mcp 的功能，应该怎么设计？
+  - Rf313f28c0ccf:01 目前项目支不支持使用 skill 和 mcp？如果要给它引入 skill/mcp 的功能，应该怎么设计？
+
+## agent.tool（4 组完全同形）
+- `现在你这个pico里面有什么工具工具调用怎么做的怎么加新工具`
+  - R205045559125:01 现在你这个 pico 里面有什么工具？工具调用怎么做的？怎么加新工具？
+  - R0779d3c75005:01 现在你这个 pico 里面有什么工具？工具调用怎么做的？怎么加新工具？
+- `针对「工具重复读取工具无效调用」的问题你大概做了哪些处理措施追问如果大模型使用read工具附带参数读了四次同一个文件这算重复读取吗`
+  - R1de03d380f33:01 针对「工具重复读取、工具无效调用」的问题，你大概做了哪些处理措施？（追问：如果大模型使用 read 工具附带参数读了四次同一个文件，这算重复读取吗？）
+  - Rac8629c11072:01 针对「工具重复读取、工具无效调用」的问题，你大概做了哪些处理措施？（追问：如果大模型使用 read 工具附带参数读了四次同一个文件，这算重复读取吗？）
+- `工具怎么设计腾讯一面`
+  - Rf4bdee895277:01 工具怎么设计？（腾讯一面）
+  - Rfbc09cabbd78:01 工具怎么设计？（腾讯一面）
+- `如果有5000个工具如何让模型精准调用腾讯一面`
+  - Rd3dc7e35a397:01 如果有 5000 个工具，如何让模型精准调用？（腾讯一面）
+  - R0fd923036f7c:01 如果有 5000 个工具，如何让模型精准调用？（腾讯一面）
+
+## algo.array（5 组完全同形）
+- `三数之和`
+  - Rd43eef7d1e4d:01 三数之和
+  - R0e524ec1f945:01 三数之和
+  - Rb0712b3842b7:01 三数之和
+  - Ra88edc57943c:01 三数之和
+  - R6c5137ddc15a:01 三数之和
+  - R8be71be9f6f0:01 三数之和
+- `接雨水`
+  - R43aef71fd8c4:01 接雨水
+  - Rb047dcd94099:01 接雨水
+  - R17748317c13b:01 接雨水
+  - Rce6a0cf6e4dc:01 接雨水
+  - Rfc08ab14c614:01 接雨水
+- `合并区间`
+  - R7348a5dfa94f:01 合并区间
+  - Rfdf9d86497b3:01 合并区间
+  - Rfa99fee0433d:01 合并区间
+  - R84f79541b19c:01 合并区间
+- `合并两个有序数组`
+  - R9947a03c64ff:01 合并两个有序数组
+  - Reef00e74e165:01 合并两个有序数组
+  - R968f78bf456c:01 合并两个有序数组
+  - R64759d13690f:01 合并两个有序数组
+- `两数之和`
+  - R06ffecd48d15:01 两数之和
+  - Rfcee62164ea5:01 两数之和
+
+## algo.backtrack（1 组完全同形）
+- `电话号码的字母组合`
+  - Re87188ea754c:01 电话号码的字母组合
+  - R73bc0b839a9a:01 电话号码的字母组合
+
+## algo.design（5 组完全同形）
+- `lru缓存`
+  - Rf6266b3f6985:01 LRU 缓存
+  - R6b696949eb2c:01 LRU 缓存
+  - R68d66671f8a4:01 LRU 缓存
+  - R29de2434931f:01 LRU 缓存
+- `手撕lru`
+  - Rc6541a1514f9:01 手撕 LRU
+  - R968ced3f135f:01 手撕 LRU
+  - Rf5ba03487689:01 手撕 LRU
+- `有n个expert每个token上限为km个token流式输入实现负载最均衡的分配策略`
+  - R74e25cb48abd:01 有 n 个 expert，每个 token 上限为 k，m 个 token 流式输入，实现负载最均衡的分配策略
+  - R2a6aa6df5f1e:01 有 n 个 expert，每个 token 上限为 k，m 个 token 流式输入，实现负载最均衡的分配策略
+- `手写lru缓存`
+  - Rc5cb13d150f8:01 手写 LRU 缓存
+  - Rbd75441033d7:01 手写 LRU 缓存
+- `带ttl的lru`
+  - R01ec7904a2d5:01 带 TTL 的 LRU
+  - R219408f1672c:01 带 TTL 的 LRU
+
+## algo.dp（4 组完全同形）
+- `编辑距离`
+  - Rd558feedee6a:01 编辑距离
+  - R2c13c3111791:01 讲一下编辑距离。
+  - Rf976176d220a:01 编辑距离
+  - R6e19b0e70c4f:01 编辑距离
+- `最长回文子序列`
+  - R0bb07095f4da:01 最长回文子序列
+  - Rd69bdde2285b:01 最长回文子序列
+- `最大子数组和`
+  - Ra8109723b399:01 最大子数组和
+  - R9b0d6a6e49d4:01 最大子数组和
+- `爬楼梯`
+  - Rfade5617e53a:01 爬楼梯
+  - R2ceebbf9fa03:01 爬楼梯
+
+## algo.graph（1 组完全同形）
+- `岛屿数量`
+  - R303841d3cec6:01 岛屿数量
+  - Re045b7a3cef9:01 岛屿数量
+  - R23d20f9bc450:01 岛屿数量
+  - Rdb54fd8b863e:01 岛屿数量
+  - Re0e33c9ea3a7:01 岛屿数量
+  - Reaef0a690c01:01 岛屿数量
+
+## algo.linkedlist（5 组完全同形）
+- `反转链表`
+  - R277134145515:01 反转链表
+  - R1a311f69d8f1:01 反转链表
+  - R0364f101f630:01 反转链表
+  - R88a5c340f92b:01 反转链表
+  - R4d13de2575b1:01 反转链表
+  - Rc05e8278891b:01 反转链表
+  - R0444f35f1003:01 反转链表
+  - R5bf1435e609a:01 反转链表
+  - R55de1f827c35:01 反转链表
+- `删除链表的倒数第n个节点acm模式`
+  - Rc3015a1bab2a:01 删除链表的倒数第 n 个节点（ACM 模式）
+  - Re38687f01ce7:01 删除链表的倒数第 N 个节点（ACM 模式）
+- `合并两个有序链表`
+  - R862b06868f07:01 合并两个有序链表
+  - Rb251ccbbd2e9:01 合并两个有序链表
+- `k个一组反转链表`
+  - Re7620aee231c:01 k 个一组反转链表
+  - Rdab1cd21ac75:01 k 个一组反转链表
+- `k个一组翻转链表`
+  - R330433bbd6af:01 K 个一组翻转链表
+  - Rd15ca9888c76:01 K 个一组翻转链表
+
+## algo.sort（3 组完全同形）
+- `常见排序算法有哪些`
+  - Ref5231ac9a0d:01 常见排序算法有哪些？
+  - R30bbc499a38f:01 常见排序算法有哪些？
+- `你了解哪些排序算法`
+  - R8a1aefd383a7:01 你了解哪些排序算法？
+  - Ra38edbfa8adc:01 你了解哪些排序算法？
+- `快速排序`
+  - R29cc4f789544:01 快速排序
+  - Re37f242a28da:01 快速排序
+
+## algo.stack（2 组完全同形）
+- `括号匹配`
+  - R68a2e819804b:01 括号匹配
+  - R5adfe25c77ad:01 括号匹配
+  - Raf525f6aaf81:01 括号匹配
+- `最长有效括号`
+  - Rd99c5b2fa618:01 最长有效括号
+  - R8be3c649d6fc:01 最长有效括号
+
+## algo.string（6 组完全同形）
+- `无重复字符的最长子串`
+  - R10574971e5c2:01 无重复字符的最长子串
+  - Rab1090317b7a:01 无重复字符的最长子串。
+  - R533c2059f254:01 无重复字符的最长子串
+  - R7fa50a24d780:01 无重复字符的最长子串
+  - R579f9e0e19ae:01 无重复字符的最长子串
+  - R4cb63f16f2fb:01 无重复字符的最长子串
+- `最长回文子串`
+  - Rf6e2d9e738f1:01 最长回文子串
+  - Reb48f8dc891d:01 最长回文子串。
+  - R305ca2e5e651:01 最长回文子串
+  - Rea84d2653905:01 最长回文子串
+- `字符串解码`
+  - R37315f6e623f:01 字符串解码
+  - R9af560887250:01 字符串解码
+- `最长无重复子串`
+  - R42251f61fa3e:01 最长无重复子串
+  - Rf36f1a240916:01 最长无重复子串
+- `无重复字符的最长子串acm模式`
+  - R69dff7b321ab:01 无重复字符的最长子串（ACM 模式）
+  - R8ca674141756:01 无重复字符的最长子串（ACM 模式）
+- `最小覆盖子串`
+  - R537526cd590a:01 最小覆盖子串
+  - R18a8b43235e7:01 最小覆盖子串
+
+## algo.tree（3 组完全同形）
+- `二叉树层序遍历`
+  - R1a78fe74c95f:01 二叉树层序遍历
+  - Ra73b1a3c44c3:01 二叉树层序遍历
+- `二叉树的层序遍历`
+  - Rc592fa7798e3:01 二叉树的层序遍历
+  - R4de0250ef45d:01 二叉树的层序遍历
+- `二叉树的右视图`
+  - R318c809e7490:01 二叉树的右视图
+  - Raeeea2a637df:01 二叉树的右视图
+
+## fund.ds（2 组完全同形）
+- `红黑树和平衡二叉树有什么区别`
+  - Re86d7931b031:01 红黑树和平衡二叉树有什么区别？
+  - Ra4f364703851:01 红黑树和平衡二叉树有什么区别？
+- `数组和链表有什么区别`
+  - R0c2f7c0446ef:01 数组和链表有什么区别？
+  - Rfe1ef6029ac5:01 数组和链表有什么区别？
+
+## fund.oop（1 组完全同形）
+- `接口和抽象类有什么区别`
+  - Rc6327bb05653:01 接口和抽象类有什么区别？
+  - R5f64c29a935c:01 接口和抽象类有什么区别？
+
+## fund.project（5 组完全同形）
+- `你的agent项目`
+  - R73cc09e1fbd4:01 介绍一下你的 Agent 项目。
+  - R78a063c6d4f9:01 介绍一下你的 Agent 项目。
+  - R8016f2824882:01 介绍一下你的 Agent 项目。
+- `项目重点讲讲亮点和难点`
+  - R5dcdbc87cf8e:01 介绍一下项目，重点讲讲亮点和难点。
+  - R9f1e987b8bb3:01 介绍一下项目，重点讲讲亮点和难点。
+- `实现过程中的难点和亮点`
+  - R1b9b2b2c7a61:01 讲讲实现过程中的难点和亮点
+  - Ra52c718a71a9:01 讲讲实现过程中的难点和亮点
+- `项目1主要解决什么问题`
+  - Reaee6bfd6a53:01 项目1 主要解决什么问题？
+  - R3df2e313f986:01 项目1 主要解决什么问题？
+- `你的项目`
+  - Ra7529bba6d3c:01 介绍一下你的项目。
+  - R74f7b9da8a81:01 介绍一下你的项目。
+
+## java.coll.chm（3 组完全同形）
+- `concurrenthashmap如何保证线程安全`
+  - Rc937e4038315:01 ConcurrentHashMap 如何保证线程安全？
+  - R0e97931ed031:01 ConcurrentHashMap 如何保证线程安全？
+- `hashmap和concurrenthashmap有什么区别`
+  - Rf30898743d98:01 HashMap 和 ConcurrentHashMap 有什么区别？
+  - Rcb17fa6dff1e:01 HashMap 和 ConcurrentHashMap 有什么区别？
+- `concurrenthashmap的原理是什么`
+  - R480fbd11ab63:01 ConcurrentHashMap 的原理是什么？
+  - R9b30bf79b399:01 ConcurrentHashMap 的原理是什么？
+
+## java.coll.hashmap（4 组完全同形）
+- `hashmap的底层原理是什么`
+  - R4c6472f2d055:01 HashMap 的底层原理是什么？
+  - Ra50544ca784f:01 HashMap 的底层原理是什么？
+  - Rafb895784aef:01 HashMap 的底层原理是什么？
+- `hashmap为什么不是线程安全的`
+  - R772a8fa47d23:01 HashMap 为什么不是线程安全的？
+  - Rfef2927c9aa6:01 HashMap 为什么不是线程安全的？
+- `hashmap的结构和原理是什么`
+  - R5a9de2583195:01 HashMap 的结构和原理是什么？
+  - Rc9aae5e24c4e:01 HashMap 的结构和原理是什么？
+- `hashmap是线程安全的吗`
+  - R54e4524048c8:01 HashMap 是线程安全的吗？
+  - Rd79683fdb194:01 HashMap 是线程安全的吗？
+
+## java.coll.list（2 组完全同形）
+- `arraylist和linkedlist有什么区别`
+  - Rf46be4aa4e41:01 ArrayList 和 LinkedList 有什么区别？
+  - R3b5b51a253e1:01 ArrayList 和 LinkedList 有什么区别？
+  - Rd2bad784fab6:01 ArrayList 和 LinkedList 有什么区别？
+- `arraylist和linkedlist的区别是什么`
+  - Rc677d34142d2:01 ArrayList 和 LinkedList 的区别是什么？
+  - R34bb3951bfd4:01 ArrayList 和 LinkedList 的区别是什么？
+
+## java.conc.basic（1 组完全同形）
+- `threadlocal`
+  - R70e6c4c7e6bc:01 介绍一下 ThreadLocal？
+  - Rb90fec7c23a4:01 介绍一下 ThreadLocal。
+
+## java.conc.lock（2 组完全同形）
+- `synchronized和reentrantlock有什么区别`
+  - Rc9374ce866d3:01 synchronized 和 ReentrantLock 有什么区别？
+  - R42d65b6b02c3:01 synchronized 和 ReentrantLock 有什么区别？
+  - Rf50e846ffb22:01 synchronized 和 ReentrantLock 有什么区别？
+  - Re702cd7ec877:01 synchronized 和 ReentrantLock 有什么区别？
+  - R59be80b36a57:01 Synchronized 和 ReentrantLock 有什么区别？
+  - R7a264baa9325:01 synchronized 和 ReentrantLock 有什么区别？
+  - R45a2ba2d4e92:01 synchronized 和 ReentrantLock 有什么区别？
+  - Rc4b6d9e1e3db:01 synchronized 和 ReentrantLock 有什么区别？
+- `什么是可重入锁`
+  - R6a7ee258a4d9:01 什么是可重入锁？
+  - R50f601d83f66:01 什么是可重入锁？
+  - R67436ea07242:01 什么是可重入锁？
+
+## java.conc.memory（1 组完全同形）
+- `volatile的作用是什么`
+  - Rad1ff170965d:01 volatile 的作用是什么？
+  - R78a8da41dbd8:01 volatile 的作用是什么？
+  - R1df4bfa68987:01 volatile 的作用是什么？
+
+## java.conc.pool（3 组完全同形）
+- `线程池的拒绝策略有哪些`
+  - R914edd5b38ae:01 线程池的拒绝策略有哪些？
+  - Rb2c678fa8b5f:01 线程池的拒绝策略有哪些？
+  - R95ad1f7d670b:01 线程池的拒绝策略有哪些？
+  - Ra7a757a42b56:01 线程池的拒绝策略有哪些？
+- `线程池的核心参数有哪些`
+  - Rd99d7c113c19:01 线程池的核心参数有哪些？
+  - R03565cbe493e:01 线程池的核心参数有哪些？
+  - R0d35ee653fac:01 线程池的核心参数有哪些？
+- `线程池讲一下`
+  - R2e071094dbff:01 线程池讲一下。
+  - R77a4c1fd6181:01 线程池讲一下？
+
+## java.conc.problem（1 组完全同形）
+- `死锁怎么排查`
+  - R941756c0ae1b:01 死锁怎么排查？
+  - Rc1ae026f3c4b:01 死锁怎么排查？
+
+## java.jvm.gc（1 组完全同形）
+- `垃圾回收器讲一下`
+  - Rc7d0f0eed31f:01 垃圾回收器讲一下？
+  - Rd98904abd274:01 垃圾回收器讲一下？
+
+## llm.transformer（2 组完全同形）
+- `transformer架构`
+  - R695bd2ae80c6:01 介绍一下 Transformer 架构。
+  - R37c38a13913a:01 介绍一下 Transformer 架构。
+  - R3d53beef8f40:01 讲一下 Transformer 架构。
+- `transformer`
+  - R0bedb70fb1dd:01 介绍一下 Transformer。
+  - R7ae4b1cf2eb8:01 介绍一下 Transformer。
+
+## mysql.index（9 组完全同形）
+- `主键索引和普通索引有什么区别`
+  - Rad5c87d8026e:01 主键索引和普通索引有什么区别？
+  - Rd0721b137f11:01 主键索引和普通索引有什么区别？
+- `索引失效的原因有哪些`
+  - Rcfa4a38575dd:01 索引失效的原因有哪些？
+  - R74e67c2fe750:01 索引失效的原因有哪些？
+- `什么是索引`
+  - Rc2919146ecaf:03 什么是索引？
+  - R297db8b5ff89:01 什么是索引？
+- `索引底层的数据结构是什么`
+  - R65c3cd82a05b:01 索引底层的数据结构是什么？
+  - Rf8d5e95c646a:01 索引底层的数据结构是什么？
+- `索引`
+  - R600081e447c0:01 索引
+  - R656169b46d9d:01 介绍一下索引。
+- `mysql的索引结构是什么`
+  - R50b701b4f2cb:01 MySQL 的索引结构是什么？
+  - R7eb9ebf125b7:01 MySQL 的索引结构是什么？
+- `聚簇索引和非聚簇索引有什么区别`
+  - R8fcb1b21b19d:01 聚簇索引和非聚簇索引有什么区别？
+  - R7d16accf9389:01 聚簇索引和非聚簇索引有什么区别？
+- `索引失效的情况有哪些`
+  - Ra42e42b39f49:01 索引失效的情况有哪些？
+  - Ref5b5d2eafd6:01 索引失效的情况有哪些？
+- `为什么使用b+树`
+  - R637b6cf35b66:01 为什么使用 B+ 树？
+  - Rf43a20a88f42:01 为什么使用 B+ 树？
+
+## mysql.lock（2 组完全同形）
+- `乐观锁和悲观锁有什么区别`
+  - R87a7bd3889d6:01 乐观锁和悲观锁有什么区别？
+  - R277dda1a9790:01 乐观锁和悲观锁有什么区别？
+  - R88d03c1a553a:01 乐观锁和悲观锁有什么区别？
+- `mysql的锁有哪些`
+  - Raca6a3eb1eca:01 MySQL 的锁有哪些？
+  - R4316048d096b:01 MySQL 的锁有哪些？
+
+## mysql.mvcc（1 组完全同形）
+- `mvcc原理`
+  - R09f7c0be5d3b:01 MVCC 原理。
+  - Re1d974e59390:01 MVCC 原理
+
+## mysql.sql（1 组完全同形）
+- `慢sql怎么排查`
+  - R823eef53977a:01 慢 SQL 怎么排查？
+  - Ra7ed26a06de7:01 慢 SQL 怎么排查？
+  - Rc1232788c705:01 慢 SQL 怎么排查？
+
+## mysql.transaction（4 组完全同形）
+- `mysql事务的隔离级别有哪些`
+  - Rd75b324cc8b9:01 MySQL 事务的隔离级别有哪些？
+  - R0f3c74f2ff22:01 MySQL 事务的隔离级别有哪些？
+  - R573c9921bd08:01 MySQL 事务的隔离级别有哪些？
+- `mysql的事务`
+  - R51d6505aee3c:01 说一下 MySQL 的事务。
+  - R071083011f7c:01 聊聊 MySQL 的事务。
+- `mysql事务隔离级别有哪些`
+  - R8ecaadece624:01 MySQL 事务隔离级别有哪些？
+  - R7b4b23b223aa:01 MySQL 事务隔离级别有哪些？
+- `mysql的事务隔离级别有哪些`
+  - R5de16e47d88f:01 MySQL 的事务隔离级别有哪些？
+  - R0b7aa43c9ef6:01 MySQL 的事务隔离级别有哪些？
+
+## net.http（2 组完全同形）
+- `url从输入到渲染的整个流程是怎样的`
+  - R9b99da559cbb:01 URL 从输入到渲染的整个流程是怎样的？
+  - R31b0806286fd:01 URL 从输入到渲染的整个流程是怎样的？
+- `输入url访问网页的网络过程是怎样的`
+  - Rfcff6642f2b3:01 输入 URL 访问网页的网络过程是怎样的？
+  - R9ff0c1b5dccf:01 输入 URL 访问网页的网络过程是怎样的？
+
+## net.https（3 组完全同形）
+- `http和https的区别是什么`
+  - R56dd61d07f6e:01 HTTP 和 HTTPS 的区别是什么？
+  - Rea034063941f:01 HTTP 和 HTTPS 的区别是什么？
+  - Rab9b4eaf835c:01 HTTP 和 HTTPS 的区别是什么？
+  - R0218ee5e7201:01 HTTP 和 HTTPS 的区别是什么？
+  - Rdcb74ff6469e:01 http 和 https 的区别是什么？
+  - R55f67ae71533:01 HTTP 和 HTTPS 的区别是什么？
+- `http和https有什么区别`
+  - R2a86df118c24:01 HTTP 和 HTTPS 有什么区别？
+  - R522a4aaac9ce:01 HTTP 和 HTTPS 有什么区别？
+  - Re33d8ba289d3:01 HTTP 和 HTTPS 有什么区别？
+  - R8d0e130bc427:01 HTTP 和 HTTPS 有什么区别？
+- `http和https的区别`
+  - Rdc04965a8341:01 讲讲 HTTP 和 HTTPS 的区别？
+  - Rf77e8efe5ab4:01 HTTP 和 HTTPS 的区别？
+
+## net.tcp（3 组完全同形）
+- `tcp和udp有什么区别`
+  - Rfebd5ce42ddf:02 TCP 和 UDP 有什么区别？
+  - Rd515e293b2a1:01 TCP 和 UDP 有什么区别？
+  - R51990f40e6d1:01 TCP 和 UDP 有什么区别？
+  - R5247aef72234:01 TCP 和 UDP 有什么区别？
+  - R1f8408ea1947:01 TCP 和 UDP 有什么区别？
+  - R40bbf52cee2b:01 TCP 和 UDP 有什么区别？
+  - Rf7344da93ebb:01 TCP 和 UDP 有什么区别？
+- `tcp和udp的区别是什么`
+  - R0d03c52c217b:02 TCP 和 UDP 的区别是什么？
+  - R76a0834cef11:01 TCP 和 UDP 的区别是什么？
+  - Rcaca553328a7:01 TCP 和 UDP 的区别是什么？
+  - Ra6d021785ce3:01 TCP 和 UDP 的区别是什么？
+- `tcp的三次握手过程是怎样的`
+  - Rda86756edbf7:01 TCP 的三次握手过程是怎样的？
+  - R783643029a40:01 TCP 的三次握手过程是怎样的？
+
+## os.kernel（2 组完全同形）
+- `用户态和内核态的区别是什么`
+  - R2f28bc7e2e53:01 用户态和内核态的区别是什么？
+  - R1e4bc4e1c921:01 用户态和内核态的区别是什么？
+  - Ra5b566e85118:01 用户态和内核态的区别是什么？
+- `用户态和内核态有什么区别`
+  - R43f952f6223c:02 用户态和内核态有什么区别？
+  - R1403c96c9838:01 用户态和内核态有什么区别？
+
+## os.memory（2 组完全同形）
+- `什么是虚拟内存`
+  - R94728508b683:01 什么是虚拟内存？
+  - R2ac9c2145c16:01 什么是虚拟内存？
+  - Rcc1281a533c5:01 什么是虚拟内存？
+  - R5bfa6a227227:01 什么是虚拟内存？
+- `虚拟内存和物理内存是什么`
+  - R71ccd2080509:01 虚拟内存和物理内存是什么？
+  - Rb7ef06a028f6:01 虚拟内存和物理内存是什么？
+
+## os.process（9 组完全同形）
+- `进程和线程有什么区别`
+  - R8202ed2bdf97:01 进程和线程有什么区别？
+  - Re31d405d33fa:01 进程和线程有什么区别？
+  - R450c0216eb07:01 进程和线程有什么区别？
+  - R6768e2debd16:01 进程和线程有什么区别？
+  - R36c9c8702aaf:01 进程和线程有什么区别？
+  - R734db102f8d7:01 进程和线程有什么区别？
+  - R83005ba87b1f:01 进程和线程有什么区别？
+  - R37923e40477a:01 进程和线程有什么区别？
+  - Ra606d9bfde36:01 进程和线程有什么区别？
+- `进程和线程的区别是什么`
+  - Rd9601831d65c:01 进程和线程的区别是什么？
+  - R44907726ed43:01 进程和线程的区别是什么？
+  - Rb47daf6b1758:01 进程和线程的区别是什么？
+  - R1acb21a1f54b:01 进程和线程的区别是什么？
+  - R95c2312546b1:01 进程和线程的区别是什么？
+  - R8dc9ff362e29:01 进程和线程的区别是什么？
+- `线程和进程的区别是什么`
+  - R0395746cc011:01 线程和进程的区别是什么？
+  - R6def8e29ed68:01 线程和进程的区别是什么？
+  - Rc1b94222a32a:01 线程和进程的区别是什么？
+- `进程线程协程的区别是什么`
+  - R56f2daa9208a:01 进程、线程、协程的区别是什么？
+  - Rabd3d189c249:01 进程、线程、协程的区别是什么？
+- `进程线程协程有什么区别`
+  - R25cfa642f28f:01 进程、线程、协程有什么区别？
+  - R1f48ce1c91e7:01 进程、线程、协程有什么区别？
+- `进程线程协程的区别`
+  - R536a30977e76:01 说一下进程、线程、协程的区别？
+  - R7f02359785fe:01 聊聊进程、线程、协程的区别。
+- `进程调度算法有哪些`
+  - R0c70774e0a6d:01 进程调度算法有哪些？
+  - R31af5342dd69:01 进程调度算法有哪些？
+- `进程间通信有哪些方式`
+  - R7011a6898bad:01 进程间通信有哪些方式？
+  - R09d88eb72cab:01 进程间通信有哪些方式？
+- `进程之间的通信方式有哪些`
+  - Rd22a85d46eae:01 进程之间的通信方式有哪些？
+  - Rb1b004afcebb:01 进程之间的通信方式有哪些？
+
+## rag.basic（3 组完全同形）
+- `rag`
+  - R5ae2512a74fc:01 讲讲 RAG。
+  - Ra0845f98c43a:01 RAG
+  - Rf59b404af9db:01 讲一下 RAG。
+- `rag是什么`
+  - R58732a177c52:01 RAG 是什么？
+  - R9b95a19dfd9c:01 RAG 是什么？
+- `什么是rag`
+  - Rf02006b22be5:01 什么是 RAG？
+  - R93f5f4d4f725:01 什么是 RAG？
+
+## rag.chunk（1 组完全同形）
+- `chunk`
+  - Ra42395764c00:01 chunk
+  - R15650901d868:01 chunk
+
+## rag.engineering（1 组完全同形）
+- `同业务线下各业务模块开发agent是否复用同一套知识库rag接口`
+  - R56049cd91cf5:01 同业务线下各业务模块开发 Agent，是否复用同一套知识库 RAG 接口？
+  - R0e5e2cb1b175:01 同业务线下各业务模块开发 Agent，是否复用同一套知识库 RAG 接口？
+
+## rag.flow（1 组完全同形）
+- `rag是怎么实现的`
+  - R37658c954c2c:01 RAG 是怎么实现的？
+  - R6b60a81b444a:01 RAG 是怎么实现的？
+  - R7d96a4080be4:01 RAG 是怎么实现的？
+
+## redis.cache（2 组完全同形）
+- `什么是缓存穿透`
+  - R29b00e1798f5:01 什么是缓存穿透？
+  - R1c7785d4a109:01 什么是缓存穿透？
+- `缓存穿透缓存击穿缓存雪崩分别是什么`
+  - R8a3a57d8bb20:01 缓存穿透、缓存击穿、缓存雪崩分别是什么？
+  - Rcb58087d7db3:01 缓存穿透、缓存击穿、缓存雪崩分别是什么？
+
+## redis.consistency（1 组完全同形）
+- `如何保证redis和mysql的数据一致性`
+  - R40eb8debf254:01 如何保证 Redis 和 MySQL 的数据一致性？
+  - R788d319bd11e:01 如何保证 Redis 和 MySQL 的数据一致性？
+
+## redis.data（2 组完全同形）
+- `redis有哪些数据类型`
+  - R583bade35e3d:01 Redis 有哪些数据类型？
+  - Re260e89f983e:01 简单说一下 Redis 有哪些数据类型。
+- `redis的数据类型有哪些`
+  - R5b1a40f3730c:01 Redis 的数据类型有哪些？
+  - R014e7646ea95:01 Redis 的数据类型有哪些？
+
+## redis.perf（2 组完全同形）
+- `redis为什么快`
+  - R51135c9e7928:01 Redis 为什么快？
+  - R01f98c89d136:01 Redis 为什么快？
+  - R8234c9502a63:01 Redis 为什么快？
+  - R80cb14fb8738:01 Redis 为什么快？
+  - R77b5ea2fb29b:01 Redis 为什么快？
+- `redis为什么这么快`
+  - R26a944a638c0:01 Redis 为什么这么快？
+  - Rf09b052643fc:01 Redis 为什么这么快？
+
+## redis.persist（2 组完全同形）
+- `redis的持久化是怎样的`
+  - Rd13d46db1d4f:01 Redis 的持久化是怎样的？
+  - R2e140e65947a:01 Redis 的持久化是怎样的？
+- `redis的持久化机制有哪些`
+  - R491101461852:01 Redis 的持久化机制有哪些？
+  - Rcf4a17a63936:01 说说 Redis 的持久化机制有哪些？
+
+## spring.circular（1 组完全同形）
+- `spring是怎么解决循环依赖的`
+  - R07f3c3344852:01 Spring 是怎么解决循环依赖的？
+  - R7bad512246f7:01 Spring 是怎么解决循环依赖的？
+
+## spring.ioc（1 组完全同形）
+- `bean的生命周期是怎样的`
+  - R5c466d795a3e:01 bean 的生命周期是怎样的？
+  - R9518e219a4a4:01 Bean 的生命周期是怎样的？
+  - R6f84c7cfbbdd:01 Bean 的生命周期是怎样的？
+
+# 近文候选（阈值 0.8，仅相似，不等于等价；最多 5000 对）
+
+- 0.987 `agent.coding` Rbb611c01f734:01「有没有观察过同一个模型在不同 code agent 上的表现？你觉得为什么会有不同的表现？」 ≈ Rfde8c9f59a71:01「有没有观察过同一个模型在不同 code agent 的表现？你觉得为什么会有不同的表现？」
+- 0.982 `agent.coding` R753b075d2ce4:01「那个类似 Claude Code 的本地代码智能体（Harness）是你自己写的吗？是参考了什么内容，还是基于自己的理解写的？」 ≈ R83a73a252f7d:01「这个类似 Claude Code 的本地代码智能体（Harness）是你自己写的吗？是参考了什么内容，还是基于自己的理解写的？」
+- 0.980 `java.exception` R0d60c1153414:01「Java 中的 Error 和 Exception 有什么区别？」 ≈ R4e8070645fec:01「Java 的 Error 和 Exception 有什么区别？」
+- 0.974 `agent.memory` Ra6fb90f8137f:01「讲一下你 code agent 的 memory 设计」 ≈ Ra758f2dda74c:01「讲一下你的 code agent 的 memory 设计」
+- 0.974 `sys.arch` Rdde065ac779b:01「业务系统的分布式锁如何设计的？作用是什么？」 ≈ R8b9ecbade30a:01「业务系统里的分布式锁如何设计的？作用是什么？」
+- 0.974 `java.conc.lock` Rbe7a1b52b816:01「synchronized 的底层原理是什么？」 ≈ Rf3eaef73f294:01「synchronized 底层原理是什么？」
+- 0.974 `spring.boot` Rc77c593ded7d:01「Spring Boot 自动装配原理是什么？」 ≈ R8f9127a9af97:01「Spring Boot 的自动装配原理是什么？」
+- 0.970 `java.coll.chm` R0e196dca97fe:01「ConcurrentHashMap 1.7 的 put 和 get 操作是怎样的？」 ≈ Rc2c559108063:01「ConcurrentHashMap 1.8 的 put 和 get 操作是怎样的？」
+- 0.970 `redis.perf` Ra3250634f354:01「Redis 大 key 会带来什么问题？」 ≈ Rb176a5c3ed74:01「Redis 的大 key 会带来什么问题？」
+- 0.969 `java.conc.lock` R7f8cf41dd8dc:01「synchronized 与 ReentrantLock 的区别是什么？」 ≈ Rdf9da3f2050c:01「synchronized 和 ReentrantLock 的区别是什么？」
+- 0.968 `agent.arch` R63f664a1c8f3:01「checkpoint 是如何设计的？」 ≈ Rce61d059cf2a:01「Checkpoint 如何设计的？」
+- 0.966 `mysql.transaction` R8ecaadece624:01「MySQL 事务隔离级别有哪些？」 ≈ Rd75b324cc8b9:01「MySQL 事务的隔离级别有哪些？」
+- 0.966 `mysql.transaction` R8ecaadece624:01「MySQL 事务隔离级别有哪些？」 ≈ R5de16e47d88f:01「MySQL 的事务隔离级别有哪些？」
+- 0.966 `mysql.transaction` R8ecaadece624:01「MySQL 事务隔离级别有哪些？」 ≈ R0f3c74f2ff22:01「MySQL 事务的隔离级别有哪些？」
+- 0.966 `mysql.transaction` R8ecaadece624:01「MySQL 事务隔离级别有哪些？」 ≈ R573c9921bd08:01「MySQL 事务的隔离级别有哪些？」
+- 0.966 `mysql.transaction` R8ecaadece624:01「MySQL 事务隔离级别有哪些？」 ≈ R0b7aa43c9ef6:01「MySQL 的事务隔离级别有哪些？」
+- 0.966 `mysql.transaction` Rd75b324cc8b9:01「MySQL 事务的隔离级别有哪些？」 ≈ R7b4b23b223aa:01「MySQL 事务隔离级别有哪些？」
+- 0.966 `mysql.transaction` R5de16e47d88f:01「MySQL 的事务隔离级别有哪些？」 ≈ R7b4b23b223aa:01「MySQL 事务隔离级别有哪些？」
+- 0.966 `mysql.transaction` R0f3c74f2ff22:01「MySQL 事务的隔离级别有哪些？」 ≈ R7b4b23b223aa:01「MySQL 事务隔离级别有哪些？」
+- 0.966 `mysql.transaction` R7b4b23b223aa:01「MySQL 事务隔离级别有哪些？」 ≈ R573c9921bd08:01「MySQL 事务的隔离级别有哪些？」
+- 0.966 `mysql.transaction` R7b4b23b223aa:01「MySQL 事务隔离级别有哪些？」 ≈ R0b7aa43c9ef6:01「MySQL 的事务隔离级别有哪些？」
+- 0.966 `agent.skill` R37dd5b284fce:01「MCP 和 Skill 有什么区别？」 ≈ Rb7fef36df9b4:01「MCP 和 Skills 有什么区别？」
+- 0.966 `java.conc.basic` R06e8f5c61b9a:01「了解 ThreadLocal 吗？」 ≈ R3a9fdfa5e37d:01「你了解 ThreadLocal 吗？」
+- 0.963 `mysql.index` R50b701b4f2cb:01「MySQL 的索引结构是什么？」 ≈ R591c191a825f:01「MySQL 中的索引结构是什么？」
+- 0.963 `mysql.index` R591c191a825f:01「MySQL 中的索引结构是什么？」 ≈ R7eb9ebf125b7:01「MySQL 的索引结构是什么？」
+- 0.963 `java.jvm.memory` R44e521b4be55:01「JVM 内存区域是怎么划分的？」 ≈ R821e1f631065:01「JVM 的内存区域是怎么划分的？」
+- 0.963 `mysql.arch` R5b7d81bb78fa:01「MySQL 的存储引擎有哪些？」 ≈ Rc99f28f3c412:01「MySQL 的存储引擎都有哪些？」
+- 0.963 `mq.kafka` Re1b1c645311d:01「Kafka 怎么保证消息不丢失？」 ≈ Rcc7cc7aa9026:01「Kafka 怎么保证消息不丢？」
+- 0.962 `java.coll.chm` Rb852b9e035a1:01「ConcurrentHashMap 是如何保证线程安全的？」 ≈ Rc937e4038315:01「ConcurrentHashMap 如何保证线程安全？」
+- 0.962 `java.coll.chm` Rb852b9e035a1:01「ConcurrentHashMap 是如何保证线程安全的？」 ≈ R0e97931ed031:01「ConcurrentHashMap 如何保证线程安全？」
+- 0.960 `mq.basic` Rf7f87343fad9:01「为什么选用 RabbitMQ？」 ≈ R0f24201e0957:01「为什么选 RabbitMQ？」
+- 0.960 `os.process` R56f2daa9208a:01「进程、线程、协程的区别是什么？」 ≈ R0344354e33ee:01「进程、线程和协程的区别是什么？」
+- 0.960 `os.process` R25cfa642f28f:02「多进程之间的通信方式有哪些？」 ≈ Rd22a85d46eae:01「进程之间的通信方式有哪些？」
+- 0.960 `os.process` R25cfa642f28f:02「多进程之间的通信方式有哪些？」 ≈ Rb1b004afcebb:01「进程之间的通信方式有哪些？」
+- 0.960 `os.process` R0344354e33ee:01「进程、线程和协程的区别是什么？」 ≈ Rabd3d189c249:01「进程、线程、协程的区别是什么？」
+- 0.960 `java.conc.memory` Ra94565a31683:01「volatile 有什么作用？」 ≈ Rd53d15949221:01「volatile 有什么用？」
+- 0.959 `agent.basic` R50e848dd1bf8:01「你觉得现在大家都在讲的围绕大模型的 Harness 工程，到底是一个什么概念？」 ≈ R76429d29b701:01「你觉得现在大家都在讲的围绕大模型的「Harness」工程，它到底是一个什么概念？」
+- 0.958 `java.coll.chm` Rbbba52656633:01「ConcurrentHashMap 的实现原理是什么？」 ≈ R480fbd11ab63:01「ConcurrentHashMap 的原理是什么？」
+- 0.958 `java.coll.chm` Rbbba52656633:01「ConcurrentHashMap 的实现原理是什么？」 ≈ R9b30bf79b399:01「ConcurrentHashMap 的原理是什么？」
+- 0.958 `java.coll.chm` Rbacc6a1b75b8:01「ConcurrentHashMap 的工作原理是什么？」 ≈ R480fbd11ab63:01「ConcurrentHashMap 的原理是什么？」
+- 0.958 `java.coll.chm` Rbacc6a1b75b8:01「ConcurrentHashMap 的工作原理是什么？」 ≈ R9b30bf79b399:01「ConcurrentHashMap 的原理是什么？」
+- 0.958 `agent.skill` R1b6de2d2c246:01「Agent 的 skills 功能原理是什么？你是怎么设计和实现 skills 体系的？」 ≈ R000280a8ed5a:01「Agent 的 skills 功能原理是什么？怎么设计和实现 skills 体系？」
+- 0.957 `mysql.index` R0c9dca3f4b33:01「为什么用 B+ 树不用 B 树？」 ≈ Re33e4b6526ac:01「为什么使用 B+ 树不用 B 树？」
+- 0.957 `fund.project` Reaee6bfd6a53:01「项目1 主要解决什么问题？」 ≈ R42632a385d2b:01「项目1主要解决了什么问题？」
+- 0.957 `fund.project` R3df2e313f986:01「项目1 主要解决什么问题？」 ≈ R42632a385d2b:01「项目1主要解决了什么问题？」
+- 0.957 `net.dns` Rfe717bf3520d:01「DNS 解析的过程是什么？」 ≈ Rd9066b6b282f:01「DNS 解析的全过程是什么？」
+- 0.957 `net.https` R4dcdcaca1fd2:01「HTTPS 是怎么加密的？」 ≈ R34a8441cedc7:01「HTTPS 是怎么做加密的？」
+- 0.957 `os.process` R25cfa642f28f:01「进程、线程、协程有什么区别？」 ≈ R87599e1870eb:01「进程、线程和协程有什么区别？」
+- 0.957 `os.process` R87599e1870eb:01「进程、线程和协程有什么区别？」 ≈ R1f48ce1c91e7:01「进程、线程、协程有什么区别？」
+- 0.957 `java.conc.pool` Rb993f07b8013:01「线程池的核心参数都有哪些？」 ≈ Rd99d7c113c19:01「线程池的核心参数有哪些？」
+- 0.957 `java.conc.pool` Rb993f07b8013:01「线程池的核心参数都有哪些？」 ≈ R03565cbe493e:01「线程池的核心参数有哪些？」
+- 0.957 `java.conc.pool` Rb993f07b8013:01「线程池的核心参数都有哪些？」 ≈ R0d35ee653fac:01「线程池的核心参数有哪些？」
+- 0.955 `agent.arch` Rf8539b9f15ed:01「首次生成和多轮补充的链路路由是怎么区分和实现的？」 ≈ R9cef591077f0:01「首次生成和多轮补充的链路路由怎么区分和实现？」
+- 0.952 `algo.design` R095a37b55cd8:01「LRU Cache，要求键值对经过 x 秒后自动过期」 ≈ Ra062bb713f9f:01「LRU Cache，键值对经过 x 秒后自动过期」
+- 0.952 `rag.flow` R1de43a1bc144:01「RAG 完整流程是什么？」 ≈ R0215b4e20d89:01「RAG 的完整流程是什么？」
+- 0.952 `redis.perf` R142f9820fc60:01「Redis 是单线程吗？」 ≈ R26ac0e734b1f:01「Redis 是单线程的吗？」
+- 0.952 `llm.kv` R6bc69fd5913b:01「KV Cache 了解吗？」 ≈ R6fea6ec71048:01「KV cache 有了解吗？」
+- 0.952 `algo.stack` Re134f8d08670:01「用两个栈实现一个队列」 ≈ Rbdce45fba209:01「使用两个栈实现一个队列」
+- 0.950 `redis.consistency` Re3be9ab308eb:01「Redis 和 MySQL 的一致性怎么保证？」 ≈ R9317f257e638:01「Redis 和 MySQL 的数据一致性怎么保证？」
+- 0.950 `agent.safety` R904662295276:01「如果接远程模型，代码内容不是还是发出去了？」 ≈ Rf9a7448fb44a:01「如果接远程模型，代码内容不是还是发出去了？（追问）」
+- 0.950 `java.conc.lock` R51743f59659b:01「ReentrantLock 的原理是什么？」 ≈ Rc515b6d36d5f:01「ReentrantLock 的实现原理是什么？」
+- 0.947 `rag.eval` Rb0f53a48ca53:01「如何评估 RAG 的效果？」 ≈ R9ec818e9708c:01「如何评估 RAG 效果？」
+- 0.947 `mysql.mvcc` R21da0231524e:01「可重复读怎么实现的？」 ≈ R4ee71f757a56:01「可重复读是怎么实现的？」
+- 0.947 `mysql.mvcc` R5a38774d431b:01「MVCC 原理是什么？」 ≈ R75445b065885:01「MVCC 的原理是什么？」
+- 0.947 `algo.linkedlist` Rf3aa69652824:01「判断单链表是否有环」 ≈ R11ec6b623a07:01「判断单向链表是否有环」
+- 0.947 `rag.embed` Rb554562036ee:01「向量化用的什么模型？」 ≈ Ra596b34ff069:01「你向量化用的什么模型？」
+- 0.947 `java.conc.lock` Rbe7a1b52b816:01「synchronized 的底层原理是什么？」 ≈ Rb0536792b919:01「synchronized 的原理是什么？」
+- 0.944 `redis.data` Rd4ac0a7e3e73:01「Redis set 底层数据结构是什么？」 ≈ Ra4cb66793bc3:01「Redis Zset 底层的数据结构是什么？」
+- 0.944 `mq.basic` Rf29ee231d83d:01「RabbitMQ 在项目中起什么作用？」 ≈ R8350fca3618c:01「RabbitMQ 在项目中主要起什么作用？」
+- 0.944 `java.conc.basic` Rc4ab6245f670:01「ThreadLocal 的底层原理是什么？」 ≈ R83bc051200eb:01「ThreadLocal 的原理是什么？」
+- 0.944 `java.conc.basic` Rdeb262b22024:01「ThreadLocal 的实现原理是什么？」 ≈ R83bc051200eb:01「ThreadLocal 的原理是什么？」
+- 0.941 `agent.intent` R685986df6910:01「意图识别怎么做的？」 ≈ R4ce23a1fa141:01「意图识别是怎么做的？」
+- 0.941 `mysql.transaction` Rf21ec43b7469:01「MySQL 默认的事务隔离级别是什么？」 ≈ R682eb3b4ba31:01「MySQL 的默认事务隔离级别是什么？」
+- 0.941 `algo.linkedlist` R7a73ef28c6c8:01「判断链表是否有环」 ≈ Rf3aa69652824:01「判断单链表是否有环」
+- 0.941 `java.conc.memory` Ra8c75a81291a:01「说一下 volatile 和 synchronized 的区别。」 ≈ R8ce65825820e:01「volatile 和 synchronized 的区别是什么？」
+- 0.941 `agent.framework` R96c3b4302733:01「LangChain 和 LangGraph 有什么区别？」 ≈ R0c4485a7b0fe:01「LangChain 和 LangGraph 有什么区别和关联？」
+- 0.941 `agent.framework` R0c4485a7b0fe:01「LangChain 和 LangGraph 有什么区别和关联？」 ≈ R7f7c2529fa3e:01「LangChain 和 LangGraph 有什么区别？」
+- 0.941 `spring.circular` R07f3c3344852:01「Spring 是怎么解决循环依赖的？」 ≈ R7a9a3fcbb184:01「Spring 是怎么解决循环依赖问题的？」
+- 0.941 `spring.circular` R7a9a3fcbb184:01「Spring 是怎么解决循环依赖问题的？」 ≈ R7bad512246f7:01「Spring 是怎么解决循环依赖的？」
+- 0.941 `java.coll.hashmap` R5a9de2583195:01「HashMap 的结构和原理是什么？」 ≈ Rade631e2c1b8:01「HashMap 的底层结构和原理是什么？」
+- 0.941 `java.coll.hashmap` Rc9aae5e24c4e:01「HashMap 的结构和原理是什么？」 ≈ Rade631e2c1b8:01「HashMap 的底层结构和原理是什么？」
+- 0.941 `java.coll.hashmap` Radce8e6a0df3:01「HashMap put 的流程是怎样的？」 ≈ Rbf78c84debe2:01「HashMap 的 put 流程是怎样的？」
+- 0.938 `agent.basic` R604a36f3be09:01「一个 Agent 应该包含哪些核心模块？」 ≈ R5ec931d5fed8:01「一个 Agent 应该包含哪些模块？」
+- 0.938 `agent.arch` R03f3752b6ebd:01「Agent Loop 一般什么时候结束？」 ≈ R3f9f71a50aac:01「Agent Loop 什么时候结束？」
+- 0.938 `mysql.transaction` R26b2a0a27424:01「MySQL 的四种隔离级别是什么？」 ≈ Rf99a75c7a3a3:01「MySQL 的四种事务隔离级别是什么？」
+- 0.938 `java.coll.hashmap` Rb736a4e5fc8e:01「HashMap 的扩容流程是怎样的？」 ≈ Ra8817c2dfe0e:01「HashMap 的扩容过程是怎样的？」
+- 0.938 `java.coll.hashmap` Ra7492053be44:01「HashMap 的底层数据结构是什么？」 ≈ R9893807fd252:01「HashMap 的底层结构是什么？」
+- 0.938 `java.coll.hashmap` Ra7492053be44:01「HashMap 的底层数据结构是什么？」 ≈ Rbc76960bcd5a:01「HashMap 的数据结构是什么？」
+- 0.938 `java.coll.hashmap` R9893807fd252:01「HashMap 的底层结构是什么？」 ≈ Rd28a11de9b0e:01「HashMap 的底层结构是什么样的？」
+- 0.935 `java.coll.hashmap` Rbc5157cc3fe8:01「HashMap 的 put 方法是怎么实现的（HashMap 的工作原理）？」 ≈ R1ed60ba36875:01「HashMap 的 get 方法是怎么实现的（HashMap 的工作原理）？」
+- 0.933 `algo.tree` R1a78fe74c95f:01「二叉树层序遍历」 ≈ Rc592fa7798e3:01「二叉树的层序遍历」
+- 0.933 `algo.tree` R1a78fe74c95f:01「二叉树层序遍历」 ≈ R4de0250ef45d:01「二叉树的层序遍历」
+- 0.933 `algo.tree` Rc592fa7798e3:01「二叉树的层序遍历」 ≈ Ra73b1a3c44c3:01「二叉树层序遍历」
+- 0.933 `algo.tree` Ra73b1a3c44c3:01「二叉树层序遍历」 ≈ R4de0250ef45d:01「二叉树的层序遍历」
+- 0.933 `mysql.transaction` Rd75b324cc8b9:01「MySQL 事务的隔离级别有哪些？」 ≈ R5de16e47d88f:01「MySQL 的事务隔离级别有哪些？」
+- 0.933 `mysql.transaction` Rd75b324cc8b9:01「MySQL 事务的隔离级别有哪些？」 ≈ R0b7aa43c9ef6:01「MySQL 的事务隔离级别有哪些？」
+- 0.933 `mysql.transaction` R5de16e47d88f:01「MySQL 的事务隔离级别有哪些？」 ≈ R0f3c74f2ff22:01「MySQL 事务的隔离级别有哪些？」
+- 0.933 `mysql.transaction` R5de16e47d88f:01「MySQL 的事务隔离级别有哪些？」 ≈ R573c9921bd08:01「MySQL 事务的隔离级别有哪些？」
+- 0.933 `mysql.transaction` R0f3c74f2ff22:01「MySQL 事务的隔离级别有哪些？」 ≈ R0b7aa43c9ef6:01「MySQL 的事务隔离级别有哪些？」
+- 0.933 `mysql.transaction` R573c9921bd08:01「MySQL 事务的隔离级别有哪些？」 ≈ R0b7aa43c9ef6:01「MySQL 的事务隔离级别有哪些？」
+- 0.933 `mysql.index` R637b6cf35b66:01「为什么使用 B+ 树？」 ≈ R71fdc8cd58cd:01「为什么用 B+ 树？」
+- 0.933 `mysql.index` R71fdc8cd58cd:01「为什么用 B+ 树？」 ≈ Rf43a20a88f42:01「为什么使用 B+ 树？」
+- 0.933 `redis.consistency` R4dbf26dfac45:01「怎么保证数据库和缓存之间的一致性？」 ≈ R75a104c0ed6b:01「怎么保证数据库和缓存的一致性？」
+- 0.933 `net.https` R2a86df118c24:01「HTTP 和 HTTPS 有什么区别？」 ≈ R76cc8793d393:01「HTTPS 和 HTTP 有什么区别？」
+- 0.933 `net.https` R522a4aaac9ce:01「HTTP 和 HTTPS 有什么区别？」 ≈ R76cc8793d393:01「HTTPS 和 HTTP 有什么区别？」
+- 0.933 `net.https` Re33d8ba289d3:01「HTTP 和 HTTPS 有什么区别？」 ≈ R76cc8793d393:01「HTTPS 和 HTTP 有什么区别？」
+- 0.933 `net.https` R8d0e130bc427:01「HTTP 和 HTTPS 有什么区别？」 ≈ R76cc8793d393:01「HTTPS 和 HTTP 有什么区别？」
+- 0.933 `agent.tool` Rde01e01364bc:01「ToolCard 应该怎么设计？」 ≈ R97535bedb2b9:01「ToolCard 应该怎么设计？（追问）」
+- 0.933 `redis.persist` Re4ba712d1516:01「Redis 的数据持久化机制有哪些？」 ≈ R491101461852:01「Redis 的持久化机制有哪些？」
+- 0.933 `redis.persist` Re4ba712d1516:01「Redis 的数据持久化机制有哪些？」 ≈ Rcf4a17a63936:01「说说 Redis 的持久化机制有哪些？」
+- 0.933 `algo.array` R80416f4f4e0a:01「滑动窗口最大值」 ≈ Rdcb4292a170c:01「滑动窗口的最大值」
+- 0.933 `agent.exec.compare` R701b19859c4a:01「ReAct 和 Plan-and-Execute 模式的区别是什么？」 ≈ Ra5dc0d9ee0d6:01「ReAct 和 Plan-and-Execute 的核心区别是什么？」
+- 0.932 `agent.multi` R55e153513d4e:01「项目中是单 Agent 还是多 Agent 架构？各个子 Agent 的核心任务和分工是什么？」 ≈ Rcf7428634dc9:01「单 Agent 还是多 Agent 架构？各子 Agent 的核心任务和分工是什么？」
+- 0.930 `agent.multi` R4025970bdef6:01「你们是单 Agent 还是多 Agent 架构？各个 Agent 的核心任务和分工是什么？」 ≈ Rcf7428634dc9:01「单 Agent 还是多 Agent 架构？各子 Agent 的核心任务和分工是什么？」
+- 0.929 `redis.expire` Rdd914939860e:01「Redis 的淘汰策略有哪些？」 ≈ Re6eede09f6ff:01「Redis 的内存淘汰策略有哪些？」
+- 0.929 `redis.expire` Rdd914939860e:01「Redis 的淘汰策略有哪些？」 ≈ Rb17bec1bdd44:01「Redis 的过期淘汰策略有哪些？」
+- 0.929 `redis.expire` R9af9231f3181:01「Redis 的过期策略有哪些？」 ≈ Rb17bec1bdd44:01「Redis 的过期淘汰策略有哪些？」
+- 0.929 `redis.data` R4185971aa89f:01「Redis 的基础数据类型有哪些？」 ≈ R5b1a40f3730c:01「Redis 的数据类型有哪些？」
+- 0.929 `redis.data` R4185971aa89f:01「Redis 的基础数据类型有哪些？」 ≈ R014e7646ea95:01「Redis 的数据类型有哪些？」
+- 0.929 `mysql.transaction` Rf33f422fe3e1:01「MySQL 的隔离级别有哪些？」 ≈ Rd75b324cc8b9:01「MySQL 事务的隔离级别有哪些？」
+- 0.929 `mysql.transaction` Rf33f422fe3e1:01「MySQL 的隔离级别有哪些？」 ≈ R5de16e47d88f:01「MySQL 的事务隔离级别有哪些？」
+- 0.929 `mysql.transaction` Rf33f422fe3e1:01「MySQL 的隔离级别有哪些？」 ≈ R0f3c74f2ff22:01「MySQL 事务的隔离级别有哪些？」
+- 0.929 `mysql.transaction` Rf33f422fe3e1:01「MySQL 的隔离级别有哪些？」 ≈ R573c9921bd08:01「MySQL 事务的隔离级别有哪些？」
+- 0.929 `mysql.transaction` Rf33f422fe3e1:01「MySQL 的隔离级别有哪些？」 ≈ R0b7aa43c9ef6:01「MySQL 的事务隔离级别有哪些？」
+- 0.929 `net.tcp` Rda86756edbf7:01「TCP 的三次握手过程是怎样的？」 ≈ R0959d8f6fbf1:01「TCP 三次握手的过程是怎样的？」
+- 0.929 `net.tcp` R0959d8f6fbf1:01「TCP 三次握手的过程是怎样的？」 ≈ R783643029a40:01「TCP 的三次握手过程是怎样的？」
+- 0.929 `redis.lock` R0234478c8ac4:01「Redis 分布式锁具体怎么实现？」 ≈ R3b488df939ff:01「Redis 分布式锁怎么实现？」
+- 0.929 `redis.lock` R3b488df939ff:01「Redis 分布式锁怎么实现？」 ≈ Re64623cd06f9:01「Redis 分布式锁是怎么实现的？」
+- 0.929 `os.process` R54ab3579fe34:01「进程和线程之间的通信方式有哪些？」 ≈ Rff70252a9303:01「进程和线程的通信方式有哪些？」
+- 0.929 `agent.tool` R9fc1226da519:01「为什么只做工具 RAG 还不够？」 ≈ Rfdb12935fa33:01「为什么只做工具 RAG 还不够？（追问）」
+- 0.929 `redis.basic` R9277b238c41d:01「Redis 的应用场景有哪些？」 ≈ R446d2b98678c:01「Redis 的缓存应用场景有哪些？」
+- 0.929 `java.coll.hashmap` Rf2da080a055c:01「HashMap 的实现原理是什么？」 ≈ R1bba83040451:01「HashMap 的原理是什么？」
+- 0.929 `java.coll.hashmap` R1bba83040451:01「HashMap 的原理是什么？」 ≈ R4c6472f2d055:01「HashMap 的底层原理是什么？」
+- 0.929 `java.coll.hashmap` R1bba83040451:01「HashMap 的原理是什么？」 ≈ Ra50544ca784f:01「HashMap 的底层原理是什么？」
+- 0.929 `java.coll.hashmap` R1bba83040451:01「HashMap 的原理是什么？」 ≈ Rafb895784aef:01「HashMap 的底层原理是什么？」
+- 0.929 `java.coll.hashmap` R1bba83040451:01「HashMap 的原理是什么？」 ≈ R6eef75b95cf6:01「HashMap 的工作原理是什么？」
+- 0.929 `spring.ioc` R2b5e124cbe0f:01「Bean 对象的生命周期是怎样的？」 ≈ R5c466d795a3e:01「bean 的生命周期是怎样的？」
+- 0.929 `spring.ioc` R2b5e124cbe0f:01「Bean 对象的生命周期是怎样的？」 ≈ R9518e219a4a4:01「Bean 的生命周期是怎样的？」
+- 0.929 `spring.ioc` R2b5e124cbe0f:01「Bean 对象的生命周期是怎样的？」 ≈ R6f84c7cfbbdd:01「Bean 的生命周期是怎样的？」
+- 0.927 `java.conc.basic` Rdeb262b22024:01「ThreadLocal 的实现原理是什么？」 ≈ Re8b3387ae5d7:01「ThreadLocal 的作用和实现原理是什么？」
+- 0.927 `agent.exec.compare` R90ac4a292343:01「Agent 和 Workflow 有什么区别？」 ≈ R37e6935a4e16:01「多 Agent 和传统 workflow 有什么区别？」
+- 0.927 `agent.exec.compare` Ra9c897f8482e:01「Agent 和 Workflow 有什么区别？」 ≈ R37e6935a4e16:01「多 Agent 和传统 workflow 有什么区别？」
+- 0.926 `agent.exec.compare` R9b193da84aef:01「ReAct 和 Plan-and-Execute 有什么区别？」 ≈ Rc698553e54f8:01「ReAct 和 Plan and Execute 两者有什么区别？」
+- 0.925 `java.conc.lock` Rc9374ce866d3:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ R98a032086be1:01「synchronized 和 ReentrantLock 是干什么的？有什么区别？」
+- 0.925 `java.conc.lock` R42d65b6b02c3:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ R98a032086be1:01「synchronized 和 ReentrantLock 是干什么的？有什么区别？」
+- 0.925 `java.conc.lock` Rf50e846ffb22:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ R98a032086be1:01「synchronized 和 ReentrantLock 是干什么的？有什么区别？」
+- 0.925 `java.conc.lock` Re702cd7ec877:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ R98a032086be1:01「synchronized 和 ReentrantLock 是干什么的？有什么区别？」
+- 0.925 `java.conc.lock` R59be80b36a57:01「Synchronized 和 ReentrantLock 有什么区别？」 ≈ R98a032086be1:01「synchronized 和 ReentrantLock 是干什么的？有什么区别？」
+- 0.925 `java.conc.lock` R7a264baa9325:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ R98a032086be1:01「synchronized 和 ReentrantLock 是干什么的？有什么区别？」
+- 0.925 `java.conc.lock` R45a2ba2d4e92:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ R98a032086be1:01「synchronized 和 ReentrantLock 是干什么的？有什么区别？」
+- 0.925 `java.conc.lock` R98a032086be1:01「synchronized 和 ReentrantLock 是干什么的？有什么区别？」 ≈ Rc4b6d9e1e3db:01「synchronized 和 ReentrantLock 有什么区别？」
+- 0.923 `algo.graph` R8d591a99b0e9:01「岛屿最大面积」 ≈ R6bc4a201a8e0:01「岛屿的最大面积」
+- 0.923 `mysql.lock` Rbf6e2c0039c1:01「乐观锁和悲观锁的区别是什么？」 ≈ Rf0ba0d67ac70:01「乐观锁与悲观锁的区别是什么？」
+- 0.923 `redis.data` Ra7bb2c385ce6:01「Redis 一共有哪些数据结构？」 ≈ R6d50a4f58ebb:01「Redis 有哪些数据结构？」
+- 0.923 `mq.basic` Rf7f87343fad9:01「为什么选用 RabbitMQ？」 ≈ R0e60c2542825:01「为什么使用 RabbitMQ？」
+- 0.923 `net.http` R9f0ac5628c42:01「GET / POST 有什么区别？」 ≈ Rb69fa2619cef:01「GET 和 POST 有什么区别？」
+- 0.923 `net.http` R22ff1ac9afbe:01「能介绍一下 SSE 是什么吗？」 ≈ Rb976091cf467:01「SSE 是什么？」
+- 0.923 `os.process` R56f2daa9208a:01「进程、线程、协程的区别是什么？」 ≈ Re342c31cb97d:01「进程/线程/协程的区别是什么？」
+- 0.923 `os.process` R56f2daa9208a:01「进程、线程、协程的区别是什么？」 ≈ Ra82006e61614:01「进程、线程、协程三者的区别是什么？」
+- 0.923 `os.process` R94e4d2310d73:01「进程之间的通信方式大概有哪些？」 ≈ Rd22a85d46eae:01「进程之间的通信方式有哪些？」
+- 0.923 `os.process` R94e4d2310d73:01「进程之间的通信方式大概有哪些？」 ≈ Rb1b004afcebb:01「进程之间的通信方式有哪些？」
+- 0.923 `os.process` Re342c31cb97d:01「进程/线程/协程的区别是什么？」 ≈ Rabd3d189c249:01「进程、线程、协程的区别是什么？」
+- 0.923 `os.process` Ra82006e61614:01「进程、线程、协程三者的区别是什么？」 ≈ Rabd3d189c249:01「进程、线程、协程的区别是什么？」
+- 0.923 `java.coll.chm` Rf30898743d98:01「HashMap 和 ConcurrentHashMap 有什么区别？」 ≈ Rda69a0247e79:01「HashMap 和 ConcurrentHashMap 的 key 上有什么区别？」
+- 0.923 `java.coll.chm` Rcb17fa6dff1e:01「HashMap 和 ConcurrentHashMap 有什么区别？」 ≈ Rda69a0247e79:01「HashMap 和 ConcurrentHashMap 的 key 上有什么区别？」
+- 0.923 `java.conc.lock` R86c8ac8c0146:01「synchronized 锁的实现原理是什么？」 ≈ Rb0536792b919:01「synchronized 的原理是什么？」
+- 0.923 `redis.perf` R0bb328fe27e3:01「Redis 大 key 怎么解决？」 ≈ R8a246dd092ae:01「Redis 热 key 怎么解决？」
+- 0.923 `llm.hallucination` R47f9a7388f2a:01「怎么抑制幻觉的？」 ≈ Rda0d05f42915:01「怎么抑制幻觉？」
+- 0.923 `spring.boot` Rc77c593ded7d:01「Spring Boot 自动装配原理是什么？」 ≈ R1db3a3f556e0:01「Spring Boot 自动配置的原理是什么？」
+- 0.921 `agent.multi` R4025970bdef6:01「你们是单 Agent 还是多 Agent 架构？各个 Agent 的核心任务和分工是什么？」 ≈ R55e153513d4e:01「项目中是单 Agent 还是多 Agent 架构？各个子 Agent 的核心任务和分工是什么？」
+- 0.920 `mysql.sql` R4b9d36128717:01「数据库中 left join 和 right join 有什么区别？」 ≈ R654694536f26:01「LEFT JOIN 和 RIGHT JOIN 有什么区别？」
+- 0.920 `java.coll.chm` Rc937e4038315:01「ConcurrentHashMap 如何保证线程安全？」 ≈ Re9e711cfb1f1:01「ConcurrentHashMap 如何实现线程安全？」
+- 0.920 `java.coll.chm` R35250dc91aea:01「ConcurrentHashMap 线程安全的原理是什么？」 ≈ R480fbd11ab63:01「ConcurrentHashMap 的原理是什么？」
+- 0.920 `java.coll.chm` R35250dc91aea:01「ConcurrentHashMap 线程安全的原理是什么？」 ≈ R9b30bf79b399:01「ConcurrentHashMap 的原理是什么？」
+- 0.920 `java.coll.chm` Rbbba52656633:01「ConcurrentHashMap 的实现原理是什么？」 ≈ Rbacc6a1b75b8:01「ConcurrentHashMap 的工作原理是什么？」
+- 0.920 `java.coll.chm` Re9e711cfb1f1:01「ConcurrentHashMap 如何实现线程安全？」 ≈ R0e97931ed031:01「ConcurrentHashMap 如何保证线程安全？」
+- 0.919 `agent.arch` Rb2152de0b064:01「讲一下 DeepSeek 的 harness 架构。」 ≈ R68af6d023b6f:01「简述 DeepSeek Harness 架构。」
+- 0.919 `java.conc.lock` Rf3eaef73f294:01「synchronized 底层原理是什么？」 ≈ Rb0536792b919:01「synchronized 的原理是什么？」
+- 0.917 `net.tcp` Re8d4638cc079:01「讲讲 TCP 三次握手与四次挥手。」 ≈ R1e95bbd85d7a:01「讲一下 TCP 三次握手和四次挥手。」
+- 0.917 `agent.context` Re89375065fa6:01「上下文压缩策略是怎么实现的？」 ≈ R7c69a4f0d250:01「上下文压缩是怎么实现的？」
+- 0.917 `rag.flow` Rff4bb5b73db5:01「RAG 的完整工作流程是什么？」 ≈ R0215b4e20d89:01「RAG 的完整流程是什么？」
+- 0.917 `os.process` R0395746cc011:01「线程和进程的区别是什么？」 ≈ R9a0a08a1e11f:01「线程和进程的概念、区别是什么？」
+- 0.917 `os.process` R9a0a08a1e11f:01「线程和进程的概念、区别是什么？」 ≈ R6def8e29ed68:01「线程和进程的区别是什么？」
+- 0.917 `os.process` R9a0a08a1e11f:01「线程和进程的概念、区别是什么？」 ≈ Rc1b94222a32a:01「线程和进程的区别是什么？」
+- 0.917 `agent.tool` R57f2e4fb5a41:01「如果相似工具很多怎么办？」 ≈ R85daa0bd06b0:01「如果相似工具很多怎么办？（追问）」
+- 0.917 `java.conc.pool` R9d2abf73a249:01「线程池的创建销毁原理是什么？」 ≈ R62b6581bcbf9:01「线程池的销毁原理是什么？」
+- 0.917 `llm.transformer` R695bd2ae80c6:01「介绍一下 Transformer 架构。」 ≈ R0bedb70fb1dd:01「介绍一下 Transformer。」
+- 0.917 `llm.transformer` R695bd2ae80c6:01「介绍一下 Transformer 架构。」 ≈ R7ae4b1cf2eb8:01「介绍一下 Transformer。」
+- 0.917 `llm.transformer` R37c38a13913a:01「介绍一下 Transformer 架构。」 ≈ R0bedb70fb1dd:01「介绍一下 Transformer。」
+- 0.917 `llm.transformer` R37c38a13913a:01「介绍一下 Transformer 架构。」 ≈ R7ae4b1cf2eb8:01「介绍一下 Transformer。」
+- 0.917 `llm.transformer` R0bedb70fb1dd:01「介绍一下 Transformer。」 ≈ R3d53beef8f40:01「讲一下 Transformer 架构。」
+- 0.917 `llm.transformer` R3d53beef8f40:01「讲一下 Transformer 架构。」 ≈ R7ae4b1cf2eb8:01「介绍一下 Transformer。」
+- 0.917 `agent.mcp` R728f2a968481:01「MCP 主要解决什么问题？」 ≈ R7982846057d3:01「（追问）MCP 主要解决什么问题？」
+- 0.917 `agent.mcp` R7982846057d3:01「（追问）MCP 主要解决什么问题？」 ≈ Rc75038bb6a92:01「MCP 主要解决什么问题？」
+- 0.917 `llm.sft` R37d96f929c0d:01「SFT 训练数据是如何构造的？」 ≈ Rd89df9c72a59:01「SFT 训练数据如何构造？」
+- 0.914 `redis.consistency` R549d53a8a9ff:01「Redis 和数据库不一致的问题怎么解决？」 ≈ Raddd8817920a:01「Redis 和数据库不一致怎么解决？」
+- 0.912 `agent.basic` Rb1f4e0e7aad1:01「Harness 在你这个项目里面是怎么体现的？你是怎么理解 harness 的？code agent 的 harness 有哪些挑战？」 ≈ Rfb39fb1b6564:01「Harness 在你这个项目里面怎么体现的？你是怎么理解 harness 的？code agent 的 harness 有什么不同吗？」
+- 0.911 `agent.arch` R2aca0619845b:01「有没有用过 Claude Code 的 /btw 指令？如果把它设计到 pico 里面，要怎么实现？」 ≈ R19517201d8c0:01「有没有用过 Claude Code 的 /btw 指令？让我来设计到 pico 里面要怎么实现。」
+- 0.909 `redis.expire` R65c13d82469c:01「Redis 的数据过期和淘汰策略有哪些？」 ≈ Rb17bec1bdd44:01「Redis 的过期淘汰策略有哪些？」
+- 0.909 `mysql.mvcc` R88e29a2993b8:01「MVCC 的实现原理是什么？」 ≈ R75445b065885:01「MVCC 的原理是什么？」
+- 0.909 `sys.arch` Rf51cf77d2b0d:01「什么是幂等？」 ≈ R1804bc8fb300:01「什么是幂等键？」
+- 0.909 `redis.consistency` R735608713d51:01「秒杀系统如何解决超卖问题？」 ≈ R61da851ee63c:01「秒杀如何解决超卖问题？」
+- 0.909 `algo.design` R17ad6b2d792e:01「实现 LRU Cache」 ≈ Rbfd002670bb5:01「实现一个 LRU Cache」
+- 0.909 `sys.distributed.lock` R9368297ade90:01「分布式锁的原理是什么？」 ≈ Re18b9a26a867:01「分布式锁的实现原理是什么？」
+- 0.909 `java.conc.problem` R1ce9ac71954a:01「ThreadLocal 为什么可能造成内存泄漏？」 ≈ R674e833217e3:01「ThreadLocal 为什么可能导致内存泄漏？」
+- 0.909 `agent.skill` R74839cbd46e7:01「MCP 和 Skill 的区别是什么？」 ≈ Rd173905d0d26:01「你觉得 MCP 和 Skill 的区别是什么？」
+- 0.909 `agent.skill` R281f2c20fc92:01「Skill 和 MCP 的区别是什么？」 ≈ R10e2afbd7be4:01「Skill 和 MCP 的区别与联系是什么？」
+- 0.909 `rag.flow` R163b62ba5058:01「RAG 的流程是怎样的？」 ≈ R7c681524da0b:01「RAG 的完整流程是怎样的？」
+- 0.909 `rag.flow` R2367f4f38b75:01「RAG 的整体流程是什么？」 ≈ R69ee84b02537:01「RAG 的总体流程是什么？」
+- 0.909 `rag.flow` R2367f4f38b75:01「RAG 的整体流程是什么？」 ≈ R0215b4e20d89:01「RAG 的完整流程是什么？」
+- 0.909 `rag.retrieve` R01993b72e50b:02「BM25 的原理是什么？」 ≈ R630bf2c2caf0:01「BM25 的实现原理是什么？」
+- 0.909 `os.process` R8202ed2bdf97:01「进程和线程有什么区别？」 ≈ R7b945836ee48:01「进程和线程之间有什么区别？」
+- 0.909 `os.process` Re31d405d33fa:01「进程和线程有什么区别？」 ≈ R7b945836ee48:01「进程和线程之间有什么区别？」
+- 0.909 `os.process` R450c0216eb07:01「进程和线程有什么区别？」 ≈ R7b945836ee48:01「进程和线程之间有什么区别？」
+- 0.909 `os.process` R6768e2debd16:01「进程和线程有什么区别？」 ≈ R7b945836ee48:01「进程和线程之间有什么区别？」
+- 0.909 `os.process` R96fb66168616:01「进程间通信有哪些实现方式？」 ≈ R7011a6898bad:01「进程间通信有哪些方式？」
+- 0.909 `os.process` R96fb66168616:01「进程间通信有哪些实现方式？」 ≈ R09d88eb72cab:01「进程间通信有哪些方式？」
+- 0.909 `os.process` R36c9c8702aaf:01「进程和线程有什么区别？」 ≈ R7b945836ee48:01「进程和线程之间有什么区别？」
+- 0.909 `os.process` R734db102f8d7:01「进程和线程有什么区别？」 ≈ R7b945836ee48:01「进程和线程之间有什么区别？」
+- 0.909 `os.process` R7b945836ee48:01「进程和线程之间有什么区别？」 ≈ R83005ba87b1f:01「进程和线程有什么区别？」
+- 0.909 `os.process` R7b945836ee48:01「进程和线程之间有什么区别？」 ≈ R37923e40477a:01「进程和线程有什么区别？」
+- 0.909 `os.process` R7b945836ee48:01「进程和线程之间有什么区别？」 ≈ Ra606d9bfde36:01「进程和线程有什么区别？」
+- 0.909 `java.coll.hashmap` Rd5e465cdc65b:01「HashMap 的底层结构是怎样的？」 ≈ Rd28a11de9b0e:01「HashMap 的底层结构是什么样的？」
+- 0.909 `java.coll.hashmap` R9893807fd252:01「HashMap 的底层结构是什么？」 ≈ Rade631e2c1b8:01「HashMap 的底层结构和原理是什么？」
+- 0.909 `java.coll.hashmap` R4c6472f2d055:01「HashMap 的底层原理是什么？」 ≈ Rade631e2c1b8:01「HashMap 的底层结构和原理是什么？」
+- 0.909 `java.coll.hashmap` Ra50544ca784f:01「HashMap 的底层原理是什么？」 ≈ Rade631e2c1b8:01「HashMap 的底层结构和原理是什么？」
+- 0.909 `java.coll.hashmap` Rafb895784aef:01「HashMap 的底层原理是什么？」 ≈ Rade631e2c1b8:01「HashMap 的底层结构和原理是什么？」
+- 0.905 `agent.memory` Rc6fbe828142e:01「Agent 的记忆怎么搞？长期、短期分别怎么存？」 ≈ Rc30b8b189b27:01「Agent 的记忆怎么设计？长期、短期分别怎么存储？」
+- 0.905 `redis.consistency` Re1d67e6f403b:01「如何保证 MySQL 和 Redis 的数据一致性？」 ≈ R3d640760cfc1:01「怎么保证 MySQL 和 Redis 的数据一致性？」
+- 0.905 `redis.consistency` R40eb8debf254:01「如何保证 Redis 和 MySQL 的数据一致性？」 ≈ R9ebcc0e4f530:01「如何保证 Redis 和 MySQL 的双写一致性？」
+- 0.905 `redis.consistency` R9ebcc0e4f530:01「如何保证 Redis 和 MySQL 的双写一致性？」 ≈ R788d319bd11e:01「如何保证 Redis 和 MySQL 的数据一致性？」
+- 0.903 `mysql.transaction` R54f502db9903:01「MySQL 默认隔离级别是什么？」 ≈ Rf21ec43b7469:01「MySQL 默认的事务隔离级别是什么？」
+- 0.903 `mysql.transaction` R54f502db9903:01「MySQL 默认隔离级别是什么？」 ≈ R682eb3b4ba31:01「MySQL 的默认事务隔离级别是什么？」
+- 0.903 `java.coll.hashmap` Rf2da080a055c:01「HashMap 的实现原理是什么？」 ≈ R19a0ca8a86fa:01「HashMap 底层实现原理是什么？」
+- 0.903 `java.coll.hashmap` R19a0ca8a86fa:01「HashMap 底层实现原理是什么？」 ≈ R4c6472f2d055:01「HashMap 的底层原理是什么？」
+- 0.903 `java.coll.hashmap` R19a0ca8a86fa:01「HashMap 底层实现原理是什么？」 ≈ Ra50544ca784f:01「HashMap 的底层原理是什么？」
+- 0.903 `java.coll.hashmap` R19a0ca8a86fa:01「HashMap 底层实现原理是什么？」 ≈ Rafb895784aef:01「HashMap 的底层原理是什么？」
+- 0.903 `mq.kafka` Re1b1c645311d:01「Kafka 怎么保证消息不丢失？」 ≈ Rd71e358d646a:01「了解 Kafka 吗？怎么保证消息不丢失？」
+- 0.900 `agent.intent` Rdf7413d4e37d:01「三路意图识别是怎么做的？」 ≈ R4ce23a1fa141:01「意图识别是怎么做的？」
+- 0.900 `algo.string` R10574971e5c2:01「无重复字符的最长子串」 ≈ R1815611eba02:01「无重复字符的最长字串」
+- 0.900 `algo.string` Rab1090317b7a:01「无重复字符的最长子串。」 ≈ R1815611eba02:01「无重复字符的最长字串」
+- 0.900 `algo.string` R533c2059f254:01「无重复字符的最长子串」 ≈ R1815611eba02:01「无重复字符的最长字串」
+- 0.900 `algo.string` R7fa50a24d780:01「无重复字符的最长子串」 ≈ R1815611eba02:01「无重复字符的最长字串」
+- 0.900 `algo.string` R579f9e0e19ae:01「无重复字符的最长子串」 ≈ R1815611eba02:01「无重复字符的最长字串」
+- 0.900 `algo.string` R4cb63f16f2fb:01「无重复字符的最长子串」 ≈ R1815611eba02:01「无重复字符的最长字串」
+- 0.900 `rag.flow` R228fd51b61d6:01「讲一下项目中 RAG 的完整流程」 ≈ R15c3556d2ee9:01「说一下项目中 RAG 的流程。」
+- 0.900 `java.conc.pool` Ra8b44cad019c:01「线程池的工作原理是什么？」 ≈ R1bc2daa322ad:01「线程池的原理是什么？」
+- 0.900 `java.conc.pool` R1bc2daa322ad:01「线程池的原理是什么？」 ≈ R62b6581bcbf9:01「线程池的销毁原理是什么？」
+- 0.900 `java.conc.pool` R1bc2daa322ad:01「线程池的原理是什么？」 ≈ R77a7809d82cc:01「线程池的运行原理是什么？」
+- 0.900 `java.conc.pool` R86d6c7a8e5d6:01「线程池的参数有哪些？」 ≈ Rd99d7c113c19:01「线程池的核心参数有哪些？」
+- 0.900 `java.conc.pool` R86d6c7a8e5d6:01「线程池的参数有哪些？」 ≈ Rc9963724720b:01「创建线程池的参数有哪些？」
+- 0.900 `java.conc.pool` R86d6c7a8e5d6:01「线程池的参数有哪些？」 ≈ R03565cbe493e:01「线程池的核心参数有哪些？」
+- 0.900 `java.conc.pool` R86d6c7a8e5d6:01「线程池的参数有哪些？」 ≈ R0d35ee653fac:01「线程池的核心参数有哪些？」
+- 0.900 `redis.perf` R51135c9e7928:01「Redis 为什么快？」 ≈ R26a944a638c0:01「Redis 为什么这么快？」
+- 0.900 `redis.perf` R51135c9e7928:01「Redis 为什么快？」 ≈ Rf09b052643fc:01「Redis 为什么这么快？」
+- 0.900 `redis.perf` R01f98c89d136:01「Redis 为什么快？」 ≈ R26a944a638c0:01「Redis 为什么这么快？」
+- 0.900 `redis.perf` R01f98c89d136:01「Redis 为什么快？」 ≈ Rf09b052643fc:01「Redis 为什么这么快？」
+- 0.900 `redis.perf` R26a944a638c0:01「Redis 为什么这么快？」 ≈ R8234c9502a63:01「Redis 为什么快？」
+- 0.900 `redis.perf` R26a944a638c0:01「Redis 为什么这么快？」 ≈ R80cb14fb8738:01「Redis 为什么快？」
+- 0.900 `redis.perf` R26a944a638c0:01「Redis 为什么这么快？」 ≈ R77b5ea2fb29b:01「Redis 为什么快？」
+- 0.900 `redis.perf` R8234c9502a63:01「Redis 为什么快？」 ≈ Rf09b052643fc:01「Redis 为什么这么快？」
+- 0.900 `redis.perf` R80cb14fb8738:01「Redis 为什么快？」 ≈ Rf09b052643fc:01「Redis 为什么这么快？」
+- 0.900 `redis.perf` Rf09b052643fc:01「Redis 为什么这么快？」 ≈ R77b5ea2fb29b:01「Redis 为什么快？」
+- 0.900 `agent.mcp` R728f2a968481:01「MCP 主要解决什么问题？」 ≈ Re8d09406b489:01「MCP 解决什么问题？」
+- 0.900 `agent.mcp` Re8d09406b489:01「MCP 解决什么问题？」 ≈ Rc75038bb6a92:01「MCP 主要解决什么问题？」
+- 0.900 `java.jvm.class` R30cded651220:01「类的加载过程是怎样的？」 ≈ R926f754cb1ad:01「类加载的过程是怎样的？」
+- 0.900 `spring.boot` R8f9127a9af97:01「Spring Boot 的自动装配原理是什么？」 ≈ R1db3a3f556e0:01「Spring Boot 自动配置的原理是什么？」
+- 0.898 `java.coll.hashmap` R1b89649a0312:01「HashMap 和 Hashtable 的底层实现有什么区别？」 ≈ R21d569f9579d:01「HashMap 和 Hashtable 有什么区别？」
+- 0.897 `mysql.transaction` Rf7d654bf48ca:01「MySQL 有哪些事务隔离级别？」 ≈ Rfd15195a95f9:01「MySQL 有哪四种事务隔离级别？」
+- 0.897 `mysql.index` R488b89645392:01「聚簇索引和非聚簇索引是什么？」 ≈ R51191e2231e8:01「聚簇索引和非聚簇索引的区别是什么？」
+- 0.897 `redis.consistency` R91297603fd49:01「为什么通常先更新数据库再删除缓存？」 ≈ R780a208fe747:01「为什么先更新数据库再删缓存？」
+- 0.897 `net.https` R56dd61d07f6e:01「HTTP 和 HTTPS 的区别是什么？」 ≈ Rdc04965a8341:01「讲讲 HTTP 和 HTTPS 的区别？」
+- 0.897 `net.https` R56dd61d07f6e:01「HTTP 和 HTTPS 的区别是什么？」 ≈ Rf77e8efe5ab4:01「HTTP 和 HTTPS 的区别？」
+- 0.897 `net.https` Rdc04965a8341:01「讲讲 HTTP 和 HTTPS 的区别？」 ≈ Rea034063941f:01「HTTP 和 HTTPS 的区别是什么？」
+- 0.897 `net.https` Rdc04965a8341:01「讲讲 HTTP 和 HTTPS 的区别？」 ≈ Rab9b4eaf835c:01「HTTP 和 HTTPS 的区别是什么？」
+- 0.897 `net.https` Rdc04965a8341:01「讲讲 HTTP 和 HTTPS 的区别？」 ≈ R0218ee5e7201:01「HTTP 和 HTTPS 的区别是什么？」
+- 0.897 `net.https` Rdc04965a8341:01「讲讲 HTTP 和 HTTPS 的区别？」 ≈ Rdcb74ff6469e:01「http 和 https 的区别是什么？」
+- 0.897 `net.https` Rdc04965a8341:01「讲讲 HTTP 和 HTTPS 的区别？」 ≈ R55f67ae71533:01「HTTP 和 HTTPS 的区别是什么？」
+- 0.897 `net.https` Rea034063941f:01「HTTP 和 HTTPS 的区别是什么？」 ≈ Rf77e8efe5ab4:01「HTTP 和 HTTPS 的区别？」
+- 0.897 `net.https` Rf77e8efe5ab4:01「HTTP 和 HTTPS 的区别？」 ≈ Rab9b4eaf835c:01「HTTP 和 HTTPS 的区别是什么？」
+- 0.897 `net.https` Rf77e8efe5ab4:01「HTTP 和 HTTPS 的区别？」 ≈ R0218ee5e7201:01「HTTP 和 HTTPS 的区别是什么？」
+- 0.897 `net.https` Rf77e8efe5ab4:01「HTTP 和 HTTPS 的区别？」 ≈ Rdcb74ff6469e:01「http 和 https 的区别是什么？」
+- 0.897 `net.https` Rf77e8efe5ab4:01「HTTP 和 HTTPS 的区别？」 ≈ R55f67ae71533:01「HTTP 和 HTTPS 的区别是什么？」
+- 0.897 `java.conc.memory` R73454c0fe1c1:01「volatile 关键字有什么作用？」 ≈ Ra94565a31683:01「volatile 有什么作用？」
+- 0.897 `java.coll.hashmap` R1bba83040451:01「HashMap 的原理是什么？」 ≈ R5a9de2583195:01「HashMap 的结构和原理是什么？」
+- 0.897 `java.coll.hashmap` R1bba83040451:01「HashMap 的原理是什么？」 ≈ Rc9aae5e24c4e:01「HashMap 的结构和原理是什么？」
+- 0.896 `java.conc.lock` Rc9374ce866d3:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ R6ec5c9832647:01「synchronized、ReentrantLock、CAS 这几个有什么区别？」
+- 0.896 `java.conc.lock` R42d65b6b02c3:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ R6ec5c9832647:01「synchronized、ReentrantLock、CAS 这几个有什么区别？」
+- 0.896 `java.conc.lock` Rf50e846ffb22:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ R6ec5c9832647:01「synchronized、ReentrantLock、CAS 这几个有什么区别？」
+- 0.896 `java.conc.lock` Re702cd7ec877:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ R6ec5c9832647:01「synchronized、ReentrantLock、CAS 这几个有什么区别？」
+- 0.896 `java.conc.lock` R59be80b36a57:01「Synchronized 和 ReentrantLock 有什么区别？」 ≈ R6ec5c9832647:01「synchronized、ReentrantLock、CAS 这几个有什么区别？」
+- 0.896 `java.conc.lock` R7a264baa9325:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ R6ec5c9832647:01「synchronized、ReentrantLock、CAS 这几个有什么区别？」
+- 0.896 `java.conc.lock` R45a2ba2d4e92:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ R6ec5c9832647:01「synchronized、ReentrantLock、CAS 这几个有什么区别？」
+- 0.896 `java.conc.lock` R6ec5c9832647:01「synchronized、ReentrantLock、CAS 这几个有什么区别？」 ≈ Rc4b6d9e1e3db:01「synchronized 和 ReentrantLock 有什么区别？」
+- 0.895 `java.conc.lock` R99323cbf9f0a:01「ReentrantLock 的机制是什么？」 ≈ R51743f59659b:01「ReentrantLock 的原理是什么？」
+- 0.895 `java.conc.lock` Re42e3b9006d7:01「synchronized 的使用方式有哪些？」 ≈ R81c489013163:01「synchronized 的用法有哪些？」
+- 0.895 `java.conc.basic` Rc4ab6245f670:01「ThreadLocal 的底层原理是什么？」 ≈ Rdeb262b22024:01「ThreadLocal 的实现原理是什么？」
+- 0.895 `java.conc.basic` Rc4ab6245f670:01「ThreadLocal 的底层原理是什么？」 ≈ R64e2e68750b3:01「ThreadLocal 的底层结构是什么？」
+- 0.895 `java.coll.hashmap` Ra7492053be44:01「HashMap 的底层数据结构是什么？」 ≈ Rf985ec9ab365:01「Java HashMap 的底层数据结构是什么？」
+- 0.895 `spring.boot` Rb3586bf3dbc3:01「Spring Boot 的启动原理是什么？」 ≈ R8f9127a9af97:01「Spring Boot 的自动装配原理是什么？」
+- 0.894 `llm.attention` R1295367e5a08:01「Transformer 中的 Q、K、V 分别代表什么？」 ≈ R012625059ddb:01「Transformer 中 Q、K、V 分别来自哪里？代表什么？」
+- 0.893 `java.coll.chm` Rc937e4038315:01「ConcurrentHashMap 如何保证线程安全？」 ≈ R824892d1dc85:01「ConcurrentHashMap 在 JDK 8 中如何保证线程安全？」
+- 0.893 `java.coll.chm` R824892d1dc85:01「ConcurrentHashMap 在 JDK 8 中如何保证线程安全？」 ≈ R0e97931ed031:01「ConcurrentHashMap 如何保证线程安全？」
+- 0.889 `algo.tree` Rc592fa7798e3:01「二叉树的层序遍历」 ≈ Rd68937d39068:01「二叉树的蛇形层序遍历」
+- 0.889 `algo.tree` Rd68937d39068:01「二叉树的蛇形层序遍历」 ≈ R4de0250ef45d:01「二叉树的层序遍历」
+- 0.889 `agent.basic` R87a0b6c449f3:01「什么是 Agent？」 ≈ Re8850df86383:01「什么是 Agent 范式？」
+- 0.889 `agent.basic` Re8850df86383:01「什么是 Agent 范式？」 ≈ R13bac03755ec:01「什么是 Agent？」
+- 0.889 `redis.expire` Rff744ee41948:01「Redis 缓存过期策略有哪些？」 ≈ R9af9231f3181:01「Redis 的过期策略有哪些？」
+- 0.889 `redis.data` Rd4ac0a7e3e73:01「Redis set 底层数据结构是什么？」 ≈ R4d2de56bf32f:01「Redis List 的底层数据结构是什么？」
+- 0.889 `redis.data` R583bade35e3d:01「Redis 有哪些数据类型？」 ≈ Rf10f1368cc8b:01「Redis 有哪些基础的数据类型？」
+- 0.889 `redis.data` Rf10f1368cc8b:01「Redis 有哪些基础的数据类型？」 ≈ Re260e89f983e:01「简单说一下 Redis 有哪些数据类型。」
+- 0.889 `mysql.transaction` R8ecaadece624:01「MySQL 事务隔离级别有哪些？」 ≈ Rf33f422fe3e1:01「MySQL 的隔离级别有哪些？」
+- 0.889 `mysql.transaction` Rf33f422fe3e1:01「MySQL 的隔离级别有哪些？」 ≈ R7b4b23b223aa:01「MySQL 事务隔离级别有哪些？」
+- 0.889 `mysql.index` R9a9c0c7b7b5d:01「MySQL 底层为什么采用 B+ 树？」 ≈ R9889fec6b02a:01「MySQL 为什么用 B+ 树？」
+- 0.889 `mq.rabbitmq` Rcc4e48cfe79e:01「Quorum Queue 的 Leader 挂了怎么办？」 ≈ R4aa8c085663b:01「Quorum Queue 的新 Leader 怎么选？」
+- 0.889 `net.tcp` R764e934ac159:01「TCP 如何保证顺序？」 ≈ R7a0e88117af1:01「TCP 如何保证有序？」
+- 0.889 `java.conc.problem` Rf39e7b10d217:01「ThreadLocal 会存在哪些问题？」 ≈ Rf315f0da03e0:01「ThreadLocal 会遇到哪些问题？」
+- 0.889 `algo.linkedlist` R7a73ef28c6c8:01「判断链表是否有环」 ≈ R02c4cd1d8449:01「如何判断链表是否有环」
+- 0.889 `algo.linkedlist` R7a73ef28c6c8:01「判断链表是否有环」 ≈ R11ec6b623a07:01「判断单向链表是否有环」
+- 0.889 `fund.project` Rf7f0d2f433c9:01「项目中遇到最大的技术难点是什么？」 ≈ R2f1907580164:01「项目最大的技术难点是什么？」
+- 0.889 `fund.project` R6177f2741f9c:01「项目一是怎么做的？」 ≈ Rd93b79889530:01「项目一具体是怎么做的？」
+- 0.889 `rag.flow` Rab010c06a229:01「RAG 具体是怎么做的？」 ≈ Ra4ccafa5b0aa:01「RAG 是怎么做的？」
+- 0.889 `java.exception` R80b5d3746213:01「Error 和 Exception 有什么区别？」 ≈ R4e8070645fec:01「Java 的 Error 和 Exception 有什么区别？」
+- 0.889 `os.process` R54ab3579fe34:01「进程和线程之间的通信方式有哪些？」 ≈ Rd22a85d46eae:01「进程之间的通信方式有哪些？」
+- 0.889 `os.process` R54ab3579fe34:01「进程和线程之间的通信方式有哪些？」 ≈ Rb1b004afcebb:01「进程之间的通信方式有哪些？」
+- 0.889 `os.process` R3a984dca4516:01「说明进程和线程的区别。」 ≈ Rba241f4ed972:01「进程和线程的区别」
+- 0.889 `os.process` R25cfa642f28f:02「多进程之间的通信方式有哪些？」 ≈ R94e4d2310d73:01「进程之间的通信方式大概有哪些？」
+- 0.889 `os.process` R0344354e33ee:01「进程、线程和协程的区别是什么？」 ≈ Re342c31cb97d:01「进程/线程/协程的区别是什么？」
+- 0.889 `os.process` R0344354e33ee:01「进程、线程和协程的区别是什么？」 ≈ Ra82006e61614:01「进程、线程、协程三者的区别是什么？」
+- 0.889 `llm.basic` Rd88c6df13fa0:01「你用过哪些大模型？」 ≈ R5955c8468c31:01「你用过哪些大模型技术？」
+- 0.889 `agent.tool` Rb96578ef486b:01「运行时路由怎么做？」 ≈ Re7c09512c2ff:01「运行时路由怎么做？（追问）」
+- 0.889 `java.conc.lock` Rc9374ce866d3:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ Rdf9da3f2050c:01「synchronized 和 ReentrantLock 的区别是什么？」
+- 0.889 `java.conc.lock` R42d65b6b02c3:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ Rdf9da3f2050c:01「synchronized 和 ReentrantLock 的区别是什么？」
+- 0.889 `java.conc.lock` Rf50e846ffb22:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ Rdf9da3f2050c:01「synchronized 和 ReentrantLock 的区别是什么？」
+- 0.889 `java.conc.lock` Re702cd7ec877:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ Rdf9da3f2050c:01「synchronized 和 ReentrantLock 的区别是什么？」
+- 0.889 `java.conc.lock` R59be80b36a57:01「Synchronized 和 ReentrantLock 有什么区别？」 ≈ Rdf9da3f2050c:01「synchronized 和 ReentrantLock 的区别是什么？」
+- 0.889 `java.conc.lock` R7a264baa9325:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ Rdf9da3f2050c:01「synchronized 和 ReentrantLock 的区别是什么？」
+- 0.889 `java.conc.lock` R45a2ba2d4e92:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ Rdf9da3f2050c:01「synchronized 和 ReentrantLock 的区别是什么？」
+- 0.889 `java.conc.lock` Rc4b6d9e1e3db:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ Rdf9da3f2050c:01「synchronized 和 ReentrantLock 的区别是什么？」
+- 0.889 `redis.perf` R53d3dfde9f3c:01「热 key 问题怎么解决？」 ≈ R03273511d49f:01「热 key 怎么解决？」
+- 0.889 `redis.cache` Ra7ddff199ed9:01「缓存击穿是怎么解决的？」 ≈ R512eb4778456:01「缓存击穿怎么解决？」
+- 0.889 `java.jvm.gc` R757aca976fc7:01「讲一下 JVM 的垃圾回收机制。」 ≈ R82b67d2c06ef:01「讲一下 JVM 的垃圾回收。」
+- 0.889 `redis.persist` Rbee79ad652b5:01「Redis 持久化策略有哪些？各自的优缺点是什么？」 ≈ Rcb76f0e637b5:01「Redis 的持久化方式有哪些？各自的优缺点是什么？」
+- 0.889 `llm.hallucination` R5203f6f4f9b9:01「如何解决大模型幻觉？」 ≈ Rec8a7d409fca:01「如何缓解大模型幻觉？」
+- 0.889 `java.coll.hashmap` Rc4a55a9958b8:01「HashMap 是否线程安全？」 ≈ R54e4524048c8:01「HashMap 是线程安全的吗？」
+- 0.889 `java.coll.hashmap` Rc4a55a9958b8:01「HashMap 是否线程安全？」 ≈ Rd79683fdb194:01「HashMap 是线程安全的吗？」
+- 0.889 `mysql.arch` Rcc9646c2d78b:01「MySQL 的存储引擎介绍一下。」 ≈ R702ddfd54146:01「MySQL 的存储引擎讲一下？」
+- 0.889 `lang.python` R25f71be8ccba:01「Python 装饰器是什么？」 ≈ R13f7aafe53b2:01「Python 里面的装饰器是什么？」
+- 0.889 `algo.stack` Rf90e9f72d71a:01「有效的括号」 ≈ Rd7dbd90b54e8:01「有效括号」
+- 0.885 `java.coll.chm` Rf30898743d98:01「HashMap 和 ConcurrentHashMap 有什么区别？」 ≈ R4e40b334f859:01「HashMap 和 ConcurrentHashMap 的原理是什么？」
+- 0.885 `java.coll.chm` Rcb17fa6dff1e:01「HashMap 和 ConcurrentHashMap 有什么区别？」 ≈ R4e40b334f859:01「HashMap 和 ConcurrentHashMap 的原理是什么？」
+- 0.885 `agent.context` Re064e4a451fa:01「不同 AI 编程工具之间的规则、上下文和长期记忆如何共享？」 ≈ R126e12c16823:01「不同 AI 编程工具之间的规则、上下文和长期记忆是怎么共享的？」
+- 0.885 `java.coll.chm` Rb852b9e035a1:01「ConcurrentHashMap 是如何保证线程安全的？」 ≈ Re9e711cfb1f1:01「ConcurrentHashMap 如何实现线程安全？」
+- 0.885 `java.coll.chm` Rc937e4038315:01「ConcurrentHashMap 如何保证线程安全？」 ≈ Rdbd5911392ce:01「追问：ConcurrentHashMap 怎么保证线程安全？」
+- 0.885 `java.coll.chm` R35250dc91aea:01「ConcurrentHashMap 线程安全的原理是什么？」 ≈ Rbbba52656633:01「ConcurrentHashMap 的实现原理是什么？」
+- 0.885 `java.coll.chm` R35250dc91aea:01「ConcurrentHashMap 线程安全的原理是什么？」 ≈ Rbacc6a1b75b8:01「ConcurrentHashMap 的工作原理是什么？」
+- 0.885 `java.coll.chm` R0e97931ed031:01「ConcurrentHashMap 如何保证线程安全？」 ≈ Rdbd5911392ce:01「追问：ConcurrentHashMap 怎么保证线程安全？」
+- 0.884 `agent.exec.compare` R8c549e7d2dbd:01「ReAct、Plan-and-Execute 和 Reflection 三种 Agent 范式有什么区别？」 ≈ R590be04d3bbc:01「你知道 ReAct、Plan-and-Execute 和 Reflection 这三种 Agent 模式的区别吗？」
+- 0.884 `redis.data` Re4b792e320d0:01「Redis 有哪些常用数据类型？分别适用于什么场景？」 ≈ R253da665a197:01「Redis 有哪些数据类型？分别适合什么场景？」
+- 0.884 `spring.boot` Rc77c593ded7d:01「Spring Boot 自动装配原理是什么？」 ≈ Rc8b56da00ea5:01「Spring Boot 自动装配的底层扫描原理是什么？」
+- 0.882 `redis.data` R59941a7bc8bb:01「Redis zset 的结构是什么？」 ≈ Ra4cb66793bc3:01「Redis Zset 底层的数据结构是什么？」
+- 0.882 `mysql.transaction` Rf21ec43b7469:01「MySQL 默认的事务隔离级别是什么？」 ≈ Rf99a75c7a3a3:01「MySQL 的四种事务隔离级别是什么？」
+- 0.882 `mysql.transaction` R682eb3b4ba31:01「MySQL 的默认事务隔离级别是什么？」 ≈ Rf99a75c7a3a3:01「MySQL 的四种事务隔离级别是什么？」
+- 0.882 `mysql.index` R3a8edc36db1e:01「InnoDB 索引的数据结构是什么？」 ≈ Rbd6caccc4703:01「InnoDB 引擎的底层数据结构是什么？」
+- 0.882 `java.conc.basic` R55602cad3671:01「ThreadLocal 的用途是什么？」 ≈ R83bc051200eb:01「ThreadLocal 的原理是什么？」
+- 0.882 `java.coll.hashmap` Ra7492053be44:01「HashMap 的底层数据结构是什么？」 ≈ Rd28a11de9b0e:01「HashMap 的底层结构是什么样的？」
+- 0.882 `mysql.arch` Rd6af171a3abb:01「InnoDB 和 MyISAM 有什么区别？」 ≈ Rda38c63527ba:01「InnoDB 和 MyISAM 的区别？」
+- 0.880 `agent.memory` Ra7d15b8819fd:01「项目的记忆模块是如何做的？」 ≈ R44c0bddd5297:01「项目的记忆模块是如何设计的？」
+- 0.880 `redis.data` R90b1e4803704:01「Redis 用过哪些数据结构？」 ≈ R6d50a4f58ebb:01「Redis 有哪些数据结构？」
+- 0.880 `mysql.mvcc` R88e29a2993b8:01「MVCC 的实现原理是什么？」 ≈ R73b4c72a0e98:01「MVCC 及其实现原理是什么？」
+- 0.880 `mq.basic` R0e60c2542825:01「为什么使用 RabbitMQ？」 ≈ R0f24201e0957:01「为什么选 RabbitMQ？」
+- 0.880 `agent.eval` R8a6ba42936d9:01「怎么评估 Agent 效果好不好？」 ≈ R27db7c47590e:01「怎么评估 Agent 效果？」
+- 0.880 `net.tcp` R0d03c52c217b:01「TCP 和 UDP 分别是什么？」 ≈ R0d03c52c217b:02「TCP 和 UDP 的区别是什么？」
+- 0.880 `net.tcp` R0d03c52c217b:01「TCP 和 UDP 分别是什么？」 ≈ R76a0834cef11:01「TCP 和 UDP 的区别是什么？」
+- 0.880 `net.tcp` R0d03c52c217b:01「TCP 和 UDP 分别是什么？」 ≈ Rcaca553328a7:01「TCP 和 UDP 的区别是什么？」
+- 0.880 `net.tcp` R0d03c52c217b:01「TCP 和 UDP 分别是什么？」 ≈ Ra6d021785ce3:01「TCP 和 UDP 的区别是什么？」
+- 0.880 `algo.string` Re23c85c00260:01「不含重复字符的最长子串」 ≈ R99c7b76231a7:01「不含有重复字符的最长子串长度」
+- 0.880 `algo.sort` R92c046082818:01「插入排序的时间复杂度是多少？」 ≈ R1af4ef01c95f:01「堆排序的时间复杂度是多少？」
+- 0.880 `agent.multi` R57fa86b788ef:01「多 Agent 之间如何通信？」 ≈ R07f99c20d3bb:03「Agent 之间如何状态通信？」
+- 0.880 `agent.tool` R1f4bdfc52cf0:01「工具调用失败、超时了怎么办？」 ≈ R2fa512bab2ed:01「工具调用失败、超时了怎么处理？」
+- 0.880 `java.conc.pool` R914edd5b38ae:01「线程池的拒绝策略有哪些？」 ≈ R9bf49e6b55cd:01「线程池的拒绝/饱和策略有哪些？」
+- 0.880 `java.conc.pool` Rb2c678fa8b5f:01「线程池的拒绝策略有哪些？」 ≈ R9bf49e6b55cd:01「线程池的拒绝/饱和策略有哪些？」
+- 0.880 `java.conc.pool` R95ad1f7d670b:01「线程池的拒绝策略有哪些？」 ≈ R9bf49e6b55cd:01「线程池的拒绝/饱和策略有哪些？」
+- 0.880 `java.conc.pool` Ra7a757a42b56:01「线程池的拒绝策略有哪些？」 ≈ R9bf49e6b55cd:01「线程池的拒绝/饱和策略有哪些？」
+- 0.880 `java.conc.basic` R70e6c4c7e6bc:01「介绍一下 ThreadLocal？」 ≈ R06e8f5c61b9a:01「了解 ThreadLocal 吗？」
+- 0.880 `java.conc.basic` R70e6c4c7e6bc:01「介绍一下 ThreadLocal？」 ≈ R1438f06d6f7d:01「ThreadLocal 讲一下？」
+- 0.880 `java.conc.basic` R06e8f5c61b9a:01「了解 ThreadLocal 吗？」 ≈ Rb90fec7c23a4:01「介绍一下 ThreadLocal。」
+- 0.880 `java.conc.basic` Rb90fec7c23a4:01「介绍一下 ThreadLocal。」 ≈ R1438f06d6f7d:01「ThreadLocal 讲一下？」
+- 0.880 `mq.kafka` R89582c019058:01「Kafka 消息堆积怎么办？」 ≈ R3768117885c5:01「Kafka 消息堆积怎么处理？」
+- 0.878 `java.conc.lock` R86c8ac8c0146:01「synchronized 锁的实现原理是什么？」 ≈ Rbe7a1b52b816:01「synchronized 的底层原理是什么？」
+- 0.877 `java.coll.chm` R35250dc91aea:01「ConcurrentHashMap 线程安全的原理是什么？」 ≈ Rf2092b3034aa:01「ConcurrentHashMap 保证并发安全性的原理是什么？」
+- 0.875 `rag.basic` R676ba86012e1:01「为什么需要 RAG？」 ≈ Rc90e233f30b4:01「为什么要做 RAG？」
+- 0.875 `mysql.mvcc` R77b31b8905b6:01「MVCC 是什么？」 ≈ R5a38774d431b:01「MVCC 原理是什么？」
+- 0.875 `mysql.index` Re8732b671769:01「讲一下 MySQL 索引结构」 ≈ Re10f078ea8d0:01「介绍一下 MySQL 索引」
+- 0.875 `mysql.index` Rd59f21832717:01「最左匹配原则是什么？」 ≈ R9bfa8f96fe8b:01「最左匹配是什么？」
+- 0.875 `algo.design` Rec928f61970f:01「手写简易 LRU 缓存。」 ≈ Rc5cb13d150f8:01「手写 LRU 缓存」
+- 0.875 `algo.design` Rec928f61970f:01「手写简易 LRU 缓存。」 ≈ Rbd75441033d7:01「手写 LRU 缓存」
+- 0.875 `net.tcp` R0959d8f6fbf1:01「TCP 三次握手的过程是怎样的？」 ≈ R49c102279110:01「TCP 三次握手、四次挥手的过程是怎样的？」
+- 0.875 `net.tcp` R7135ff06401b:01「TCP 四次挥手的过程是怎样的？」 ≈ R49c102279110:01「TCP 三次握手、四次挥手的过程是怎样的？」
+- 0.875 `algo.string` R42251f61fa3e:01「最长无重复子串」 ≈ R96a6b1c2c156:01「最长无重复字符子串」
+- 0.875 `algo.string` Rf36f1a240916:01「最长无重复子串」 ≈ R96a6b1c2c156:01「最长无重复字符子串」
+- 0.875 `algo.linkedlist` Re7620aee231c:01「k 个一组反转链表」 ≈ R330433bbd6af:01「K 个一组翻转链表」
+- 0.875 `algo.linkedlist` Re7620aee231c:01「k 个一组反转链表」 ≈ Rd15ca9888c76:01「K 个一组翻转链表」
+- 0.875 `algo.linkedlist` R330433bbd6af:01「K 个一组翻转链表」 ≈ Rdab1cd21ac75:01「k 个一组反转链表」
+- 0.875 `algo.linkedlist` Rdab1cd21ac75:01「k 个一组反转链表」 ≈ Rd15ca9888c76:01「K 个一组翻转链表」
+- 0.875 `net.https` R56dd61d07f6e:01「HTTP 和 HTTPS 的区别是什么？」 ≈ R6d4a8e8f00cb:01「HTTP 和 HTTPS 的差异是什么？」
+- 0.875 `net.https` Rea034063941f:01「HTTP 和 HTTPS 的区别是什么？」 ≈ R6d4a8e8f00cb:01「HTTP 和 HTTPS 的差异是什么？」
+- 0.875 `net.https` Rab9b4eaf835c:01「HTTP 和 HTTPS 的区别是什么？」 ≈ R6d4a8e8f00cb:01「HTTP 和 HTTPS 的差异是什么？」
+- 0.875 `net.https` R0218ee5e7201:01「HTTP 和 HTTPS 的区别是什么？」 ≈ R6d4a8e8f00cb:01「HTTP 和 HTTPS 的差异是什么？」
+- 0.875 `net.https` Rdcb74ff6469e:01「http 和 https 的区别是什么？」 ≈ R6d4a8e8f00cb:01「HTTP 和 HTTPS 的差异是什么？」
+- 0.875 `net.https` R55f67ae71533:01「HTTP 和 HTTPS 的区别是什么？」 ≈ R6d4a8e8f00cb:01「HTTP 和 HTTPS 的差异是什么？」
+- 0.875 `rag.embed` Ra42395764c00:02「和 embedding 是怎么做的？」 ≈ R15650901d868:02「和 embedding 都是怎么选择的？」
+- 0.875 `java.coll.chm` Reb56fd21f787:01「ConcurrentHashMap 的数据结构是什么？」 ≈ R480fbd11ab63:01「ConcurrentHashMap 的原理是什么？」
+- 0.875 `java.coll.chm` Reb56fd21f787:01「ConcurrentHashMap 的数据结构是什么？」 ≈ R9b30bf79b399:01「ConcurrentHashMap 的原理是什么？」
+- 0.875 `java.conc.pool` R3cc6734a0f83:01「为什么要有线程池？」 ≈ Rca83d8212311:01「为什么需要线程池？」
+- 0.872 `java.conc.basic` R83bc051200eb:01「ThreadLocal 的原理是什么？」 ≈ Re8b3387ae5d7:01「ThreadLocal 的作用和实现原理是什么？」
+- 0.870 `mysql.transaction` Rb32ffb0e3565:01「数据库的隔离级别有哪几种？」 ≈ R51f47ace27b5:01「数据库的隔离级别有哪些？」
+- 0.870 `sys.arch` R637e6a8108d2:01「Outbox 怎么设计？」 ≈ Reef36cce8605:01「Outbox 表是怎么设计的？」
+- 0.870 `agent.prompt` R4f2e7fae51a3:02「Prompt 是怎么调的？」 ≈ R97674e00b241:01「Prompt 是怎么构建的？」
+- 0.870 `agent.prompt` R4f2e7fae51a3:02「Prompt 是怎么调的？」 ≈ R2a0a0a7993bc:01「Prompt 是怎么构建的？」
+- 0.870 `agent.prompt` R4f2e7fae51a3:02「Prompt 是怎么调的？」 ≈ Redb3d480ad78:02「prompt 是怎么设置的？」
+- 0.870 `redis.lock` R75f60eb00898:01「锁的超时时间怎么设置？」 ≈ Ra946332ad2b2:01「分布式锁的超时时间怎么设置？」
+- 0.870 `fund.project` Reaee6bfd6a53:01「项目1 主要解决什么问题？」 ≈ R1e412acd85e1:01「这个项目主要解决什么问题？」
+- 0.870 `fund.project` R3df2e313f986:01「项目1 主要解决什么问题？」 ≈ R1e412acd85e1:01「这个项目主要解决什么问题？」
+- 0.870 `rag.flow` Rff4bb5b73db5:01「RAG 的完整工作流程是什么？」 ≈ R1de43a1bc144:01「RAG 完整流程是什么？」
+- 0.870 `java.exception` R80b5d3746213:01「Error 和 Exception 有什么区别？」 ≈ R0d60c1153414:01「Java 中的 Error 和 Exception 有什么区别？」
+- 0.870 `algo.sort` R96840e6e1e79:01「快排的时间复杂度是多少？」 ≈ R1af4ef01c95f:01「堆排序的时间复杂度是多少？」
+- 0.870 `os.process` Rd9601831d65c:01「进程和线程的区别是什么？」 ≈ R56f2daa9208a:01「进程、线程、协程的区别是什么？」
+- 0.870 `os.process` Rd9601831d65c:01「进程和线程的区别是什么？」 ≈ Rabd3d189c249:01「进程、线程、协程的区别是什么？」
+- 0.870 `os.process` R44907726ed43:01「进程和线程的区别是什么？」 ≈ R56f2daa9208a:01「进程、线程、协程的区别是什么？」
+- 0.870 `os.process` R44907726ed43:01「进程和线程的区别是什么？」 ≈ Rabd3d189c249:01「进程、线程、协程的区别是什么？」
+- 0.870 `os.process` R0395746cc011:01「线程和进程的区别是什么？」 ≈ Rae725079918c:01「协程、线程、进程的区别是什么？」
+- 0.870 `os.process` R56f2daa9208a:01「进程、线程、协程的区别是什么？」 ≈ Rb47daf6b1758:01「进程和线程的区别是什么？」
+- 0.870 `os.process` R56f2daa9208a:01「进程、线程、协程的区别是什么？」 ≈ R1acb21a1f54b:01「进程和线程的区别是什么？」
+- 0.870 `os.process` R56f2daa9208a:01「进程、线程、协程的区别是什么？」 ≈ R95c2312546b1:01「进程和线程的区别是什么？」
+- 0.870 `os.process` R56f2daa9208a:01「进程、线程、协程的区别是什么？」 ≈ R8dc9ff362e29:01「进程和线程的区别是什么？」
+- 0.870 `os.process` Rb47daf6b1758:01「进程和线程的区别是什么？」 ≈ Rabd3d189c249:01「进程、线程、协程的区别是什么？」
+- 0.870 `os.process` R6def8e29ed68:01「线程和进程的区别是什么？」 ≈ Rae725079918c:01「协程、线程、进程的区别是什么？」
+- 0.870 `os.process` Rc1b94222a32a:01「线程和进程的区别是什么？」 ≈ Rae725079918c:01「协程、线程、进程的区别是什么？」
+- 0.870 `os.process` R28b82433a3a3:01「进程间通信的方式有哪些？」 ≈ Rd22a85d46eae:01「进程之间的通信方式有哪些？」
+- 0.870 `os.process` R28b82433a3a3:01「进程间通信的方式有哪些？」 ≈ Rb1b004afcebb:01「进程之间的通信方式有哪些？」
+- 0.870 `os.process` R1acb21a1f54b:01「进程和线程的区别是什么？」 ≈ Rabd3d189c249:01「进程、线程、协程的区别是什么？」
+- 0.870 `os.process` Rabd3d189c249:01「进程、线程、协程的区别是什么？」 ≈ R95c2312546b1:01「进程和线程的区别是什么？」
+- 0.870 `os.process` Rabd3d189c249:01「进程、线程、协程的区别是什么？」 ≈ R8dc9ff362e29:01「进程和线程的区别是什么？」
+- 0.870 `java.coll.chm` Rd8c8ccc817fe:01「ConcurrentHashMap 的实现机制」 ≈ R8c51e6d9810c:01「说说 ConcurrentHashMap 的线程安全机制。」
+- 0.870 `java.basic` R60f00b99ce72:01「JDK 和 JRE 的区别是什么？」 ≈ R4df38b3b6c16:01「讲一下 JDK 和 JRE 的区别。」
+- 0.870 `java.jvm.memory` R1edbfabc9c06:01「JVM 的内存分区是怎样的？」 ≈ Rf39e1daf415c:01「JVM 内存分布是怎样的？」
+- 0.870 `java.coll.hashmap` R1bba83040451:01「HashMap 的原理是什么？」 ≈ R9173572ba085:01「HashMap 是什么？」
+- 0.870 `algo.other` Raedfc30c7ee1:01「LeetCode 3948」 ≈ Red84b687d1bb:01「LeetCode 391」
+- 0.868 `java.coll.chm` Rb852b9e035a1:01「ConcurrentHashMap 是如何保证线程安全的？」 ≈ Re831abf0e59e:01「ConcurrentHashMap 为什么是线程安全的？」
+- 0.868 `java.coll.chm` Rf2092b3034aa:01「ConcurrentHashMap 保证并发安全性的原理是什么？」 ≈ R480fbd11ab63:01「ConcurrentHashMap 的原理是什么？」
+- 0.868 `java.coll.chm` Rf2092b3034aa:01「ConcurrentHashMap 保证并发安全性的原理是什么？」 ≈ R9b30bf79b399:01「ConcurrentHashMap 的原理是什么？」
+- 0.868 `agent.framework` R8666d3f40092:01「LangChain 和 LangGraph 的区别是什么？」 ≈ R682a33b291de:01「LangChain 和 LangGraph 的选型决策点是什么？」
+- 0.868 `agent.framework` R92cd5915a434:01「LangChain 和 LangGraph 的区别是什么？」 ≈ R682a33b291de:01「LangChain 和 LangGraph 的选型决策点是什么？」
+- 0.868 `agent.framework` R682a33b291de:01「LangChain 和 LangGraph 的选型决策点是什么？」 ≈ R25ad53e3ce93:01「LangChain 和 LangGraph 的区别是什么？」
+- 0.868 `java.coll.list` Rc677d34142d2:01「ArrayList 和 LinkedList 的区别是什么？」 ≈ R01486af5c2fa:01「ArrayList、LinkedList 的底层实现是什么？」
+- 0.868 `java.coll.list` R01486af5c2fa:01「ArrayList、LinkedList 的底层实现是什么？」 ≈ R34bb3951bfd4:01「ArrayList 和 LinkedList 的区别是什么？」
+- 0.867 `redis.expire` Re6eede09f6ff:01「Redis 的内存淘汰策略有哪些？」 ≈ Rb17bec1bdd44:01「Redis 的过期淘汰策略有哪些？」
+- 0.867 `redis.data` R39d97f88344a:01「ZSet 底层数据结构和原理是什么？」 ≈ R625dab0f234a:01「zset 底层的数据结构是什么？」
+- 0.867 `mysql.index` R4c2a1dc22997:01「InnoDB 的索引结构是什么？」 ≈ R3a8edc36db1e:01「InnoDB 索引的数据结构是什么？」
+- 0.867 `mysql.index` Re805da2486da:01「MySQL 索引失效的原因有哪些？」 ≈ Re10f078ea8d0:02「MySQL 索引失效的情况有哪些？」
+- 0.867 `redis.lock` R0234478c8ac4:01「Redis 分布式锁具体怎么实现？」 ≈ Re64623cd06f9:01「Redis 分布式锁是怎么实现的？」
+- 0.867 `agent.context` R6d399d684eed:01「Agent 的上下文如何设计？」 ≈ Rf3b8b4eeced9:01「Agent 的上下文管理应该如何设计？」
+- 0.867 `java.conc.memory` R73454c0fe1c1:01「volatile 关键字有什么作用？」 ≈ Recfbc381878a:01「volatile 关键字的作用？」
+- 0.867 `java.coll.hashmap` Rf2da080a055c:01「HashMap 的实现原理是什么？」 ≈ R4c6472f2d055:01「HashMap 的底层原理是什么？」
+- 0.867 `java.coll.hashmap` Rf2da080a055c:01「HashMap 的实现原理是什么？」 ≈ Ra50544ca784f:01「HashMap 的底层原理是什么？」
+- 0.867 `java.coll.hashmap` Rf2da080a055c:01「HashMap 的实现原理是什么？」 ≈ Rafb895784aef:01「HashMap 的底层原理是什么？」
+- 0.867 `java.coll.hashmap` Rf2da080a055c:01「HashMap 的实现原理是什么？」 ≈ R6eef75b95cf6:01「HashMap 的工作原理是什么？」
+- 0.867 `java.coll.hashmap` R9893807fd252:01「HashMap 的底层结构是什么？」 ≈ R4c6472f2d055:01「HashMap 的底层原理是什么？」
+- 0.867 `java.coll.hashmap` R9893807fd252:01「HashMap 的底层结构是什么？」 ≈ Ra50544ca784f:01「HashMap 的底层原理是什么？」
+- 0.867 `java.coll.hashmap` R9893807fd252:01「HashMap 的底层结构是什么？」 ≈ Rbc76960bcd5a:01「HashMap 的数据结构是什么？」
+- 0.867 `java.coll.hashmap` R9893807fd252:01「HashMap 的底层结构是什么？」 ≈ Rafb895784aef:01「HashMap 的底层原理是什么？」
+- 0.867 `java.coll.hashmap` R4c6472f2d055:01「HashMap 的底层原理是什么？」 ≈ R6eef75b95cf6:01「HashMap 的工作原理是什么？」
+- 0.867 `java.coll.hashmap` Ra50544ca784f:01「HashMap 的底层原理是什么？」 ≈ R6eef75b95cf6:01「HashMap 的工作原理是什么？」
+- 0.867 `java.coll.hashmap` Rafb895784aef:01「HashMap 的底层原理是什么？」 ≈ R6eef75b95cf6:01「HashMap 的工作原理是什么？」
+- 0.867 `mq.kafka` Rd71e358d646a:01「了解 Kafka 吗？怎么保证消息不丢失？」 ≈ Rcc7cc7aa9026:01「Kafka 怎么保证消息不丢？」
+- 0.865 `java.conc.lock` R81c489013163:01「synchronized 的用法有哪些？」 ≈ Re7b4f0ee48ae:01「synchronized 的锁优化有哪些？」
+- 0.865 `java.conc.lock` Rb0536792b919:01「synchronized 的原理是什么？」 ≈ Rb839b6aac42e:01「synchronized 锁的类型是什么？」
+- 0.865 `spring.boot` Rb3586bf3dbc3:01「Spring Boot 的启动原理是什么？」 ≈ Rc77c593ded7d:01「Spring Boot 自动装配原理是什么？」
+- 0.864 `agent.eval` R4a8f3e48e53a:01「详细讲一下怎么做的评测，怎么设计 benchmark？」 ≈ R5bd4d89110a3:01「详细问了下怎么做的评测，怎么设计的 benchmark。」
+- 0.864 `os.io` R660edccd04d5:01「select、poll、epoll 的核心区别是什么？」 ≈ R19bdf91eab07:01「select、poll、epoll 的作用是什么？」
+- 0.864 `spring.boot` Rc8b56da00ea5:01「Spring Boot 自动装配的底层扫描原理是什么？」 ≈ R8f9127a9af97:01「Spring Boot 的自动装配原理是什么？」
+- 0.864 `spring.boot` Rc8b56da00ea5:01「Spring Boot 自动装配的底层扫描原理是什么？」 ≈ R1db3a3f556e0:01「Spring Boot 自动配置的原理是什么？」
+- 0.864 `agent.exec.compare` Ra40055e0f42f:01「workflow 和 agent 有什么区别？」 ≈ R3f32229a5212:01「工作流（Workflow）和智能体（Agent）有什么区别？」
+- 0.864 `agent.exec.compare` R3f32229a5212:01「工作流（Workflow）和智能体（Agent）有什么区别？」 ≈ R59f2298f8d48:01「Workflow 和 Agent 有什么区别？」
+- 0.863 `java.conc.pool` Rccfce8e8df88:01「ThreadPoolExecutor 的核心参数有哪些？」 ≈ Rfcea6e723845:01「ThreadPoolExecutor 有哪些核心参数？」
+- 0.863 `java.coll.list` Rf46be4aa4e41:01「ArrayList 和 LinkedList 有什么区别？」 ≈ Rc677d34142d2:01「ArrayList 和 LinkedList 的区别是什么？」
+- 0.863 `java.coll.list` Rf46be4aa4e41:01「ArrayList 和 LinkedList 有什么区别？」 ≈ R34bb3951bfd4:01「ArrayList 和 LinkedList 的区别是什么？」
+- 0.863 `java.coll.list` R3b5b51a253e1:01「ArrayList 和 LinkedList 有什么区别？」 ≈ Rc677d34142d2:01「ArrayList 和 LinkedList 的区别是什么？」
+- 0.863 `java.coll.list` R3b5b51a253e1:01「ArrayList 和 LinkedList 有什么区别？」 ≈ R34bb3951bfd4:01「ArrayList 和 LinkedList 的区别是什么？」
+- 0.863 `java.coll.list` Rd2bad784fab6:01「ArrayList 和 LinkedList 有什么区别？」 ≈ Rc677d34142d2:01「ArrayList 和 LinkedList 的区别是什么？」
+- 0.863 `java.coll.list` Rd2bad784fab6:01「ArrayList 和 LinkedList 有什么区别？」 ≈ R34bb3951bfd4:01「ArrayList 和 LinkedList 的区别是什么？」
+- 0.862 `java.coll.chm` Rb852b9e035a1:01「ConcurrentHashMap 是如何保证线程安全的？」 ≈ R824892d1dc85:01「ConcurrentHashMap 在 JDK 8 中如何保证线程安全？」
+- 0.857 `mysql.sql` Rbaf30f3ad450:01「SQL 深分页问题怎么优化？」 ≈ R5e5c7c790e25:01「深分页问题怎么优化？」
+- 0.857 `algo.tree` Rd3ad3ca7ad82:02「二叉树的最大宽度」 ≈ R1ddafa637999:01「二叉树的宽度」
+- 0.857 `redis.data` Re71e19b78814:01「Redis 的数据类型及底层实现是什么？」 ≈ R3a26efed97dd:01「Redis 的基础数据类型底层是什么？」
+- 0.857 `mysql.mvcc` R88e29a2993b8:01「MVCC 的实现原理是什么？」 ≈ R6f8e09f74699:01「MVCC 的实现原理」
+- 0.857 `mysql.mvcc` R88e29a2993b8:01「MVCC 的实现原理是什么？」 ≈ R5a38774d431b:01「MVCC 原理是什么？」
+- 0.857 `mysql.index` R181c3a24b244:02「B>? 一定走索引吗？」 ≈ R8738d7f75eb0:01「一定会走索引吗？」
+- 0.857 `mysql.index` R8ba1d81d8220:01「MySQL 的索引结构是怎么样的？」 ≈ R50b701b4f2cb:01「MySQL 的索引结构是什么？」
+- 0.857 `mysql.index` R8ba1d81d8220:01「MySQL 的索引结构是怎么样的？」 ≈ R7eb9ebf125b7:01「MySQL 的索引结构是什么？」
+- 0.857 `mysql.index` R50b701b4f2cb:01「MySQL 的索引结构是什么？」 ≈ Rd95649322211:01「MySQL 索引的底层结构是什么？」
+- 0.857 `mysql.index` R8fcb1b21b19d:01「聚簇索引和非聚簇索引有什么区别？」 ≈ R488b89645392:01「聚簇索引和非聚簇索引是什么？」
+- 0.857 `mysql.index` Rd95649322211:01「MySQL 索引的底层结构是什么？」 ≈ R7eb9ebf125b7:01「MySQL 的索引结构是什么？」
+- 0.857 `mysql.index` R488b89645392:01「聚簇索引和非聚簇索引是什么？」 ≈ R7d16accf9389:01「聚簇索引和非聚簇索引有什么区别？」
+- 0.857 `redis.consistency` R40eb8debf254:01「如何保证 Redis 和 MySQL 的数据一致性？」 ≈ R3f6cdf1f3fd8:02「以及如何保证 Redis 与 MySQL 的一致性？」
+- 0.857 `redis.consistency` R9ebcc0e4f530:01「如何保证 Redis 和 MySQL 的双写一致性？」 ≈ R3f6cdf1f3fd8:02「以及如何保证 Redis 与 MySQL 的一致性？」
+- 0.857 `redis.consistency` R788d319bd11e:01「如何保证 Redis 和 MySQL 的数据一致性？」 ≈ R3f6cdf1f3fd8:02「以及如何保证 Redis 与 MySQL 的一致性？」
+- 0.857 `algo.design` R9f1e2154479c:01「LRU 缓存变种」 ≈ R8ec3c8759a5f:01「LRU 缓存变体」
+- 0.857 `agent.eval` Rf73c4ff13255:01「测试集怎么构建？」 ≈ R6e9a591876b4:01「评测集怎么构建？」
+- 0.857 `agent.eval` R653228407b3a:01「如何评估 Agent 的效果？」 ≈ Rd79b9f3bfed5:01「如何评估一个 Agent 的实际效果？」
+- 0.857 `net.tcp` R9ab8d76e089f:01「说下 TCP 的拥塞控制机制。」 ≈ R6dbed9cb84b4:01「讲一下 TCP 拥塞控制机制。」
+- 0.857 `net.tcp` R0959d8f6fbf1:01「TCP 三次握手的过程是怎样的？」 ≈ R7135ff06401b:01「TCP 四次挥手的过程是怎样的？」
+- 0.857 `algo.string` R10574971e5c2:01「无重复字符的最长子串」 ≈ Re23c85c00260:01「不含重复字符的最长子串」
+- 0.857 `algo.string` Rab1090317b7a:01「无重复字符的最长子串。」 ≈ Re23c85c00260:01「不含重复字符的最长子串」
+- 0.857 `algo.string` R533c2059f254:01「无重复字符的最长子串」 ≈ Re23c85c00260:01「不含重复字符的最长子串」
+- 0.857 `algo.string` R7fa50a24d780:01「无重复字符的最长子串」 ≈ Re23c85c00260:01「不含重复字符的最长子串」
+- 0.857 `algo.string` Re23c85c00260:01「不含重复字符的最长子串」 ≈ R579f9e0e19ae:01「无重复字符的最长子串」
+- 0.857 `algo.string` Re23c85c00260:01「不含重复字符的最长子串」 ≈ R4cb63f16f2fb:01「无重复字符的最长子串」
+- 0.857 `java.conc.tool` R123240df4dfe:01「CountDownLatch 为什么要和线程池一起用？」 ≈ R599759fdfab0:01「CountDownLatch 为什么配合线程池使用？」
+- 0.857 `fund.project` R9adbfcedcab4:01「讲一下你简历上的 Agent 项目。」 ≈ R73cc09e1fbd4:01「介绍一下你的 Agent 项目。」
+- 0.857 `fund.project` R9adbfcedcab4:01「讲一下你简历上的 Agent 项目。」 ≈ R78a063c6d4f9:01「介绍一下你的 Agent 项目。」
+- 0.857 `fund.project` R9adbfcedcab4:01「讲一下你简历上的 Agent 项目。」 ≈ R8016f2824882:01「介绍一下你的 Agent 项目。」
+- 0.857 `fund.project` Ra32701ed2eb9:01「项目中的发货流程是怎么实现的？」 ≈ R61d09a3cb8bc:01「项目中的支付流程是怎么实现的？」
+- 0.857 `agent.context` R9918356e507a:01「上下文管理怎么设计的？」 ≈ Re5f3197d6691:01「上下文管理是怎么设置的？」
+- 0.857 `agent.skill` R74839cbd46e7:01「MCP 和 Skill 的区别是什么？」 ≈ Rca0dd5be283f:01「MCP 和 Skills 的区别？」
+- 0.857 `agent.skill` Rca0dd5be283f:01「MCP 和 Skills 的区别？」 ≈ Rb7fef36df9b4:01「MCP 和 Skills 有什么区别？」
+- 0.857 `rag.flow` R1de43a1bc144:01「RAG 完整流程是什么？」 ≈ R2367f4f38b75:01「RAG 的整体流程是什么？」
+- 0.857 `rag.flow` R0175568176b0:01「RAG 怎么做？」 ≈ Ra4ccafa5b0aa:01「RAG 是怎么做的？」
+- 0.857 `net.https` Rdc04965a8341:01「讲讲 HTTP 和 HTTPS 的区别？」 ≈ R2a86df118c24:01「HTTP 和 HTTPS 有什么区别？」
+- 0.857 `net.https` Rdc04965a8341:01「讲讲 HTTP 和 HTTPS 的区别？」 ≈ R522a4aaac9ce:01「HTTP 和 HTTPS 有什么区别？」
+- 0.857 `net.https` Rdc04965a8341:01「讲讲 HTTP 和 HTTPS 的区别？」 ≈ Re33d8ba289d3:01「HTTP 和 HTTPS 有什么区别？」
+- 0.857 `net.https` Rdc04965a8341:01「讲讲 HTTP 和 HTTPS 的区别？」 ≈ R8d0e130bc427:01「HTTP 和 HTTPS 有什么区别？」
+- 0.857 `net.https` R2a86df118c24:01「HTTP 和 HTTPS 有什么区别？」 ≈ Rf77e8efe5ab4:01「HTTP 和 HTTPS 的区别？」
+- 0.857 `net.https` R522a4aaac9ce:01「HTTP 和 HTTPS 有什么区别？」 ≈ Rf77e8efe5ab4:01「HTTP 和 HTTPS 的区别？」
+- 0.857 `net.https` Rf77e8efe5ab4:01「HTTP 和 HTTPS 的区别？」 ≈ Re33d8ba289d3:01「HTTP 和 HTTPS 有什么区别？」
+- 0.857 `net.https` Rf77e8efe5ab4:01「HTTP 和 HTTPS 的区别？」 ≈ R8d0e130bc427:01「HTTP 和 HTTPS 有什么区别？」
+- 0.857 `rag.embed` R810d2e2a6dce:01「你的 embedding 模型用的是哪个？」 ≈ R8d8f78797ca6:01「你的 Embedding 模型用的什么？」
+- 0.857 `os.process` R8202ed2bdf97:01「进程和线程有什么区别？」 ≈ R25cfa642f28f:01「进程、线程、协程有什么区别？」
+- 0.857 `os.process` R8202ed2bdf97:01「进程和线程有什么区别？」 ≈ R1f48ce1c91e7:01「进程、线程、协程有什么区别？」
+- 0.857 `os.process` R54ab3579fe34:01「进程和线程之间的通信方式有哪些？」 ≈ R25cfa642f28f:02「多进程之间的通信方式有哪些？」
+- 0.857 `os.process` Re31d405d33fa:01「进程和线程有什么区别？」 ≈ R25cfa642f28f:01「进程、线程、协程有什么区别？」
+- 0.857 `os.process` Re31d405d33fa:01「进程和线程有什么区别？」 ≈ R1f48ce1c91e7:01「进程、线程、协程有什么区别？」
+- 0.857 `os.process` R450c0216eb07:01「进程和线程有什么区别？」 ≈ R25cfa642f28f:01「进程、线程、协程有什么区别？」
+- 0.857 `os.process` R450c0216eb07:01「进程和线程有什么区别？」 ≈ R1f48ce1c91e7:01「进程、线程、协程有什么区别？」
+- 0.857 `os.process` R56f2daa9208a:01「进程、线程、协程的区别是什么？」 ≈ R536a30977e76:01「说一下进程、线程、协程的区别？」
+- 0.857 `os.process` R56f2daa9208a:01「进程、线程、协程的区别是什么？」 ≈ R7f02359785fe:01「聊聊进程、线程、协程的区别。」
+- 0.857 `os.process` R25cfa642f28f:01「进程、线程、协程有什么区别？」 ≈ R6768e2debd16:01「进程和线程有什么区别？」
+- 0.857 `os.process` R25cfa642f28f:01「进程、线程、协程有什么区别？」 ≈ R36c9c8702aaf:01「进程和线程有什么区别？」
+- 0.857 `os.process` R25cfa642f28f:01「进程、线程、协程有什么区别？」 ≈ R734db102f8d7:01「进程和线程有什么区别？」
+- 0.857 `os.process` R25cfa642f28f:01「进程、线程、协程有什么区别？」 ≈ R83005ba87b1f:01「进程和线程有什么区别？」
+- 0.857 `os.process` R25cfa642f28f:01「进程、线程、协程有什么区别？」 ≈ R37923e40477a:01「进程和线程有什么区别？」
+- 0.857 `os.process` R25cfa642f28f:01「进程、线程、协程有什么区别？」 ≈ Ra606d9bfde36:01「进程和线程有什么区别？」
+- 0.857 `os.process` R6768e2debd16:01「进程和线程有什么区别？」 ≈ R1f48ce1c91e7:01「进程、线程、协程有什么区别？」
+- 0.857 `os.process` R36c9c8702aaf:01「进程和线程有什么区别？」 ≈ R1f48ce1c91e7:01「进程、线程、协程有什么区别？」
+- 0.857 `os.process` R536a30977e76:01「说一下进程、线程、协程的区别？」 ≈ Rabd3d189c249:01「进程、线程、协程的区别是什么？」
+- 0.857 `os.process` R7f02359785fe:01「聊聊进程、线程、协程的区别。」 ≈ Rabd3d189c249:01「进程、线程、协程的区别是什么？」
+- 0.857 `os.process` R734db102f8d7:01「进程和线程有什么区别？」 ≈ R1f48ce1c91e7:01「进程、线程、协程有什么区别？」
+- 0.857 `os.process` Re342c31cb97d:01「进程/线程/协程的区别是什么？」 ≈ Ra82006e61614:01「进程、线程、协程三者的区别是什么？」
+- 0.857 `os.process` R83005ba87b1f:01「进程和线程有什么区别？」 ≈ R1f48ce1c91e7:01「进程、线程、协程有什么区别？」
+- 0.857 `os.process` R1f48ce1c91e7:01「进程、线程、协程有什么区别？」 ≈ R37923e40477a:01「进程和线程有什么区别？」
+- 0.857 `os.process` R1f48ce1c91e7:01「进程、线程、协程有什么区别？」 ≈ Ra606d9bfde36:01「进程和线程有什么区别？」
+- 0.857 `agent.multi` R611ac5322b2e:01「什么场景会用到 Multi-Agent？」 ≈ R0ef82a8e3ca1:01「什么场景需要 Multi-Agent？」
+- 0.857 `agent.tool` R1f4bdfc52cf0:01「工具调用失败、超时了怎么办？」 ≈ R7fd693a7460a:01「工具调用失败怎么办？」
+- 0.857 `agent.tool` R1f4bdfc52cf0:01「工具调用失败、超时了怎么办？」 ≈ R82803bae9189:01「工具调用超时怎么办？」
+- 0.857 `java.coll.chm` Rc937e4038315:01「ConcurrentHashMap 如何保证线程安全？」 ≈ R8c51e6d9810c:01「说说 ConcurrentHashMap 的线程安全机制。」
+- 0.857 `java.coll.chm` Re9e711cfb1f1:01「ConcurrentHashMap 如何实现线程安全？」 ≈ R8c51e6d9810c:01「说说 ConcurrentHashMap 的线程安全机制。」
+- 0.857 `java.coll.chm` R8c51e6d9810c:01「说说 ConcurrentHashMap 的线程安全机制。」 ≈ R0e97931ed031:01「ConcurrentHashMap 如何保证线程安全？」
+- 0.857 `java.conc.lock` Rc9374ce866d3:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ R7f8cf41dd8dc:01「synchronized 与 ReentrantLock 的区别是什么？」
+- 0.857 `java.conc.lock` R42d65b6b02c3:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ R7f8cf41dd8dc:01「synchronized 与 ReentrantLock 的区别是什么？」
+- 0.857 `java.conc.lock` Rf50e846ffb22:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ R7f8cf41dd8dc:01「synchronized 与 ReentrantLock 的区别是什么？」
+- 0.857 `java.conc.lock` Re702cd7ec877:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ R7f8cf41dd8dc:01「synchronized 与 ReentrantLock 的区别是什么？」
+- 0.857 `java.conc.lock` R59be80b36a57:01「Synchronized 和 ReentrantLock 有什么区别？」 ≈ R7f8cf41dd8dc:01「synchronized 与 ReentrantLock 的区别是什么？」
+- 0.857 `java.conc.lock` R7a264baa9325:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ R7f8cf41dd8dc:01「synchronized 与 ReentrantLock 的区别是什么？」
+- 0.857 `java.conc.lock` R45a2ba2d4e92:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ R7f8cf41dd8dc:01「synchronized 与 ReentrantLock 的区别是什么？」
+- 0.857 `java.conc.lock` R7f8cf41dd8dc:01「synchronized 与 ReentrantLock 的区别是什么？」 ≈ Rc4b6d9e1e3db:01「synchronized 和 ReentrantLock 有什么区别？」
+- 0.857 `java.conc.memory` R73454c0fe1c1:01「volatile 关键字有什么作用？」 ≈ Rd53d15949221:01「volatile 有什么用？」
+- 0.857 `java.conc.pool` R8d59084d6582:01「线程池中队列的作用是什么？」 ≈ Rd0390b8c7cc6:01「线程池的作用是什么？」
+- 0.857 `java.conc.pool` Rb993f07b8013:01「线程池的核心参数都有哪些？」 ≈ R86d6c7a8e5d6:01「线程池的参数有哪些？」
+- 0.857 `java.conc.pool` R76283d3bb4be:01「Java 中的线程池有哪些参数？」 ≈ R8a4ff49742c0:01「Java 线程池有哪些核心参数？」
+- 0.857 `java.conc.pool` R1ec4466320f7:01「线程池的概念和作用是什么？」 ≈ Rd0390b8c7cc6:01「线程池的作用是什么？」
+- 0.857 `java.conc.pool` R9e050909491e:01「线程池的参数和作用是什么？」 ≈ Rd0390b8c7cc6:01「线程池的作用是什么？」
+- 0.857 `redis.cache` R29b00e1798f5:01「什么是缓存穿透？」 ≈ R29b00e1798f5:02「什么是缓存击穿？」
+- 0.857 `redis.cache` R29b00e1798f5:02「什么是缓存击穿？」 ≈ R1c7785d4a109:01「什么是缓存穿透？」
+- 0.857 `agent.framework` R8666d3f40092:01「LangChain 和 LangGraph 的区别是什么？」 ≈ R96c3b4302733:01「LangChain 和 LangGraph 有什么区别？」
+- 0.857 `agent.framework` R8666d3f40092:01「LangChain 和 LangGraph 的区别是什么？」 ≈ R7f7c2529fa3e:01「LangChain 和 LangGraph 有什么区别？」
+- 0.857 `agent.framework` R92cd5915a434:01「LangChain 和 LangGraph 的区别是什么？」 ≈ R96c3b4302733:01「LangChain 和 LangGraph 有什么区别？」
+- 0.857 `agent.framework` R92cd5915a434:01「LangChain 和 LangGraph 的区别是什么？」 ≈ R7f7c2529fa3e:01「LangChain 和 LangGraph 有什么区别？」
+- 0.857 `agent.framework` R96c3b4302733:01「LangChain 和 LangGraph 有什么区别？」 ≈ R25ad53e3ce93:01「LangChain 和 LangGraph 的区别是什么？」
+- 0.857 `agent.framework` R25ad53e3ce93:01「LangChain 和 LangGraph 的区别是什么？」 ≈ R7f7c2529fa3e:01「LangChain 和 LangGraph 有什么区别？」
+- 0.857 `agent.mcp` R5694d4f627bc:02「MCP 相比 Function Calling 有什么价值？」 ≈ R91df6c016694:01「MCP 和 Function Calling 有什么区别？」
+- 0.857 `redis.persist` R491101461852:01「Redis 的持久化机制有哪些？」 ≈ R760cdee848da:01「Redis 的持久化策略有哪些？」
+- 0.857 `redis.persist` R760cdee848da:01「Redis 的持久化策略有哪些？」 ≈ Rcf4a17a63936:01「说说 Redis 的持久化机制有哪些？」
+- 0.857 `algo.array` R9947a03c64ff:01「合并两个有序数组」 ≈ R7cb5b3876ce1:01「合并有序数组」
+- 0.857 `algo.array` Reef00e74e165:01「合并两个有序数组」 ≈ R7cb5b3876ce1:01「合并有序数组」
+- 0.857 `algo.array` R968f78bf456c:01「合并两个有序数组」 ≈ R7cb5b3876ce1:01「合并有序数组」
+- 0.857 `algo.array` R64759d13690f:01「合并两个有序数组」 ≈ R7cb5b3876ce1:01「合并有序数组」
+- 0.857 `java.coll.hashmap` Re1e17e765626:01「Java 中 HashMap 的底层原理是什么？」 ≈ R4c6472f2d055:01「HashMap 的底层原理是什么？」
+- 0.857 `java.coll.hashmap` Re1e17e765626:01「Java 中 HashMap 的底层原理是什么？」 ≈ Ra50544ca784f:01「HashMap 的底层原理是什么？」
+- 0.857 `java.coll.hashmap` Re1e17e765626:01「Java 中 HashMap 的底层原理是什么？」 ≈ Rafb895784aef:01「HashMap 的底层原理是什么？」
+- 0.857 `java.coll.hashmap` Ra7492053be44:01「HashMap 的底层数据结构是什么？」 ≈ Rade631e2c1b8:01「HashMap 的底层结构和原理是什么？」
+- 0.857 `java.coll.hashmap` R25b2162498e9:01「简单介绍一下 Java 的 HashMap。」 ≈ Rf6170206709a:01「Java 的 HashMap 怎么实现？」
+- 0.857 `java.coll.hashmap` Rd28a11de9b0e:01「HashMap 的底层结构是什么样的？」 ≈ Rade631e2c1b8:01「HashMap 的底层结构和原理是什么？」
+- 0.857 `agent.exec.compare` R15f0807126f5:01「workflow、agent、skill 有什么区别？」 ≈ Ra40055e0f42f:01「workflow 和 agent 有什么区别？」
+- 0.857 `agent.exec.compare` R15f0807126f5:01「workflow、agent、skill 有什么区别？」 ≈ R59f2298f8d48:01「Workflow 和 Agent 有什么区别？」
+- 0.857 `algo.binary` R6c428b9ae842:01「搜索旋转数组」 ≈ R0a511437c760:01「搜索旋转排序数组」
+- 0.857 `lang.cpp` R1c5f5d8b530c:01「虚函数的原理是什么？」 ≈ R2ced36382fda:01「C++ 虚函数的原理是什么？」
+- 0.853 `java.conc.lock` R98a032086be1:01「synchronized 和 ReentrantLock 是干什么的？有什么区别？」 ≈ Rdf9da3f2050c:01「synchronized 和 ReentrantLock 的区别是什么？」
+- 0.852 `java.coll.chm` Rb852b9e035a1:01「ConcurrentHashMap 是如何保证线程安全的？」 ≈ Rdbd5911392ce:01「追问：ConcurrentHashMap 怎么保证线程安全？」
+- 0.852 `java.coll.chm` R480fbd11ab63:01「ConcurrentHashMap 的原理是什么？」 ≈ R4e40b334f859:01「HashMap 和 ConcurrentHashMap 的原理是什么？」
+- 0.852 `java.coll.chm` R4e40b334f859:01「HashMap 和 ConcurrentHashMap 的原理是什么？」 ≈ R9b30bf79b399:01「ConcurrentHashMap 的原理是什么？」
+- 0.852 `agent.framework` R96c3b4302733:01「LangChain 和 LangGraph 有什么区别？」 ≈ R2a4c2bb57332:01「你了解 LangChain 与 LangGraph 吗？两者有什么区别？」
+- 0.852 `agent.framework` R2a4c2bb57332:01「你了解 LangChain 与 LangGraph 吗？两者有什么区别？」 ≈ R7f7c2529fa3e:01「LangChain 和 LangGraph 有什么区别？」
+- 0.851 `java.coll.chm` Rd8c8ccc817fe:01「ConcurrentHashMap 的实现机制」 ≈ Rbbba52656633:01「ConcurrentHashMap 的实现原理是什么？」
+- 0.851 `java.conc.pool` Rd1678c670561:01「线程池阻塞队列设置得过大或者过小，都会导致哪些问题？」 ≈ R5e9f037dcce8:01「线程池阻塞队列设置得过大或者过小都会有什么问题？」
+- 0.850 `agent.coding` Rac0a626aa0bd:01「你为什么做这个 Coding Agent？」 ≈ R41b4c7572b65:01「最初为什么想做这个 Coding Agent 项目？」
+- 0.850 `agent.multi` R6faa79af2fc7:01「多 Agent 相比单 Agent 的优势是什么？」 ≈ R5854c4b32b48:01「多 Agent 相比单 Agent 的优势在哪里？」
+- 0.850 `java.conc.lock` R86c8ac8c0146:01「synchronized 锁的实现原理是什么？」 ≈ Rf3eaef73f294:01「synchronized 底层原理是什么？」
+- 0.850 `java.conc.lock` R86c8ac8c0146:01「synchronized 锁的实现原理是什么？」 ≈ Rb839b6aac42e:01「synchronized 锁的类型是什么？」
+- 0.850 `java.conc.lock` R99323cbf9f0a:01「ReentrantLock 的机制是什么？」 ≈ Rc515b6d36d5f:01「ReentrantLock 的实现原理是什么？」
+- 0.848 `redis.data` Ra4cb66793bc3:01「Redis Zset 底层的数据结构是什么？」 ≈ R625dab0f234a:01「zset 底层的数据结构是什么？」
+- 0.848 `agent.eval` R06dcc7efeae3:01「如何系统地评估一个 Agent 的效果？」 ≈ Rd79b9f3bfed5:01「如何评估一个 Agent 的实际效果？」
+- 0.848 `agent.skill` R1b1de985d2a3:01「MCP 和 Skill 分别是什么，有什么区别？」 ≈ R37dd5b284fce:01「MCP 和 Skill 有什么区别？」
+- 0.848 `fund.ds` R7f3930b71fae:01「你了解布隆过滤器吗？它的原理是什么？」 ≈ R576bbfccb192:01「你用了布隆过滤器，它的底层原理是什么？」
+- 0.848 `java.coll.chm` Rda69a0247e79:01「HashMap 和 ConcurrentHashMap 的 key 上有什么区别？」 ≈ R4e40b334f859:01「HashMap 和 ConcurrentHashMap 的原理是什么？」
+- 0.848 `agent.framework` Rc7676b36ef76:01「项目为什么没有使用 LangChain？」 ≈ Rf22ed0611474:01「为什么不使用 LangChain？」
+- 0.848 `java.conc.basic` R017fde5f1ebe:01「ThreadLocal 有什么用？」 ≈ Rc328f4ee8f30:01「介绍一下 ThreadLocal，有什么注意事项？」
+- 0.848 `java.coll.hashmap` Rb736a4e5fc8e:01「HashMap 的扩容流程是怎样的？」 ≈ Radce8e6a0df3:01「HashMap put 的流程是怎样的？」
+- 0.848 `java.coll.hashmap` Rb736a4e5fc8e:01「HashMap 的扩容流程是怎样的？」 ≈ Rbf78c84debe2:01「HashMap 的 put 流程是怎样的？」
+- 0.846 `redis.expire` Rdd914939860e:01「Redis 的淘汰策略有哪些？」 ≈ R9af9231f3181:01「Redis 的过期策略有哪些？」
+- 0.846 `redis.data` R7c6564a993dc:01「Zset 用的什么数据结构？」 ≈ R52e7ff52eb06:01「ZSet 底层使用什么数据结构？」
+- 0.846 `redis.data` R583bade35e3d:01「Redis 有哪些数据类型？」 ≈ R30ddc2a2f8d3:01「Redis 使用了哪些数据类型？」
+- 0.846 `redis.data` Re260e89f983e:01「简单说一下 Redis 有哪些数据类型。」 ≈ R30ddc2a2f8d3:01「Redis 使用了哪些数据类型？」
+- 0.846 `mysql.transaction` R34bfffd1216a:01「关系型数据库的隔离级别都有哪些？」 ≈ R51f47ace27b5:01「数据库的隔离级别有哪些？」
+- 0.846 `mysql.index` Ra4855f5ba3f4:01「MySQL 的索引用的是什么？」 ≈ R50b701b4f2cb:01「MySQL 的索引结构是什么？」
+- 0.846 `mysql.index` Ra4855f5ba3f4:01「MySQL 的索引用的是什么？」 ≈ R8c19063de581:01「MySQL 的索引机制是什么？」
+- 0.846 `mysql.index` Ra4855f5ba3f4:01「MySQL 的索引用的是什么？」 ≈ R7eb9ebf125b7:01「MySQL 的索引结构是什么？」
+- 0.846 `mysql.index` R50b701b4f2cb:01「MySQL 的索引结构是什么？」 ≈ R8c19063de581:01「MySQL 的索引机制是什么？」
+- 0.846 `mysql.index` R8c19063de581:01「MySQL 的索引机制是什么？」 ≈ R7eb9ebf125b7:01「MySQL 的索引结构是什么？」
+- 0.846 `net.tcp` R0d03c52c217b:02「TCP 和 UDP 的区别是什么？」 ≈ R8124804a7f0e:01「TCP 和 UDP 的差异是什么？」
+- 0.846 `net.tcp` R76a0834cef11:01「TCP 和 UDP 的区别是什么？」 ≈ R8124804a7f0e:01「TCP 和 UDP 的差异是什么？」
+- 0.846 `net.tcp` Rcaca553328a7:01「TCP 和 UDP 的区别是什么？」 ≈ R8124804a7f0e:01「TCP 和 UDP 的差异是什么？」
+- 0.846 `net.tcp` R8124804a7f0e:01「TCP 和 UDP 的差异是什么？」 ≈ Ra6d021785ce3:01「TCP 和 UDP 的区别是什么？」
+- 0.846 `redis.lock` R9fb0e270437e:01「Redis 如何实现分布式锁？」 ≈ R71a0138b6272:01「Redis 怎么实现分布式锁？」
+- 0.846 `rag.flow` Re0b0ef767db6:01「RAG 向量检索的完整流程是什么？」 ≈ R0215b4e20d89:01「RAG 的完整流程是什么？」
+- 0.846 `os.process` R73973b46052a:01「多进程之间的通信有哪些办法？」 ≈ R25cfa642f28f:02「多进程之间的通信方式有哪些？」
+- 0.846 `os.process` Rf3bd89a0a6ad:01「协程、线程、进程的概念分别是什么？」 ≈ Rae725079918c:01「协程、线程、进程的区别是什么？」
+- 0.846 `java.conc.pool` R0ce21178a8ac:01「介绍一下 Java 线程池的核心参数。」 ≈ R8a4ff49742c0:01「Java 线程池有哪些核心参数？」
+- 0.846 `redis.perf` R26a944a638c0:01「Redis 为什么这么快？」 ≈ R6dc915d6548f:01「Redis 为什么单线程还这么快？」
+- 0.846 `redis.perf` Rf09b052643fc:01「Redis 为什么这么快？」 ≈ R6dc915d6548f:01「Redis 为什么单线程还这么快？」
+- 0.846 `agent.framework` Rcffe00256387:01「实习期间用的什么 Agent 框架？」 ≈ R49f0c598bc0f:01「用的什么 Agent 框架？」
+- 0.846 `java.jvm.memory` R1edbfabc9c06:01「JVM 的内存分区是怎样的？」 ≈ Rb6036b7c92ec:01「JVM 的内存区域划分是怎样的？」
+- 0.846 `java.conc.basic` R70e6c4c7e6bc:01「介绍一下 ThreadLocal？」 ≈ R3a9fdfa5e37d:01「你了解 ThreadLocal 吗？」
+- 0.846 `java.conc.basic` R70e6c4c7e6bc:01「介绍一下 ThreadLocal？」 ≈ R017fde5f1ebe:01「ThreadLocal 有什么用？」
+- 0.846 `java.conc.basic` R3a9fdfa5e37d:01「你了解 ThreadLocal 吗？」 ≈ Rb90fec7c23a4:01「介绍一下 ThreadLocal。」
+- 0.846 `java.conc.basic` R017fde5f1ebe:01「ThreadLocal 有什么用？」 ≈ Rb90fec7c23a4:01「介绍一下 ThreadLocal。」
+- 0.846 `fund.oop` Rd8e27334f70f:01「手写饿汉、懒汉、双重检查锁单例模式」 ≈ Rf72eb0b7394c:01「手写双重检查锁单例模式」
+- 0.846 `java.coll.hashmap` R4c6472f2d055:01「HashMap 的底层原理是什么？」 ≈ R493cc6d176e2:01「HashMap 底层原理」
+- 0.846 `java.coll.hashmap` Ra50544ca784f:01「HashMap 的底层原理是什么？」 ≈ R493cc6d176e2:01「HashMap 底层原理」
+- 0.846 `java.coll.hashmap` R493cc6d176e2:01「HashMap 底层原理」 ≈ Rafb895784aef:01「HashMap 的底层原理是什么？」
+- 0.846 `mysql.arch` R968b6a34efd8:01「MySQL 都有哪些存储引擎？」 ≈ R8c622eed625d:01「MySQL 支持哪些存储引擎？」
+- 0.846 `mq.kafka` Rcc7cc7aa9026:01「Kafka 怎么保证消息不丢？」 ≈ R1dec1b57da51:01「Kafka 怎么保证不丢数据？」
+- 0.844 `java.coll.hashmap` Rb22159f3e8a5:01「HashMap 和 HashTable 的区别是什么？」 ≈ R21d569f9579d:01「HashMap 和 Hashtable 有什么区别？」
+- 0.842 `rag.index` R44cdf42d0642:01「向量数据库是什么？」 ≈ R435475e32713:01「用的向量数据库是什么呢？」
+- 0.842 `rag.index` R44cdf42d0642:01「向量数据库是什么？」 ≈ R7c11dfc21323:01「向量数据库的原理是什么？」
+- 0.842 `agent.basic` R87a0b6c449f3:01「什么是 Agent？」 ≈ Re9c4ae941d37:01「你觉得什么是 Agent？」
+- 0.842 `agent.basic` Re9c4ae941d37:01「你觉得什么是 Agent？」 ≈ R13bac03755ec:01「什么是 Agent？」
+- 0.842 `agent.intent` Rdf7413d4e37d:01「三路意图识别是怎么做的？」 ≈ R685986df6910:01「意图识别怎么做的？」
+- 0.842 `redis.lua` Rbafbf8437f93:01「为什么要用 Lua 脚本？」 ≈ R4de4b7d4e301:01「为什么要使用 Lua？」
+- 0.842 `redis.data` Ra4cb66793bc3:01「Redis Zset 底层的数据结构是什么？」 ≈ R4d2de56bf32f:01「Redis List 的底层数据结构是什么？」
+- 0.842 `algo.linkedlist` Rf3aa69652824:01「判断单链表是否有环」 ≈ R02c4cd1d8449:01「如何判断链表是否有环」
+- 0.842 `rag.flow` R228fd51b61d6:01「讲一下项目中 RAG 的完整流程」 ≈ Rb30cc535e894:01「介绍一下 RAG 的完整流程。」
+- 0.842 `rag.flow` Rb30cc535e894:01「介绍一下 RAG 的完整流程。」 ≈ R0215b4e20d89:01「RAG 的完整流程是什么？」
+- 0.842 `rag.retrieve` Re5b3eda003dc:01「你是怎么实现检索的？」 ≈ R8f1e493274d7:01「你怎么实现混合检索的？」
+- 0.842 `os.process` Ra451d1d89a13:02「多进程之间是怎么通信的？」 ≈ Rb1c76c145f02:01「进程之间怎么通信？」
+- 0.842 `os.process` Rd9601831d65c:01「进程和线程的区别是什么？」 ≈ Rba241f4ed972:01「进程和线程的区别」
+- 0.842 `os.process` R44907726ed43:01「进程和线程的区别是什么？」 ≈ Rba241f4ed972:01「进程和线程的区别」
+- 0.842 `os.process` Rba241f4ed972:01「进程和线程的区别」 ≈ Rb47daf6b1758:01「进程和线程的区别是什么？」
+- 0.842 `os.process` Rba241f4ed972:01「进程和线程的区别」 ≈ R1acb21a1f54b:01「进程和线程的区别是什么？」
+- 0.842 `os.process` Rba241f4ed972:01「进程和线程的区别」 ≈ R95c2312546b1:01「进程和线程的区别是什么？」
+- 0.842 `os.process` Rba241f4ed972:01「进程和线程的区别」 ≈ R8dc9ff362e29:01「进程和线程的区别是什么？」
+- 0.842 `spring.boot` Rb3586bf3dbc3:01「Spring Boot 的启动原理是什么？」 ≈ R1db3a3f556e0:01「Spring Boot 自动配置的原理是什么？」
+- 0.842 `spring.mvc` Rf47bbab4b15e:01「SpringMVC 的执行流程是怎样的？」 ≈ R18b704583b4d:01「SpringMVC 处理请求的流程是怎样的？」
+- 0.842 `agent.exec.compare` R701b19859c4a:01「ReAct 和 Plan-and-Execute 模式的区别是什么？」 ≈ R9b193da84aef:01「ReAct 和 Plan-and-Execute 有什么区别？」
+- 0.842 `agent.exec.compare` R9b193da84aef:01「ReAct 和 Plan-and-Execute 有什么区别？」 ≈ Ra5dc0d9ee0d6:01「ReAct 和 Plan-and-Execute 的核心区别是什么？」
+- 0.842 `agent.exec.compare` R9b193da84aef:01「ReAct 和 Plan-and-Execute 有什么区别？」 ≈ Raf22576b5ce9:01「ReAct 和 Plan-and-Execute 分别适合什么场景？」
+- 0.840 `sys.distributed.lock` Rc49e05cf3117:01「除了 Redis，还有哪些方式可以实现分布式锁（不使用 Redis）？」 ≈ Rfe02228d220d:01「除了 Redis，还有哪些方式可以实现分布式锁？」
+- 0.840 `java.coll.chm` Re831abf0e59e:01「ConcurrentHashMap 为什么是线程安全的？」 ≈ R8c51e6d9810c:01「说说 ConcurrentHashMap 的线程安全机制。」
+- 0.840 `java.coll.chm` Rbbba52656633:01「ConcurrentHashMap 的实现原理是什么？」 ≈ Reb56fd21f787:01「ConcurrentHashMap 的数据结构是什么？」
+- 0.840 `java.coll.chm` Rbacc6a1b75b8:01「ConcurrentHashMap 的工作原理是什么？」 ≈ Reb56fd21f787:01「ConcurrentHashMap 的数据结构是什么？」
+- 0.840 `agent.mcp` R7cce4d724a43:01「MCP 和 function call 的区别是什么？」 ≈ Rdf1463addf26:01「什么是 MCP？与 Function Calling 的区别是什么？」
+- 0.839 `redis.expire` R65c13d82469c:01「Redis 的数据过期和淘汰策略有哪些？」 ≈ Rdd914939860e:01「Redis 的淘汰策略有哪些？」
+- 0.839 `redis.expire` R65c13d82469c:01「Redis 的数据过期和淘汰策略有哪些？」 ≈ R9af9231f3181:01「Redis 的过期策略有哪些？」
+- 0.839 `redis.lua` Rd9b5e6349fc5:01「秒杀场景中的 Lua 脚本做了什么？」 ≈ R19f14a313c3e:01「秒杀场景里的 Lua 脚本具体做什么？」
+- 0.839 `agent.eval` R2e25e0e6936a:01「你如何评价一个 Agent 做得好不好？」 ≈ R6f47ce821e10:01「如何评估 Agent 做得好不好？」
+- 0.839 `agent.skill` Ra96cb2351e0b:01「Skill 和 MCP 有什么区别？」 ≈ R5ec533c28b8e:01「Skill 和 Prompt 有什么区别？」
+- 0.839 `java.conc.lock` Rc9374ce866d3:01「synchronized 和 ReentrantLock 有什么区别？」 ≈ R6bb1cfb9e57c:01「CAS、synchronized、ReentrantLock 怎么选？」
+- 0.839 `java.conc.lock` R6bb1cfb9e57c:01「CAS、synchronized、ReentrantLock 怎么选？」 ≈ R42d65b6b02c3:01「synchronized 和 ReentrantLock 有什么区别？」
+- 0.839 `java.conc.lock` R6bb1cfb9e57c:01「CAS、synchronized、ReentrantLock 怎么选？」 ≈ Rf50e846ffb22:01「synchronized 和 ReentrantLock 有什么区别？」
+- 0.839 `java.conc.lock` R6bb1cfb9e57c:01「CAS、synchronized、ReentrantLock 怎么选？」 ≈ Re702cd7ec877:01「synchronized 和 ReentrantLock 有什么区别？」
+- 0.839 `java.conc.lock` R6bb1cfb9e57c:01「CAS、synchronized、ReentrantLock 怎么选？」 ≈ R59be80b36a57:01「Synchronized 和 ReentrantLock 有什么区别？」
+- 0.839 `java.conc.lock` R6bb1cfb9e57c:01「CAS、synchronized、ReentrantLock 怎么选？」 ≈ R7a264baa9325:01「synchronized 和 ReentrantLock 有什么区别？」
+- 0.839 `java.conc.lock` R6bb1cfb9e57c:01「CAS、synchronized、ReentrantLock 怎么选？」 ≈ R45a2ba2d4e92:01「synchronized 和 ReentrantLock 有什么区别？」
+- 0.839 `java.conc.lock` R6bb1cfb9e57c:01「CAS、synchronized、ReentrantLock 怎么选？」 ≈ Rc4b6d9e1e3db:01「synchronized 和 ReentrantLock 有什么区别？」
+- 0.839 `java.coll.hashmap` R772a8fa47d23:01「HashMap 为什么不是线程安全的？」 ≈ R54e4524048c8:01「HashMap 是线程安全的吗？」
+- 0.839 `java.coll.hashmap` R772a8fa47d23:01「HashMap 为什么不是线程安全的？」 ≈ Rd79683fdb194:01「HashMap 是线程安全的吗？」
+- 0.839 `java.coll.hashmap` Rf2da080a055c:01「HashMap 的实现原理是什么？」 ≈ R5a9de2583195:01「HashMap 的结构和原理是什么？」
+- 0.839 `java.coll.hashmap` Rf2da080a055c:01「HashMap 的实现原理是什么？」 ≈ Rc9aae5e24c4e:01「HashMap 的结构和原理是什么？」
+- 0.839 `java.coll.hashmap` Rd5e465cdc65b:01「HashMap 的底层结构是怎样的？」 ≈ R9893807fd252:01「HashMap 的底层结构是什么？」
+- 0.839 `java.coll.hashmap` R1bba83040451:01「HashMap 的原理是什么？」 ≈ Rade631e2c1b8:01「HashMap 的底层结构和原理是什么？」
+- 0.839 `java.coll.hashmap` R5a9de2583195:01「HashMap 的结构和原理是什么？」 ≈ R9893807fd252:01「HashMap 的底层结构是什么？」
+- 0.839 `java.coll.hashmap` R5a9de2583195:01「HashMap 的结构和原理是什么？」 ≈ R4c6472f2d055:01「HashMap 的底层原理是什么？」
+- 0.839 `java.coll.hashmap` R5a9de2583195:01「HashMap 的结构和原理是什么？」 ≈ Ra50544ca784f:01「HashMap 的底层原理是什么？」
+- 0.839 `java.coll.hashmap` R5a9de2583195:01「HashMap 的结构和原理是什么？」 ≈ Rbc76960bcd5a:01「HashMap 的数据结构是什么？」
+- 0.839 `java.coll.hashmap` R5a9de2583195:01「HashMap 的结构和原理是什么？」 ≈ Rafb895784aef:01「HashMap 的底层原理是什么？」
+- 0.839 `java.coll.hashmap` R5a9de2583195:01「HashMap 的结构和原理是什么？」 ≈ R6eef75b95cf6:01「HashMap 的工作原理是什么？」
+- 0.839 `java.coll.hashmap` Rc9aae5e24c4e:01「HashMap 的结构和原理是什么？」 ≈ R9893807fd252:01「HashMap 的底层结构是什么？」
+- 0.839 `java.coll.hashmap` Rc9aae5e24c4e:01「HashMap 的结构和原理是什么？」 ≈ R4c6472f2d055:01「HashMap 的底层原理是什么？」
+- 0.839 `java.coll.hashmap` Rc9aae5e24c4e:01「HashMap 的结构和原理是什么？」 ≈ Ra50544ca784f:01「HashMap 的底层原理是什么？」
+- 0.839 `java.coll.hashmap` Rc9aae5e24c4e:01「HashMap 的结构和原理是什么？」 ≈ Rbc76960bcd5a:01「HashMap 的数据结构是什么？」
+- 0.839 `java.coll.hashmap` Rc9aae5e24c4e:01「HashMap 的结构和原理是什么？」 ≈ Rafb895784aef:01「HashMap 的底层原理是什么？」
+- 0.839 `java.coll.hashmap` Rc9aae5e24c4e:01「HashMap 的结构和原理是什么？」 ≈ R6eef75b95cf6:01「HashMap 的工作原理是什么？」
+- 0.839 `java.coll.hashmap` R54e4524048c8:01「HashMap 是线程安全的吗？」 ≈ Rfef2927c9aa6:01「HashMap 为什么不是线程安全的？」
+- 0.839 `java.coll.hashmap` Rfef2927c9aa6:01「HashMap 为什么不是线程安全的？」 ≈ Rd79683fdb194:01「HashMap 是线程安全的吗？」
+- 0.839 `spring.tx` R70621e9ed537:01「Spring 的事务传播性有哪些？」 ≈ Rd35f36711558:01「Spring 事务的传播方式有哪些？」
+- 0.837 `redis.consistency` Re3be9ab308eb:01「Redis 和 MySQL 的一致性怎么保证？」 ≈ R9cc0bb420ce6:01「本地缓存 + Redis + MySQL 的一致性怎么保证？」
+- 0.837 `spring.ioc` Rbc6f9d54750a:01「Spring 的 Bean 生命周期是怎样的？」 ≈ R156d9d571b7a:01「Spring Boot 中 Bean 的生命周期是怎样的？」
+- 0.836 `mysql.sql` Rdf9557c81275:01「left join 和 inner join 有什么区别？」 ≈ R7d9656cd2b7c:01「LEFT JOIN、RIGHT JOIN 和 INNER JOIN 有什么区别？」
+- 0.836 `java.coll.chm` Rbbba52656633:01「ConcurrentHashMap 的实现原理是什么？」 ≈ Rf2092b3034aa:01「ConcurrentHashMap 保证并发安全性的原理是什么？」
+- 0.836 `java.coll.chm` Rbacc6a1b75b8:01「ConcurrentHashMap 的工作原理是什么？」 ≈ Rf2092b3034aa:01「ConcurrentHashMap 保证并发安全性的原理是什么？」
+- 0.836 `java.conc.lock` Rc768b825ff0f:01「synchronized 和 Lock 的区别是什么？」 ≈ Rdf9da3f2050c:01「synchronized 和 ReentrantLock 的区别是什么？」
+- 0.833 `algo.tree` R1ddafa637999:01「二叉树的宽度」 ≈ R8f1ce82f3432:01「求二叉树宽度」
+- 0.833 `agent.memory` R3fbef670eaf6:01「聊聊记忆系统模块设计是怎么设计的？」 ≈ Rb3082c1926f6:01「记忆模块是怎么设计的？」
+- 0.833 `redis.data` R583bade35e3d:01「Redis 有哪些数据类型？」 ≈ R6d50a4f58ebb:01「Redis 有哪些数据结构？」
+- 0.833 `redis.data` Re260e89f983e:01「简单说一下 Redis 有哪些数据类型。」 ≈ R6d50a4f58ebb:01「Redis 有哪些数据结构？」
+- 0.833 `redis.data` R3a26efed97dd:01「Redis 的基础数据类型底层是什么？」 ≈ R2ed9c6cdf785:01「Redis 的五种基础数据类型分别是什么？」
+- 0.833 `mysql.index` R7a73b5e8d495:01「什么是联合索引？」 ≈ Rc2919146ecaf:03「什么是索引？」
+- 0.833 `mysql.index` R7a73b5e8d495:01「什么是联合索引？」 ≈ R297db8b5ff89:01「什么是索引？」
+- 0.833 `mysql.index` Re15660e8c295:02「联合索引的数据结构是什么？」 ≈ R65c3cd82a05b:01「索引底层的数据结构是什么？」
+- 0.833 `mysql.index` Re15660e8c295:02「联合索引的数据结构是什么？」 ≈ Rf8d5e95c646a:01「索引底层的数据结构是什么？」
+- 0.833 `algo.design` Rf6266b3f6985:01「LRU 缓存」 ≈ R78c8bb1956be:01「LRU 缓存实现」
+- 0.833 `algo.design` Rf6266b3f6985:01「LRU 缓存」 ≈ R9f1e2154479c:01「LRU 缓存变种」
+- 0.833 `algo.design` Rf6266b3f6985:01「LRU 缓存」 ≈ Rc5cb13d150f8:01「手写 LRU 缓存」
+- 0.833 `algo.design` Rf6266b3f6985:01「LRU 缓存」 ≈ Rbd75441033d7:01「手写 LRU 缓存」
+- 0.833 `algo.design` Rf6266b3f6985:01「LRU 缓存」 ≈ R8ec3c8759a5f:01「LRU 缓存变体」
+- 0.833 `algo.design` Rfc078ab2f4d9:01「手写 LRU」 ≈ Rc5cb13d150f8:01「手写 LRU 缓存」
+- 0.833 `algo.design` Rfc078ab2f4d9:01「手写 LRU」 ≈ Rbd75441033d7:01「手写 LRU 缓存」
+- 0.833 `algo.design` R78c8bb1956be:01「LRU 缓存实现」 ≈ R6b696949eb2c:01「LRU 缓存」
+- 0.833 `algo.design` R78c8bb1956be:01「LRU 缓存实现」 ≈ R68d66671f8a4:01「LRU 缓存」
+- 0.833 `algo.design` R78c8bb1956be:01「LRU 缓存实现」 ≈ R29de2434931f:01「LRU 缓存」
+- 0.833 `algo.design` R6b696949eb2c:01「LRU 缓存」 ≈ R9f1e2154479c:01「LRU 缓存变种」
+- 0.833 `algo.design` R6b696949eb2c:01「LRU 缓存」 ≈ Rc5cb13d150f8:01「手写 LRU 缓存」
+- 0.833 `algo.design` R6b696949eb2c:01「LRU 缓存」 ≈ Rbd75441033d7:01「手写 LRU 缓存」
+- 0.833 `algo.design` R6b696949eb2c:01「LRU 缓存」 ≈ R8ec3c8759a5f:01「LRU 缓存变体」
+- 0.833 `algo.design` R9f1e2154479c:01「LRU 缓存变种」 ≈ R68d66671f8a4:01「LRU 缓存」
+- 0.833 `algo.design` R9f1e2154479c:01「LRU 缓存变种」 ≈ R29de2434931f:01「LRU 缓存」
+- 0.833 `algo.design` Rc5cb13d150f8:01「手写 LRU 缓存」 ≈ R68d66671f8a4:01「LRU 缓存」
+- 0.833 `algo.design` Rc5cb13d150f8:01「手写 LRU 缓存」 ≈ R29de2434931f:01「LRU 缓存」
+- 0.833 `algo.design` Rbd75441033d7:01「手写 LRU 缓存」 ≈ R68d66671f8a4:01「LRU 缓存」
+- 0.833 `algo.design` Rbd75441033d7:01「手写 LRU 缓存」 ≈ R29de2434931f:01「LRU 缓存」
+- 0.833 `algo.design` R8ec3c8759a5f:01「LRU 缓存变体」 ≈ R68d66671f8a4:01「LRU 缓存」
+- 0.833 `algo.design` R8ec3c8759a5f:01「LRU 缓存变体」 ≈ R29de2434931f:01「LRU 缓存」
+- 0.833 `agent.prompt` R97674e00b241:01「Prompt 是怎么构建的？」 ≈ Redb3d480ad78:02「prompt 是怎么设置的？」
+- 0.833 `agent.prompt` R2a0a0a7993bc:01「Prompt 是怎么构建的？」 ≈ Redb3d480ad78:02「prompt 是怎么设置的？」
+- 0.833 `fund.project` R42632a385d2b:01「项目1主要解决了什么问题？」 ≈ R1e412acd85e1:01「这个项目主要解决什么问题？」
+- 0.833 `fund.project` Re9bb97b144b9:01「这个平台主要解决什么问题？」 ≈ R1e412acd85e1:01「这个项目主要解决什么问题？」
+- 0.833 `agent.context` Rb3b5c9e5e983:02「有没有做过 to do list 这类优化，为什么它能让模型更聚焦？」 ≈ Rbda83e6a393c:02「to do list 优化为什么能让模型更聚焦？」
+- 0.833 `rag.flow` Rff4bb5b73db5:01「RAG 的完整工作流程是什么？」 ≈ R2367f4f38b75:01「RAG 的整体流程是什么？」
+- 0.833 `algo.sort` R92c046082818:01「插入排序的时间复杂度是多少？」 ≈ R96840e6e1e79:01「快排的时间复杂度是多少？」
+- 0.833 `algo.sort` R313a6679714b:01「快速选择的时间复杂度是多少？」 ≈ R96840e6e1e79:01「快排的时间复杂度是多少？」
+- 0.833 `os.process` Rd9601831d65c:01「进程和线程的区别是什么？」 ≈ R0344354e33ee:01「进程、线程和协程的区别是什么？」
+- 0.833 `os.process` R44907726ed43:01「进程和线程的区别是什么？」 ≈ R0344354e33ee:01「进程、线程和协程的区别是什么？」
+- 0.833 `os.process` R0395746cc011:01「线程和进程的区别是什么？」 ≈ R0344354e33ee:01「进程、线程和协程的区别是什么？」
+- 0.833 `os.process` R56f2daa9208a:01「进程、线程、协程的区别是什么？」 ≈ Rae725079918c:01「协程、线程、进程的区别是什么？」
+- 0.833 `os.process` R25cfa642f28f:02「多进程之间的通信方式有哪些？」 ≈ R28b82433a3a3:01「进程间通信的方式有哪些？」
+- 0.833 `os.process` Rb47daf6b1758:01「进程和线程的区别是什么？」 ≈ R0344354e33ee:01「进程、线程和协程的区别是什么？」
+- 0.833 `os.process` R0344354e33ee:01「进程、线程和协程的区别是什么？」 ≈ R6def8e29ed68:01「线程和进程的区别是什么？」
+- 0.833 `os.process` R0344354e33ee:01「进程、线程和协程的区别是什么？」 ≈ Rc1b94222a32a:01「线程和进程的区别是什么？」
+- 0.833 `os.process` R0344354e33ee:01「进程、线程和协程的区别是什么？」 ≈ R1acb21a1f54b:01「进程和线程的区别是什么？」
+- 0.833 `os.process` R0344354e33ee:01「进程、线程和协程的区别是什么？」 ≈ R95c2312546b1:01「进程和线程的区别是什么？」
+- 0.833 `os.process` R0344354e33ee:01「进程、线程和协程的区别是什么？」 ≈ R8dc9ff362e29:01「进程和线程的区别是什么？」
+- 0.833 `os.process` Rae725079918c:01「协程、线程、进程的区别是什么？」 ≈ Rabd3d189c249:01「进程、线程、协程的区别是什么？」
+- 0.833 `agent.tool` R17ae2a8971e2:01「时间检索工具如何设计？」 ≈ R5cce143bb8c1:01「时间检索工具具体是如何设计的？」
+- 0.833 `agent.tool` R5694d4f627bc:01「Function Calling 了解吗？」 ≈ R09f357541cc3:01「什么是 Function Calling？」
+- 0.833 `java.coll.chm` Rf905d01ed9ff:01「JDK 8 的 ConcurrentHashMap 如何保证线程安全？使用什么锁？」 ≈ Rc937e4038315:01「ConcurrentHashMap 如何保证线程安全？」
+- 0.833 `java.coll.chm` Rf905d01ed9ff:01「JDK 8 的 ConcurrentHashMap 如何保证线程安全？使用什么锁？」 ≈ R0e97931ed031:01「ConcurrentHashMap 如何保证线程安全？」
+- 0.833 `java.conc.lock` Rbe7a1b52b816:01「synchronized 的底层原理是什么？」 ≈ Rc210e977ce6c:01「Synchronized 是什么类型的锁？它的底层原理是什么？」
+- 0.833 `java.conc.lock` R98a032086be1:01「synchronized 和 ReentrantLock 是干什么的？有什么区别？」 ≈ R6ec5c9832647:01「synchronized、ReentrantLock、CAS 这几个有什么区别？」
+- 0.833 `java.conc.pool` Rbffc9ee312c4:01「线程池有哪些核心参数？」 ≈ R8a4ff49742c0:01「Java 线程池有哪些核心参数？」
+- 0.833 `java.conc.pool` R1ec4466320f7:01「线程池的概念和作用是什么？」 ≈ R9e050909491e:01「线程池的参数和作用是什么？」
+- 0.833 `java.jvm.memory` R1edbfabc9c06:01「JVM 的内存分区是怎样的？」 ≈ R7c0027ece916:01「JVM 的内存管理是怎样的？」
+- 0.833 `java.jvm.memory` R1edbfabc9c06:01「JVM 的内存分区是怎样的？」 ≈ R1aaf65add1c7:01「JVM 的内存模型是怎样的？」
+- 0.833 `java.jvm.memory` R7c0027ece916:01「JVM 的内存管理是怎样的？」 ≈ R1aaf65add1c7:01「JVM 的内存模型是怎样的？」
+- 0.833 `java.conc.basic` Rc4ab6245f670:01「ThreadLocal 的底层原理是什么？」 ≈ R55602cad3671:01「ThreadLocal 的用途是什么？」
+- 0.833 `java.conc.basic` Rdeb262b22024:01「ThreadLocal 的实现原理是什么？」 ≈ R55602cad3671:01「ThreadLocal 的用途是什么？」
+- 0.833 `java.conc.basic` R64e2e68750b3:01「ThreadLocal 的底层结构是什么？」 ≈ R55602cad3671:01「ThreadLocal 的用途是什么？」
+- 0.833 `java.conc.basic` R64e2e68750b3:01「ThreadLocal 的底层结构是什么？」 ≈ R83bc051200eb:01「ThreadLocal 的原理是什么？」
+- 0.833 `agent.mcp` R4565c8bc71d2:01「怎么理解 MCP 协议？它和 function calling 的区别是什么？」 ≈ Rdf1463addf26:01「什么是 MCP？与 Function Calling 的区别是什么？」
+- 0.833 `java.coll.hashmap` R9893807fd252:01「HashMap 的底层结构是什么？」 ≈ Rf985ec9ab365:01「Java HashMap 的底层数据结构是什么？」
+- 0.833 `java.coll.hashmap` Rf985ec9ab365:01「Java HashMap 的底层数据结构是什么？」 ≈ Rbc76960bcd5a:01「HashMap 的数据结构是什么？」
+- 0.833 `algo.dp` R5ffd7a2bc28f:01「打家劫舍 I」 ≈ R4b5baf1a4d0f:01「打家劫舍 III」
+- 0.833 `agent.exec.compare` R701b19859c4a:01「ReAct 和 Plan-and-Execute 模式的区别是什么？」 ≈ Raf22576b5ce9:01「ReAct 和 Plan-and-Execute 分别适合什么场景？」
+- 0.833 `agent.exec.compare` Ra5dc0d9ee0d6:01「ReAct 和 Plan-and-Execute 的核心区别是什么？」 ≈ Raf22576b5ce9:01「ReAct 和 Plan-and-Execute 分别适合什么场景？」
+- 0.833 `mysql.arch` R9d057b2bb6e0:01「MySQL 中的 redo log、undo log、binlog 分别是什么？有什么作用？」 ≈ Rc3dd2dbe92da:01「MySQL 的 redo log、undo log、binlog 日志都是干什么用的？」
+- 0.830 `java.coll.chm` R35250dc91aea:01「ConcurrentHashMap 线程安全的原理是什么？」 ≈ Re831abf0e59e:01「ConcurrentHashMap 为什么是线程安全的？」
+- 0.830 `java.coll.chm` Re831abf0e59e:01「ConcurrentHashMap 为什么是线程安全的？」 ≈ Rdbd5911392ce:01「追问：ConcurrentHashMap 怎么保证线程安全？」
+- 0.829 `java.conc.basic` Rc4ab6245f670:01「ThreadLocal 的底层原理是什么？」 ≈ Re8b3387ae5d7:01「ThreadLocal 的作用和实现原理是什么？」
+- 0.829 `java.coll.hashmap` Re1e17e765626:01「Java 中 HashMap 的底层原理是什么？」 ≈ Rf985ec9ab365:01「Java HashMap 的底层数据结构是什么？」
+- 0.828 `redis.expire` Rff744ee41948:01「Redis 缓存过期策略有哪些？」 ≈ Rb17bec1bdd44:01「Redis 的过期淘汰策略有哪些？」
+- 0.828 `redis.data` R1f73f8a07e39:01「Redis 线上用什么数据结构？」 ≈ R4ed6832f490f:01「Redis 秒杀券用什么数据结构？」
+- 0.828 `redis.data` R1f73f8a07e39:01「Redis 线上用什么数据结构？」 ≈ R59769105dc9f:01「线上 Redis 用的什么数据结构？」
+- 0.828 `mysql.mvcc` R88e29a2993b8:01「MVCC 的实现原理是什么？」 ≈ R126e5309bfa1:01「MySQL MVCC 的实现原理是什么？」
+- 0.828 `mysql.transaction` R54f502db9903:01「MySQL 默认隔离级别是什么？」 ≈ R26b2a0a27424:01「MySQL 的四种隔离级别是什么？」
+- 0.828 `mysql.index` Re805da2486da:01「MySQL 索引失效的原因有哪些？」 ≈ Rb1354c4efda9:01「MySQL 索引失效有哪些场景？」
+- 0.828 `mysql.index` Re10f078ea8d0:02「MySQL 索引失效的情况有哪些？」 ≈ Rb1354c4efda9:01「MySQL 索引失效有哪些场景？」
+- 0.828 `mysql.index` R8ba1d81d8220:01「MySQL 的索引结构是怎么样的？」 ≈ Rb69834ebea99:01「MySQL 的索引是怎么实现的？」
+- 0.828 `mysql.index` R8ba1d81d8220:01「MySQL 的索引结构是怎么样的？」 ≈ R591c191a825f:01「MySQL 中的索引结构是什么？」
+- 0.828 `mysql.index` Rd95649322211:01「MySQL 索引的底层结构是什么？」 ≈ R591c191a825f:01「MySQL 中的索引结构是什么？」
+- 0.828 `agent.eval` R653228407b3a:01「如何评估 Agent 的效果？」 ≈ R06dcc7efeae3:01「如何系统地评估一个 Agent 的效果？」
+- 0.828 `net.https` Rdc04965a8341:01「讲讲 HTTP 和 HTTPS 的区别？」 ≈ R1ca3954dfbf8:01「说明 HTTP 和 HTTPS 及其区别？」
+- 0.828 `net.https` Rf77e8efe5ab4:01「HTTP 和 HTTPS 的区别？」 ≈ R1ca3954dfbf8:01「说明 HTTP 和 HTTPS 及其区别？」
+- 0.828 `os.process` R54ab3579fe34:01「进程和线程之间的通信方式有哪些？」 ≈ R94e4d2310d73:01「进程之间的通信方式大概有哪些？」
+- 0.828 `java.conc.memory` R81dc4addbe50:01「volatile 关键字讲解一下。」 ≈ R76791c1d78d9:01「volatile 关键字了解吗？」
+- 0.828 `java.conc.pool` Rbe14de807464:01「Java 自定义线程池有哪些参数？」 ≈ R76283d3bb4be:01「Java 中的线程池有哪些参数？」
+- 0.828 `java.conc.pool` Rbe14de807464:01「Java 自定义线程池有哪些参数？」 ≈ R8a4ff49742c0:01「Java 线程池有哪些核心参数？」
+- 0.828 `redis.cache` R7528b73a0ec9:01「讲讲缓存三件套（缓存穿透、缓存击穿、缓存雪崩）。」 ≈ R60ade97c2e7d:01「解释一下缓存穿透、缓存击穿、缓存雪崩。」
+- 0.828 `redis.cache` R8a3a57d8bb20:01「缓存穿透、缓存击穿、缓存雪崩分别是什么？」 ≈ R60ade97c2e7d:01「解释一下缓存穿透、缓存击穿、缓存雪崩。」
+- 0.828 `redis.cache` R60ade97c2e7d:01「解释一下缓存穿透、缓存击穿、缓存雪崩。」 ≈ Rcb58087d7db3:01「缓存穿透、缓存击穿、缓存雪崩分别是什么？」
+- 0.828 `java.jvm.tuning` Rf69862e7b1d4:01「线上 full GC 怎么排查？」 ≈ R4a0c3b5f8982:01「追问 2：线上频繁 Full GC 怎么排查？」
+- 0.828 `redis.persist` R491101461852:01「Redis 的持久化机制有哪些？」 ≈ R2e117cd3316e:01「Redis 的持久化方式都有哪些？」
+- 0.828 `redis.persist` R760cdee848da:01「Redis 的持久化策略有哪些？」 ≈ R2e117cd3316e:01「Redis 的持久化方式都有哪些？」
+- 0.828 `redis.persist` R2e117cd3316e:01「Redis 的持久化方式都有哪些？」 ≈ Rcf4a17a63936:01「说说 Redis 的持久化机制有哪些？」
+- 0.828 `java.coll.other` R250abd554eb0:01「Fail-fast 是什么？」 ≈ Rea436d747d57:01「Fail-fast 的解决方法是什么？」
+- 0.828 `java.coll.hashmap` R1bba83040451:01「HashMap 的原理是什么？」 ≈ R19a0ca8a86fa:01「HashMap 底层实现原理是什么？」
+- 0.828 `mysql.schema` Re6fa303baf3d:01「MySQL 中数据类型有哪些？」 ≈ R813098b7b4fe:01「MySQL 常用的数据类型都有哪些？」
+- 0.826 `mysql.sql` Rdf9557c81275:01「left join 和 inner join 有什么区别？」 ≈ R654694536f26:01「LEFT JOIN 和 RIGHT JOIN 有什么区别？」
+- 0.826 `agent.prompt` Rb3b5c9e5e983:01「你是怎么构建提示词模板的？在上下文工程方面有哪些实践经验？」 ≈ Rbda83e6a393c:01「怎么构建提示词模板？上下文工程有哪些实践？」
+- 0.826 `redis.persist` Rfbeeea04e236:01「Redis 有哪几种持久化方式？各自的优缺点是什么？」 ≈ Rcb76f0e637b5:01「Redis 的持久化方式有哪些？各自的优缺点是什么？」
+- 0.825 `java.conc.lock` R6bb1cfb9e57c:01「CAS、synchronized、ReentrantLock 怎么选？」 ≈ R7f8cf41dd8dc:01「synchronized 与 ReentrantLock 的区别是什么？」
+- 0.825 `java.conc.lock` R6bb1cfb9e57c:01「CAS、synchronized、ReentrantLock 怎么选？」 ≈ Rdf9da3f2050c:01「synchronized 和 ReentrantLock 的区别是什么？」
+- 0.824 `algo.tree` R1a78fe74c95f:01「二叉树层序遍历」 ≈ Rd68937d39068:01「二叉树的蛇形层序遍历」
+- 0.824 `algo.tree` Ra73b1a3c44c3:01「二叉树层序遍历」 ≈ Rd68937d39068:01「二叉树的蛇形层序遍历」
+- 0.824 `mysql.lock` Rfa691849c58a:01「字段级乐观锁怎么实现？」 ≈ R35864c48e6be:01「乐观锁怎么实现？」
+- 0.824 `mysql.lock` R474243dfcbc3:01「MySQL 行锁、间隙锁的实现原理是什么？」 ≈ R347e5bd914d0:01「MySQL 乐观锁的实现原理是什么？」
+- 0.824 `mysql.mvcc` R77b31b8905b6:01「MVCC 是什么？」 ≈ R75445b065885:01「MVCC 的原理是什么？」
+- 0.824 `mysql.mvcc` Rf1890babb6cb:01「讲一下 MySQL 的 MVCC 机制的实现原理。」 ≈ R126e5309bfa1:01「MySQL MVCC 的实现原理是什么？」
+- 0.824 `redis.consistency` Rf76f24cdf55a:01「Redis 和数据库的一致性怎么保证？」 ≈ R2f7c8e4b94b2:01「使用 Redis 的数据一致性怎么保证？」
+- 0.824 `agent.eval` R26e26e46591e:01「评测体系你是怎么做的？」 ≈ Rbb64777a34ec:01「评测是怎么做的？」
+- 0.824 `sys.distributed.lock` R2380b28e4b64:01「分布式锁的优点是什么？」 ≈ Ref9729fe3881:01「分布式锁是什么？」
+- 0.824 `sys.distributed.lock` Ref9729fe3881:01「分布式锁是什么？」 ≈ R9368297ade90:01「分布式锁的原理是什么？」
+- 0.824 `net.tcp` R7135ff06401b:01「TCP 四次挥手的过程是怎样的？」 ≈ Rd14a48b59c81:01「TCP 四次挥手的过程是怎样的？为什么是四次？」
+- 0.824 `agent.skill` R1b1de985d2a3:01「MCP 和 Skill 分别是什么，有什么区别？」 ≈ Rb7fef36df9b4:01「MCP 和 Skills 有什么区别？」
+- 0.824 `rag.flow` R37658c954c2c:01「RAG 是怎么实现的？」 ≈ Ra4ccafa5b0aa:01「RAG 是怎么做的？」
+- 0.824 `rag.flow` R6b60a81b444a:01「RAG 是怎么实现的？」 ≈ Ra4ccafa5b0aa:01「RAG 是怎么做的？」
+- 0.824 `rag.flow` Ra4ccafa5b0aa:01「RAG 是怎么做的？」 ≈ R7d96a4080be4:01「RAG 是怎么实现的？」
+- 0.824 `algo.sort` R8a1aefd383a7:01「你了解哪些排序算法？」 ≈ R7a1f1f38670e:01「讲一下你了解的排序算法。」
+- 0.824 `algo.sort` R7a1f1f38670e:01「讲一下你了解的排序算法。」 ≈ Ra38edbfa8adc:01「你了解哪些排序算法？」
+- 0.824 `os.process` Rba241f4ed972:01「进程和线程的区别」 ≈ R536a30977e76:01「说一下进程、线程、协程的区别？」
+- 0.824 `os.process` Rba241f4ed972:01「进程和线程的区别」 ≈ R7f02359785fe:01「聊聊进程、线程、协程的区别。」
+- 0.824 `agent.tool` Rad39cdc1c82a:01「怎么让模型老老实实调用工具，不瞎编参数？」 ≈ R4e74a06dda9b:01「怎么让模型规范调用工具，不瞎编参数？」
+- 0.824 `java.coll.chm` Rb852b9e035a1:01「ConcurrentHashMap 是如何保证线程安全的？」 ≈ R8c51e6d9810c:01「说说 ConcurrentHashMap 的线程安全机制。」
+- 0.824 `java.coll.chm` Rc937e4038315:01「ConcurrentHashMap 如何保证线程安全？」 ≈ Re831abf0e59e:01「ConcurrentHashMap 为什么是线程安全的？」
+- 0.824 `java.coll.chm` R35250dc91aea:01「ConcurrentHashMap 线程安全的原理是什么？」 ≈ R8c51e6d9810c:01「说说 ConcurrentHashMap 的线程安全机制。」
+- 0.824 `java.coll.chm` Re831abf0e59e:01「ConcurrentHashMap 为什么是线程安全的？」 ≈ Re9e711cfb1f1:01「ConcurrentHashMap 如何实现线程安全？」
+- 0.824 `java.coll.chm` Re831abf0e59e:01「ConcurrentHashMap 为什么是线程安全的？」 ≈ R0e97931ed031:01「ConcurrentHashMap 如何保证线程安全？」
+- 0.824 `java.coll.chm` R8c51e6d9810c:01「说说 ConcurrentHashMap 的线程安全机制。」 ≈ Rdbd5911392ce:01「追问：ConcurrentHashMap 怎么保证线程安全？」
+- 0.824 `java.conc.lock` R98a032086be1:01「synchronized 和 ReentrantLock 是干什么的？有什么区别？」 ≈ R7f8cf41dd8dc:01「synchronized 与 ReentrantLock 的区别是什么？」
+- 0.824 `spring.circular` R116e3242563d:01「Spring Boot 如何解决循环依赖问题？」 ≈ Rb8f65e79f4b0:01「Spring 如何解决循环依赖？」
+- 0.824 `java.coll.hashmap` R19a0ca8a86fa:01「HashMap 底层实现原理是什么？」 ≈ Rade631e2c1b8:01「HashMap 的底层结构和原理是什么？」
+- 0.824 `spring.boot` Rb3586bf3dbc3:01「Spring Boot 的启动原理是什么？」 ≈ Rc06693d25228:01「Spring Boot 的精髓是什么？」
+- 0.824 `spring.security` Rc73c80eeb07f:01「Token 和 Session 有什么区别？」 ≈ Rc524cfe29a61:01「JWT 和 Session 有什么区别？」
+- 0.821 `java.coll.chm` R824892d1dc85:01「ConcurrentHashMap 在 JDK 8 中如何保证线程安全？」 ≈ Re9e711cfb1f1:01「ConcurrentHashMap 如何实现线程安全？」
+- 0.821 `java.coll.chm` Rbbba52656633:01「ConcurrentHashMap 的实现原理是什么？」 ≈ R4e40b334f859:01「HashMap 和 ConcurrentHashMap 的原理是什么？」
+- 0.821 `java.coll.chm` Rbacc6a1b75b8:01「ConcurrentHashMap 的工作原理是什么？」 ≈ R4e40b334f859:01「HashMap 和 ConcurrentHashMap 的原理是什么？」
+- 0.821 `mysql.transaction` R1de1f33c447e:01「MySQL 四种事务隔离级别分别是什么，使用场景？」 ≈ Rf99a75c7a3a3:01「MySQL 的四种事务隔离级别是什么？」
+- 0.821 `redis.consistency` R4151cf25db06:01「缓存和 MySQL 的数据一致性怎么保证？」 ≈ R9317f257e638:01「Redis 和 MySQL 的数据一致性怎么保证？」
+- 0.821 `redis.consistency` R40eb8debf254:01「如何保证 Redis 和 MySQL 的数据一致性？」 ≈ Re8dcb35d402b:01「如何保证 Redis 和 DB 的数据一致性？」
+- 0.821 `redis.consistency` R788d319bd11e:01「如何保证 Redis 和 MySQL 的数据一致性？」 ≈ Re8dcb35d402b:01「如何保证 Redis 和 DB 的数据一致性？」
+- 0.821 `java.conc.lock` Re42e3b9006d7:01「synchronized 的使用方式有哪些？」 ≈ Re7b4f0ee48ae:01「synchronized 的锁优化有哪些？」
+- 0.821 `java.conc.lock` Rbe7a1b52b816:01「synchronized 的底层原理是什么？」 ≈ Rb839b6aac42e:01「synchronized 锁的类型是什么？」
+- 0.821 `java.conc.basic` R55602cad3671:01「ThreadLocal 的用途是什么？」 ≈ Re8b3387ae5d7:01「ThreadLocal 的作用和实现原理是什么？」
+- 0.818 `agent.memory` R5080ef3f0d07:01「语义冲突检测是怎么做的？」 ≈ R3db4037cbc08:01「记忆冲突检测是怎么做的？」
+- 0.818 `mysql.mvcc` R73b4c72a0e98:01「MVCC 及其实现原理是什么？」 ≈ R5a38774d431b:01「MVCC 原理是什么？」
+- 0.818 `mysql.index` Re8732b671769:01「讲一下 MySQL 索引结构」 ≈ R50b701b4f2cb:01「MySQL 的索引结构是什么？」
+- 0.818 `mysql.index` Re8732b671769:01「讲一下 MySQL 索引结构」 ≈ R7eb9ebf125b7:01「MySQL 的索引结构是什么？」
+- 0.818 `mysql.index` Rebb95d8d4aff:01「哪些场景会造成索引失效？」 ≈ Rb5d8bafc182c:01「哪些场景会导致索引失效？」
+- 0.818 `mysql.index` Rceb0a20d72ff:01「什么场景会导致索引失效？」 ≈ Rb5d8bafc182c:01「哪些场景会导致索引失效？」
+- 0.818 `mq.reliable` R1e97ad9c9357:01「MQ 如何保证数据不丢失？」 ≈ R8f83182582a5:01「MQ 如何保证消息不丢失？」
+- 0.818 `agent.eval` R64ab41a6c71d:01「测评的数据是怎么构建的？」 ≈ R4723ef448bff:01「评测数据集是怎么构建的？」
+- 0.818 `rag.flow` R69ee84b02537:01「RAG 的总体流程是什么？」 ≈ R0215b4e20d89:01「RAG 的完整流程是什么？」
+- 0.818 `os.process` R8202ed2bdf97:01「进程和线程有什么区别？」 ≈ R87599e1870eb:01「进程、线程和协程有什么区别？」
+- 0.818 `os.process` Rd9601831d65c:01「进程和线程的区别是什么？」 ≈ R0395746cc011:01「线程和进程的区别是什么？」
+- 0.818 `os.process` Rd9601831d65c:01「进程和线程的区别是什么？」 ≈ R6def8e29ed68:01「线程和进程的区别是什么？」
+- 0.818 `os.process` Rd9601831d65c:01「进程和线程的区别是什么？」 ≈ Rc1b94222a32a:01「线程和进程的区别是什么？」
+- 0.818 `os.process` Re31d405d33fa:01「进程和线程有什么区别？」 ≈ R87599e1870eb:01「进程、线程和协程有什么区别？」
+- 0.818 `os.process` R450c0216eb07:01「进程和线程有什么区别？」 ≈ R87599e1870eb:01「进程、线程和协程有什么区别？」
+- 0.818 `os.process` R44907726ed43:01「进程和线程的区别是什么？」 ≈ R0395746cc011:01「线程和进程的区别是什么？」
+- 0.818 `os.process` R44907726ed43:01「进程和线程的区别是什么？」 ≈ R6def8e29ed68:01「线程和进程的区别是什么？」
+- 0.818 `os.process` R44907726ed43:01「进程和线程的区别是什么？」 ≈ Rc1b94222a32a:01「线程和进程的区别是什么？」
+- 0.818 `os.process` R0395746cc011:01「线程和进程的区别是什么？」 ≈ Rb47daf6b1758:01「进程和线程的区别是什么？」
+- 0.818 `os.process` R0395746cc011:01「线程和进程的区别是什么？」 ≈ R1acb21a1f54b:01「进程和线程的区别是什么？」
+- 0.818 `os.process` R0395746cc011:01「线程和进程的区别是什么？」 ≈ R95c2312546b1:01「进程和线程的区别是什么？」
+- 0.818 `os.process` R0395746cc011:01「线程和进程的区别是什么？」 ≈ R8dc9ff362e29:01「进程和线程的区别是什么？」
+- 0.818 `os.process` R25cfa642f28f:01「进程、线程、协程有什么区别？」 ≈ Rd753554c4c47:01「线程、协程、进程有什么区别？」
+- 0.818 `os.process` R25cfa642f28f:01「进程、线程、协程有什么区别？」 ≈ R8fa9e9ce6512:01「线程、进程、协程有什么区别？」
+- 0.818 `os.process` Rb47daf6b1758:01「进程和线程的区别是什么？」 ≈ R6def8e29ed68:01「线程和进程的区别是什么？」
+- 0.818 `os.process` Rb47daf6b1758:01「进程和线程的区别是什么？」 ≈ Rc1b94222a32a:01「线程和进程的区别是什么？」
+- 0.818 `os.process` R6768e2debd16:01「进程和线程有什么区别？」 ≈ R87599e1870eb:01「进程、线程和协程有什么区别？」
+- 0.818 `os.process` R87599e1870eb:01「进程、线程和协程有什么区别？」 ≈ R36c9c8702aaf:01「进程和线程有什么区别？」
+- 0.818 `os.process` R87599e1870eb:01「进程、线程和协程有什么区别？」 ≈ R734db102f8d7:01「进程和线程有什么区别？」
+- 0.818 `os.process` R87599e1870eb:01「进程、线程和协程有什么区别？」 ≈ R83005ba87b1f:01「进程和线程有什么区别？」
+- 0.818 `os.process` R87599e1870eb:01「进程、线程和协程有什么区别？」 ≈ R37923e40477a:01「进程和线程有什么区别？」
+- 0.818 `os.process` R87599e1870eb:01「进程、线程和协程有什么区别？」 ≈ Ra606d9bfde36:01「进程和线程有什么区别？」
+- 0.818 `os.process` R536a30977e76:01「说一下进程、线程、协程的区别？」 ≈ R0344354e33ee:01「进程、线程和协程的区别是什么？」
+- 0.818 `os.process` R0344354e33ee:01「进程、线程和协程的区别是什么？」 ≈ R7f02359785fe:01「聊聊进程、线程、协程的区别。」
+- 0.818 `os.process` R6def8e29ed68:01「线程和进程的区别是什么？」 ≈ R1acb21a1f54b:01「进程和线程的区别是什么？」
+- 0.818 `os.process` R6def8e29ed68:01「线程和进程的区别是什么？」 ≈ R95c2312546b1:01「进程和线程的区别是什么？」
+- 0.818 `os.process` R6def8e29ed68:01「线程和进程的区别是什么？」 ≈ R8dc9ff362e29:01「进程和线程的区别是什么？」
+- 0.818 `os.process` Rc1b94222a32a:01「线程和进程的区别是什么？」 ≈ R1acb21a1f54b:01「进程和线程的区别是什么？」
+- 0.818 `os.process` Rc1b94222a32a:01「线程和进程的区别是什么？」 ≈ R95c2312546b1:01「进程和线程的区别是什么？」
+- 0.818 `os.process` Rc1b94222a32a:01「线程和进程的区别是什么？」 ≈ R8dc9ff362e29:01「进程和线程的区别是什么？」
+- 0.818 `os.process` Rd753554c4c47:01「线程、协程、进程有什么区别？」 ≈ R1f48ce1c91e7:01「进程、线程、协程有什么区别？」
+- 0.818 `os.process` Rd753554c4c47:01「线程、协程、进程有什么区别？」 ≈ R8fa9e9ce6512:01「线程、进程、协程有什么区别？」
+- 0.818 `os.process` R1f48ce1c91e7:01「进程、线程、协程有什么区别？」 ≈ R8fa9e9ce6512:01「线程、进程、协程有什么区别？」
+- 0.818 `java.coll.chm` Rf9636d537230:01「ConcurrentHashMap 怎么扩容？」 ≈ R480fbd11ab63:01「ConcurrentHashMap 的原理是什么？」
+- 0.818 `java.coll.chm` Rf9636d537230:01「ConcurrentHashMap 怎么扩容？」 ≈ R9b30bf79b399:01「ConcurrentHashMap 的原理是什么？」
+- 0.818 `java.conc.pool` R9d2abf73a249:01「线程池的创建销毁原理是什么？」 ≈ R1bc2daa322ad:01「线程池的原理是什么？」
+- 0.818 `java.conc.pool` Ra8b44cad019c:01「线程池的工作原理是什么？」 ≈ R62b6581bcbf9:01「线程池的销毁原理是什么？」
+- 0.818 `java.conc.pool` Ra8b44cad019c:01「线程池的工作原理是什么？」 ≈ R77a7809d82cc:01「线程池的运行原理是什么？」
+- 0.818 `java.conc.pool` Rd99d7c113c19:01「线程池的核心参数有哪些？」 ≈ Rc9963724720b:01「创建线程池的参数有哪些？」
+- 0.818 `java.conc.pool` Rc9963724720b:01「创建线程池的参数有哪些？」 ≈ R03565cbe493e:01「线程池的核心参数有哪些？」
+- 0.818 `java.conc.pool` Rc9963724720b:01「创建线程池的参数有哪些？」 ≈ R0d35ee653fac:01「线程池的核心参数有哪些？」
+- 0.818 `java.conc.pool` R62b6581bcbf9:01「线程池的销毁原理是什么？」 ≈ R77a7809d82cc:01「线程池的运行原理是什么？」
+- 0.818 `java.jvm.memory` R65d91c657b86:01「什么情况下会发生 OOM？」 ≈ R9d9d9a5229e6:01「什么情况下会导致 OOM？」
+- 0.818 `agent.mcp` Re8d09406b489:01「MCP 解决什么问题？」 ≈ R7982846057d3:01「（追问）MCP 主要解决什么问题？」
+- 0.818 `llm.attention` Ra737465aba18:01「手写 MHA（多头注意力机制）」 ≈ R6714f1209049:01「手撕 MHA（多头注意力）」
+- 0.815 `redis.data` Ra7bb2c385ce6:01「Redis 一共有哪些数据结构？」 ≈ R90b1e4803704:01「Redis 用过哪些数据结构？」
+- 0.815 `mysql.index` Ra4855f5ba3f4:01「MySQL 的索引用的是什么？」 ≈ R591c191a825f:01「MySQL 中的索引结构是什么？」
+- 0.815 `mysql.index` R8c19063de581:01「MySQL 的索引机制是什么？」 ≈ R591c191a825f:01「MySQL 中的索引结构是什么？」
+- 0.815 `net.tcp` R2d6ccc5c3a34:01「TCP 的拥塞控制是怎么做的？」 ≈ Rc700b6408559:01「TCP 的拥塞控制机制是怎样的？」
+- 0.815 `redis.lock` R37ec8bb47a05:01「Redis 实现分布式锁怎么做？」 ≈ R9fb0e270437e:01「Redis 如何实现分布式锁？」
+- 0.815 `redis.lock` R37ec8bb47a05:01「Redis 实现分布式锁怎么做？」 ≈ R3b488df939ff:01「Redis 分布式锁怎么实现？」
+- 0.815 `redis.lock` R37ec8bb47a05:01「Redis 实现分布式锁怎么做？」 ≈ R71a0138b6272:01「Redis 怎么实现分布式锁？」
+- 0.815 `agent.skill` Rca0dd5be283f:01「MCP 和 Skills 的区别？」 ≈ R37dd5b284fce:01「MCP 和 Skill 有什么区别？」
+- 0.815 `algo.sort` R8d05a2d958b7:01「快排的原理是什么？时间复杂度是多少？」 ≈ R96840e6e1e79:01「快排的时间复杂度是多少？」
+- 0.815 `algo.sort` Rd3d9183f9a29:01「快速排序怎么做的？时间复杂度是多少？」 ≈ R96840e6e1e79:01「快排的时间复杂度是多少？」
+- 0.815 `fund.ds` R386285e17d87:01「布隆过滤器的原理是什么？」 ≈ R7f3930b71fae:01「你了解布隆过滤器吗？它的原理是什么？」
+- 0.815 `os.process` Rf3bd89a0a6ad:01「协程、线程、进程的概念分别是什么？」 ≈ R9a0a08a1e11f:01「线程和进程的概念、区别是什么？」
+- 0.815 `java.coll.chm` Rb852b9e035a1:01「ConcurrentHashMap 是如何保证线程安全的？」 ≈ R35250dc91aea:01「ConcurrentHashMap 线程安全的原理是什么？」
+- 0.815 `agent.framework` R5ddf2c6c92b2:01「LangGraph 和 LangChain 的区别是什么？」 ≈ Rf24d8f9ded23:01「LangGraph、LangChain 这种框架的优缺点是什么？」
+- 0.815 `agent.mcp` R4565c8bc71d2:01「怎么理解 MCP 协议？它和 function calling 的区别是什么？」 ≈ R7cce4d724a43:01「MCP 和 function call 的区别是什么？」
+- 0.815 `fund.oop` Rc6327bb05653:01「接口和抽象类有什么区别？」 ≈ R406a6b394e72:01「Java 的接口和抽象类有什么区别？」
+- 0.815 `fund.oop` R406a6b394e72:01「Java 的接口和抽象类有什么区别？」 ≈ R5f64c29a935c:01「接口和抽象类有什么区别？」
+- 0.815 `java.coll.hashmap` R19a0ca8a86fa:01「HashMap 底层实现原理是什么？」 ≈ R493cc6d176e2:01「HashMap 底层原理」
+- 0.815 `agent.exec.plan` R7d0d7a78d681:01「Plan Agent 和 Execute Agent 如何配合？」 ≈ R04617325e44b:01「Plan Agent 和 Execute Agent 分别负责什么？」
+- 0.815 `mq.kafka` Re1b1c645311d:01「Kafka 怎么保证消息不丢失？」 ≈ R1dec1b57da51:01「Kafka 怎么保证不丢数据？」
+- 0.812 `redis.data` Rd4ac0a7e3e73:01「Redis set 底层数据结构是什么？」 ≈ R59941a7bc8bb:01「Redis zset 的结构是什么？」
+- 0.812 `redis.data` R75df1ebbede4:01「ZSet 为什么是 SkipList + HashTable，两者分别解决什么问题？」 ≈ Re7d5728f6e88:01「ZSet 底层为什么是 SkipList + HashTable？」
+- 0.812 `mysql.transaction` Rf21ec43b7469:01「MySQL 默认的事务隔离级别是什么？」 ≈ R26b2a0a27424:01「MySQL 的四种隔离级别是什么？」
+- 0.812 `mysql.transaction` Rfd15195a95f9:01「MySQL 有哪四种事务隔离级别？」 ≈ Rf99a75c7a3a3:01「MySQL 的四种事务隔离级别是什么？」
+- 0.812 `mysql.transaction` R26b2a0a27424:01「MySQL 的四种隔离级别是什么？」 ≈ R682eb3b4ba31:01「MySQL 的默认事务隔离级别是什么？」
+- 0.812 `redis.consistency` R259568991721:01「Redis 和数据库怎么保证同步？」 ≈ Rf76f24cdf55a:01「Redis 和数据库的一致性怎么保证？」
+- 0.812 `net.tcp` Rda86756edbf7:01「TCP 的三次握手过程是怎样的？」 ≈ R49c102279110:01「TCP 三次握手、四次挥手的过程是怎样的？」
+- 0.812 `net.tcp` R783643029a40:01「TCP 的三次握手过程是怎样的？」 ≈ R49c102279110:01「TCP 三次握手、四次挥手的过程是怎样的？」
+- 0.812 `redis.lock` R0c0e5f5838e6:01「Redis 分布式锁怎么实现？如何安全释放？」 ≈ R3b488df939ff:01「Redis 分布式锁怎么实现？」
+- 0.812 `rag.embed` R6aabfa029b4a:01「embedding 模型怎么选的？」 ≈ R15650901d868:02「和 embedding 都是怎么选择的？」
+- 0.812 `redis.basic` R0d5432344b7f:01「你项目里 Redis 主要用来做什么？」 ≈ R96cee96b0d8c:01「点评项目里面 Redis 用来做什么？」
+- 0.812 `java.conc.basic` R017fde5f1ebe:01「ThreadLocal 有什么用？」 ≈ R55602cad3671:01「ThreadLocal 的用途是什么？」
+- 0.812 `java.conc.basic` R017fde5f1ebe:01「ThreadLocal 有什么用？」 ≈ R83bc051200eb:01「ThreadLocal 的原理是什么？」
+- 0.812 `java.coll.hashmap` Ra7492053be44:01「HashMap 的底层数据结构是什么？」 ≈ R4c6472f2d055:01「HashMap 的底层原理是什么？」
+- 0.812 `java.coll.hashmap` Ra7492053be44:01「HashMap 的底层数据结构是什么？」 ≈ Ra50544ca784f:01「HashMap 的底层原理是什么？」
+- 0.812 `java.coll.hashmap` Ra7492053be44:01「HashMap 的底层数据结构是什么？」 ≈ Rafb895784aef:01「HashMap 的底层原理是什么？」
+- 0.812 `java.coll.hashmap` R4c6472f2d055:01「HashMap 的底层原理是什么？」 ≈ Rd28a11de9b0e:01「HashMap 的底层结构是什么样的？」
+- 0.812 `java.coll.hashmap` Ra50544ca784f:01「HashMap 的底层原理是什么？」 ≈ Rd28a11de9b0e:01「HashMap 的底层结构是什么样的？」
+- 0.812 `java.coll.hashmap` Rbc76960bcd5a:01「HashMap 的数据结构是什么？」 ≈ Rd28a11de9b0e:01「HashMap 的底层结构是什么样的？」
+- 0.812 `java.coll.hashmap` Rd28a11de9b0e:01「HashMap 的底层结构是什么样的？」 ≈ Rafb895784aef:01「HashMap 的底层原理是什么？」
+- 0.812 `spring.boot` Raccb2c2ce8ed:01「Spring Boot 有哪些特性？」 ≈ R667287a88687:01「Spring Boot 常用注解有哪些？」
+- 0.811 `agent.basic` Rcb764c07b66c:01「Agent Harness 是什么？」 ≈ Ra70b91934b50:01「什么是 Agent Harness？核心思想是什么？」
+- 0.811 `fund.project` Rf86e7dc9294f:01「项目中遇到最大的技术难点是什么？你是怎么解决的？」 ≈ Rf7f0d2f433c9:01「项目中遇到最大的技术难点是什么？」
+- 0.811 `rag.embed` R6aabfa029b4a:01「embedding 模型怎么选的？」 ≈ Rb921a9af202e:01「Embedding 模型和向量数据库是怎么选的？」
+- 0.810 `mysql.transaction` R0c765a62e106:01「MySQL 的四种事务隔离级别分别是什么？各有什么作用？」 ≈ Rf99a75c7a3a3:01「MySQL 的四种事务隔离级别是什么？」
+- 0.810 `redis.consistency` R40eb8debf254:01「如何保证 Redis 和 MySQL 的数据一致性？」 ≈ R9317f257e638:01「Redis 和 MySQL 的数据一致性怎么保证？」
+- 0.810 `redis.consistency` R788d319bd11e:01「如何保证 Redis 和 MySQL 的数据一致性？」 ≈ R9317f257e638:01「Redis 和 MySQL 的数据一致性怎么保证？」
+- 0.810 `net.tcp` R408ef68c52af:01「TCP 三次握手的过程是怎样的？为什么不能是两次？」 ≈ Rd14a48b59c81:01「TCP 四次挥手的过程是怎样的？为什么是四次？」
+- 0.810 `agent.skill` R15e314202b38:01「Skill、MCP 和 Tool 之间的区别与联系是什么？」 ≈ R10e2afbd7be4:01「Skill 和 MCP 的区别与联系是什么？」
+- 0.810 `os.io` Rffcbc7e83379:01「Epoll 和 select、poll 的区别是什么？」 ≈ R0fe1629d501f:01「epoll、select、poll 有什么区别？」
+- 0.810 `llm.transformer` R8bfc0639a402:01「Transformer 架构的组件和功能是什么？」 ≈ R16a0657c2959:01「Transformer 的架构和流程是什么？」
+- 0.810 `redis.persist` Rf9296c1b7a7d:01「Redis 持久化里 RDB 和 AOF 有什么区别？」 ≈ R4317dc337cbf:01「Redis 的 RDB 和 AOF 持久化有什么区别？」
+- 0.809 `mysql.transaction` R1de1f33c447e:01「MySQL 四种事务隔离级别分别是什么，使用场景？」 ≈ R0c765a62e106:01「MySQL 的四种事务隔离级别分别是什么？各有什么作用？」
+- 0.809 `java.coll.chm` Rd8c8ccc817fe:01「ConcurrentHashMap 的实现机制」 ≈ Re9e711cfb1f1:01「ConcurrentHashMap 如何实现线程安全？」
+- 0.809 `java.conc.lock` Rf3eaef73f294:01「synchronized 底层原理是什么？」 ≈ Rc210e977ce6c:01「Synchronized 是什么类型的锁？它的底层原理是什么？」
+- 0.809 `agent.framework` R433be278d4f3:01「是否了解 LangChain 和 LangGraph？」 ≈ R96c3b4302733:01「LangChain 和 LangGraph 有什么区别？」
+- 0.809 `agent.framework` R433be278d4f3:01「是否了解 LangChain 和 LangGraph？」 ≈ R7f7c2529fa3e:01「LangChain 和 LangGraph 有什么区别？」
+- 0.808 `net.https` R5a0d3bb90c10:01「HTTP 和 HTTPS 有什么区别？HTTP 是怎么交互的？」 ≈ R1a938d62b031:01「HTTP 和 HTTPS 有什么区别？HTTPS 怎么保证安全性？」
+- 0.808 `java.coll.chm` Rc937e4038315:01「ConcurrentHashMap 如何保证线程安全？」 ≈ R35250dc91aea:01「ConcurrentHashMap 线程安全的原理是什么？」
+- 0.808 `java.coll.chm` R35250dc91aea:01「ConcurrentHashMap 线程安全的原理是什么？」 ≈ Re9e711cfb1f1:01「ConcurrentHashMap 如何实现线程安全？」
+- 0.808 `java.coll.chm` R35250dc91aea:01「ConcurrentHashMap 线程安全的原理是什么？」 ≈ Reb56fd21f787:01「ConcurrentHashMap 的数据结构是什么？」
+- 0.808 `java.coll.chm` R35250dc91aea:01「ConcurrentHashMap 线程安全的原理是什么？」 ≈ R0e97931ed031:01「ConcurrentHashMap 如何保证线程安全？」
+- 0.808 `java.coll.chm` Re9e711cfb1f1:01「ConcurrentHashMap 如何实现线程安全？」 ≈ Rdbd5911392ce:01「追问：ConcurrentHashMap 怎么保证线程安全？」
+- 0.808 `agent.framework` R8666d3f40092:01「LangChain 和 LangGraph 的区别是什么？」 ≈ R0c4485a7b0fe:01「LangChain 和 LangGraph 有什么区别和关联？」
+- 0.808 `agent.framework` R92cd5915a434:01「LangChain 和 LangGraph 的区别是什么？」 ≈ R0c4485a7b0fe:01「LangChain 和 LangGraph 有什么区别和关联？」
+- 0.808 `agent.framework` R682a33b291de:01「LangChain 和 LangGraph 的选型决策点是什么？」 ≈ R96c3b4302733:01「LangChain 和 LangGraph 有什么区别？」
+- 0.808 `agent.framework` R682a33b291de:01「LangChain 和 LangGraph 的选型决策点是什么？」 ≈ R7f7c2529fa3e:01「LangChain 和 LangGraph 有什么区别？」
+- 0.808 `agent.framework` R25ad53e3ce93:01「LangChain 和 LangGraph 的区别是什么？」 ≈ R0c4485a7b0fe:01「LangChain 和 LangGraph 有什么区别和关联？」
+- 0.808 `java.coll.list` Rf46be4aa4e41:01「ArrayList 和 LinkedList 有什么区别？」 ≈ R01486af5c2fa:01「ArrayList、LinkedList 的底层实现是什么？」
+- 0.808 `java.coll.list` R3b5b51a253e1:01「ArrayList 和 LinkedList 有什么区别？」 ≈ R01486af5c2fa:01「ArrayList、LinkedList 的底层实现是什么？」
+- 0.808 `java.coll.list` Rd2bad784fab6:01「ArrayList 和 LinkedList 有什么区别？」 ≈ R01486af5c2fa:01「ArrayList、LinkedList 的底层实现是什么？」
+- 0.807 `agent.framework` R2a4c2bb57332:01「你了解 LangChain 与 LangGraph 吗？两者有什么区别？」 ≈ R0c4485a7b0fe:01「LangChain 和 LangGraph 有什么区别和关联？」
+- 0.806 `java.coll.chm` Rf905d01ed9ff:01「JDK 8 的 ConcurrentHashMap 如何保证线程安全？使用什么锁？」 ≈ Rb852b9e035a1:01「ConcurrentHashMap 是如何保证线程安全的？」
+- 0.806 `agent.basic` Ree7d0bae7f6a:01「你对 Prompt Engineering、Context Engineering 和 Harness Engineering 这几者之间的区别是怎么理解的？」 ≈ R5fa0c9992e14:01「如何理解 Prompt Engineering → Context Engineering → Harness Engineering 的演进？三者有什么区别？」
+- 0.800 `mysql.sharding` R27bbf7345e35:01「什么是分库分表？」 ≈ R77e8555b5b47:01「为什么要分库分表？」
+- 0.800 `mysql.sql` R7d9656cd2b7c:01「LEFT JOIN、RIGHT JOIN 和 INNER JOIN 有什么区别？」 ≈ R654694536f26:01「LEFT JOIN 和 RIGHT JOIN 有什么区别？」
+- 0.800 `algo.tree` R2e6733d405f8:01「二叉树搜索最低公共祖先」 ≈ Ra34660945c96:01「二叉树最近公共祖先」
+- 0.800 `algo.graph` R303841d3cec6:01「岛屿数量」 ≈ Rc1e072302037:01「统计岛屿数量」
+- 0.800 `algo.graph` Re045b7a3cef9:01「岛屿数量」 ≈ Rc1e072302037:01「统计岛屿数量」
+- 0.800 `algo.graph` Rc1e072302037:01「统计岛屿数量」 ≈ R23d20f9bc450:01「岛屿数量」
+- 0.800 `algo.graph` Rc1e072302037:01「统计岛屿数量」 ≈ Rdb54fd8b863e:01「岛屿数量」
+- 0.800 `algo.graph` Rc1e072302037:01「统计岛屿数量」 ≈ Re0e33c9ea3a7:01「岛屿数量」
+- 0.800 `algo.graph` Rc1e072302037:01「统计岛屿数量」 ≈ Reaef0a690c01:01「岛屿数量」
+- 0.800 `agent.memory` Rb231824a9f4a:01「Agent 的记忆应该怎么设计？」 ≈ Ra998d3e9a6b5:01「Agent 的记忆模块一般怎么设计？」
+- 0.800 `agent.memory` R3a6626890a03:01「你的记忆模块怎么设计？」 ≈ Rb3082c1926f6:01「记忆模块是怎么设计的？」
+- 0.800 `redis.expire` R9af9231f3181:01「Redis 的过期策略有哪些？」 ≈ Rabd7b8cd9637:01「讲一下 Redis 的过期删除策略。」
+- 0.800 `redis.data` R4ed6832f490f:01「Redis 秒杀券用什么数据结构？」 ≈ R59769105dc9f:01「线上 Redis 用的什么数据结构？」
+- 0.800 `redis.data` R1315c133ac63:01「Redis 中 zset 的底层实现是什么？」 ≈ R98d5e5d0a059:01「ZSet 的底层实现是什么？」
+- 0.800 `mysql.mvcc` R09f7c0be5d3b:01「MVCC 原理。」 ≈ Rdda80b542ae2:01「说一下 MVCC。」
+- 0.800 `mysql.mvcc` R09f7c0be5d3b:01「MVCC 原理。」 ≈ R6f8e09f74699:01「MVCC 的实现原理」
+- 0.800 `mysql.mvcc` R09f7c0be5d3b:01「MVCC 原理。」 ≈ R5a38774d431b:01「MVCC 原理是什么？」
+- 0.800 `mysql.mvcc` Rcafacc3989a0:01「MVCC 怎么实现的？」 ≈ Rd3ee0de249a6:01「MVCC 是什么？怎么实现？」
+- 0.800 `mysql.mvcc` Rdda80b542ae2:01「说一下 MVCC。」 ≈ Re1d974e59390:01「MVCC 原理」
+- 0.800 `mysql.mvcc` R6f8e09f74699:01「MVCC 的实现原理」 ≈ Re1d974e59390:01「MVCC 原理」
+- 0.800 `mysql.mvcc` Re1d974e59390:01「MVCC 原理」 ≈ R5a38774d431b:01「MVCC 原理是什么？」
+- 0.800 `mysql.index` R500fd470deac:01「什么是最左匹配原则？」 ≈ R4d812ed7fe66:01「详细讲一下最左匹配原则。」
+- 0.800 `mysql.index` Re805da2486da:01「MySQL 索引失效的原因有哪些？」 ≈ Rcfa4a38575dd:01「索引失效的原因有哪些？」
+- 0.800 `mysql.index` Re805da2486da:01「MySQL 索引失效的原因有哪些？」 ≈ R74e67c2fe750:01「索引失效的原因有哪些？」
+- 0.800 `mysql.index` Rd59f21832717:01「最左匹配原则是什么？」 ≈ R4d812ed7fe66:01「详细讲一下最左匹配原则。」
+- 0.800 `mysql.index` Rcfa4a38575dd:01「索引失效的原因有哪些？」 ≈ Ra42e42b39f49:01「索引失效的情况有哪些？」
+- 0.800 `mysql.index` Rcfa4a38575dd:01「索引失效的原因有哪些？」 ≈ Ref5b5d2eafd6:01「索引失效的情况有哪些？」
+- 0.800 `mysql.index` Re10f078ea8d0:02「MySQL 索引失效的情况有哪些？」 ≈ Ra42e42b39f49:01「索引失效的情况有哪些？」
+- 0.800 `mysql.index` Re10f078ea8d0:02「MySQL 索引失效的情况有哪些？」 ≈ Ref5b5d2eafd6:01「索引失效的情况有哪些？」
+- 0.800 `mysql.index` R8ba1d81d8220:01「MySQL 的索引结构是怎么样的？」 ≈ Rfecf17f2f83d:01「MySQL 的 B+ 树结构是怎样的？」
+- 0.800 `mysql.index` Re33e4b6526ac:01「为什么使用 B+ 树不用 B 树？」 ≈ R637b6cf35b66:01「为什么使用 B+ 树？」
+- 0.800 `mysql.index` Re33e4b6526ac:01「为什么使用 B+ 树不用 B 树？」 ≈ Rf43a20a88f42:01「为什么使用 B+ 树？」
+- 0.800 `mysql.index` Ra42e42b39f49:01「索引失效的情况有哪些？」 ≈ R74e67c2fe750:01「索引失效的原因有哪些？」
+- 0.800 `mysql.index` Ref5b5d2eafd6:01「索引失效的情况有哪些？」 ≈ R74e67c2fe750:01「索引失效的原因有哪些？」
+- 0.800 `sys.arch` R7922931500f3:01「业务系统的分布式锁和异步线程池是如何设计的？」 ≈ Ra7c2850433a0:01「业务系统的分布式锁和异步线程池如何做的？作用是什么？」
+- 0.800 `sys.arch` Rccf083e10d6a:01「讲一下秒杀流程。」 ≈ R7ed3d700fa6e:01「讲一下你秒杀的流程。」
+- 0.800 `redis.consistency` R549d53a8a9ff:01「Redis 和数据库不一致的问题怎么解决？」 ≈ R424cd1aa84b8:01「Redis 缓存与数据库的一致性问题怎么解决？」
+- 0.800 `redis.consistency` R9cc0bb420ce6:01「本地缓存 + Redis + MySQL 的一致性怎么保证？」 ≈ R9317f257e638:01「Redis 和 MySQL 的数据一致性怎么保证？」
+- 0.800 `algo.design` R17ad6b2d792e:01「实现 LRU Cache」 ≈ R9285f50eb8c1:01「手写 LRUCache」
+- 0.800 `algo.design` Rfc078ab2f4d9:01「手写 LRU」 ≈ Rc6541a1514f9:01「手撕 LRU」
+- 0.800 `algo.design` Rfc078ab2f4d9:01「手写 LRU」 ≈ R968ced3f135f:01「手撕 LRU」
+- 0.800 `algo.design` Rfc078ab2f4d9:01「手写 LRU」 ≈ Rf5ba03487689:01「手撕 LRU」
+- 0.800 `sys.distributed.lock` R2380b28e4b64:01「分布式锁的优点是什么？」 ≈ R9368297ade90:01「分布式锁的原理是什么？」
+- 0.800 `net.tcp` R0d03c52c217b:01「TCP 和 UDP 分别是什么？」 ≈ R8124804a7f0e:01「TCP 和 UDP 的差异是什么？」
+- 0.800 `algo.string` R10574971e5c2:01「无重复字符的最长子串」 ≈ R69dff7b321ab:01「无重复字符的最长子串（ACM 模式）」
+- 0.800 `algo.string` R10574971e5c2:01「无重复字符的最长子串」 ≈ R8ca674141756:01「无重复字符的最长子串（ACM 模式）」
+- 0.800 `algo.string` Rbca4cd654874:01「字符串相加。」 ≈ R8d7090f634b6:01「字符串相乘」
+- 0.800 `algo.string` R37315f6e623f:01「字符串解码」 ≈ Rfe9d6367531c:01「字符串编码」
+- 0.800 `algo.string` Rab1090317b7a:01「无重复字符的最长子串。」 ≈ R69dff7b321ab:01「无重复字符的最长子串（ACM 模式）」
+- 0.800 `algo.string` Rab1090317b7a:01「无重复字符的最长子串。」 ≈ R8ca674141756:01「无重复字符的最长子串（ACM 模式）」
+- 0.800 `algo.string` R533c2059f254:01「无重复字符的最长子串」 ≈ R69dff7b321ab:01「无重复字符的最长子串（ACM 模式）」
+- 0.800 `algo.string` R533c2059f254:01「无重复字符的最长子串」 ≈ R8ca674141756:01「无重复字符的最长子串（ACM 模式）」
+- 0.800 `algo.string` R7fa50a24d780:01「无重复字符的最长子串」 ≈ R69dff7b321ab:01「无重复字符的最长子串（ACM 模式）」
+- 0.800 `algo.string` R7fa50a24d780:01「无重复字符的最长子串」 ≈ R8ca674141756:01「无重复字符的最长子串（ACM 模式）」
+- 0.800 `algo.string` R9af560887250:01「字符串解码」 ≈ Rfe9d6367531c:01「字符串编码」
+- 0.800 `algo.string` R579f9e0e19ae:01「无重复字符的最长子串」 ≈ R69dff7b321ab:01「无重复字符的最长子串（ACM 模式）」
+- 0.800 `algo.string` R579f9e0e19ae:01「无重复字符的最长子串」 ≈ R8ca674141756:01「无重复字符的最长子串（ACM 模式）」
+- 0.800 `algo.string` R4cb63f16f2fb:01「无重复字符的最长子串」 ≈ R69dff7b321ab:01「无重复字符的最长子串（ACM 模式）」
+- 0.800 `algo.string` R4cb63f16f2fb:01「无重复字符的最长子串」 ≈ R8ca674141756:01「无重复字符的最长子串（ACM 模式）」
+- 0.800 `redis.lock` Rfb5c878cb36a:01「讲讲分布式锁是怎么实现的？」 ≈ Re64623cd06f9:01「Redis 分布式锁是怎么实现的？」
+- 0.800 `algo.linkedlist` R02c4cd1d8449:01「如何判断链表是否有环」 ≈ R11ec6b623a07:01「判断单向链表是否有环」
+- 0.800 `fund.project` Re5e1cb0ebbd0:01「你这个项目具体解决什么问题？」 ≈ R1e412acd85e1:01「这个项目主要解决什么问题？」
+- 0.800 `fund.project` R2855525bc64f:01「做这个项目遇到了哪些难点，当时是怎么解决的？」 ≈ R6ecdfcaa4333:01「在做这两个项目的过程中，遇到了哪些难点？你是怎么解决的？」
+- 0.800 `agent.skill` R681a1c5070d8:01「Skill 的渐进式加载具体是怎么做的？」 ≈ R70ce26e107be:01「Skill 的渐进式加载过程是怎样的？」
+- 0.800 `agent.skill` Ra96cb2351e0b:01「Skill 和 MCP 有什么区别？」 ≈ R0734753262ba:01「skill 和 MCP 有什么区别，你是如何理解的？」
+- 0.800 `agent.skill` R3927a148e237:01「Skill 自进化是怎么做的？」 ≈ Rab7829692977:01「skill 部分是怎么做的？」
+- 0.800 `net.http` R2aa756af30d5:01「HTTP 了解吗？有哪些状态码呢？」 ≈ Rf2a9109dc84d:01「HTTP 都有哪些状态码？」
+- 0.800 `rag.flow` Re0b0ef767db6:01「RAG 向量检索的完整流程是什么？」 ≈ R1de43a1bc144:01「RAG 完整流程是什么？」
+- 0.800 `rag.flow` R7c681524da0b:01「RAG 的完整流程是怎样的？」 ≈ Rb30cc535e894:01「介绍一下 RAG 的完整流程。」
+- 0.800 `rag.flow` R6d65336b4a09:01「介绍一下你项目的 RAG 是如何做的？」 ≈ R2e2050704f2a:01「RAG 是如何做的？」
+- 0.800 `rag.embed` R6aabfa029b4a:01「embedding 模型怎么选的？」 ≈ Re2120d8196ed:01「Embedding 模型如何选择？」
+- 0.800 `rag.embed` R6aabfa029b4a:01「embedding 模型怎么选的？」 ≈ Ra42395764c00:02「和 embedding 是怎么做的？」
+- 0.800 `algo.sort` Rc5549a83b7bf:01「实现快速排序」 ≈ R29cc4f789544:01「快速排序」
+- 0.800 `algo.sort` Rc5549a83b7bf:01「实现快速排序」 ≈ Re37f242a28da:01「快速排序」
+- 0.800 `algo.sort` Rc423dafaad36:01「手写快速排序」 ≈ R29cc4f789544:01「快速排序」
+- 0.800 `algo.sort` Rc423dafaad36:01「手写快速排序」 ≈ Re37f242a28da:01「快速排序」
+- 0.800 `fund.ds` Rcefa97c7f353:01「布隆过滤器的底层原理是什么？有什么误判问题？」 ≈ R76cbbfb1d007:01「布隆过滤器的原理是什么？有什么问题？如何解决？」
+- 0.800 `os.io` R80e4b19761f1:02「介绍一下 IO 多路复用。」 ≈ R2e5f4e8fdc28:01「什么是 IO 多路复用？」
+- 0.800 `os.io` R80e4b19761f1:02「介绍一下 IO 多路复用。」 ≈ R78e5d2d12af8:01「IO 多路复用讲一下。」
+- 0.800 `os.process` R8202ed2bdf97:01「进程和线程有什么区别？」 ≈ R2623edde7240:01「进程和线程有什么差异？」
+- 0.800 `os.process` Rd9601831d65c:01「进程和线程的区别是什么？」 ≈ Re342c31cb97d:01「进程/线程/协程的区别是什么？」
+- 0.800 `os.process` Rd9601831d65c:01「进程和线程的区别是什么？」 ≈ Ra82006e61614:01「进程、线程、协程三者的区别是什么？」
+- 0.800 `os.process` Re31d405d33fa:01「进程和线程有什么区别？」 ≈ R2623edde7240:01「进程和线程有什么差异？」
+- 0.800 `os.process` R450c0216eb07:01「进程和线程有什么区别？」 ≈ R2623edde7240:01「进程和线程有什么差异？」
+- 0.800 `os.process` R44907726ed43:01「进程和线程的区别是什么？」 ≈ Re342c31cb97d:01「进程/线程/协程的区别是什么？」
+- 0.800 `os.process` R44907726ed43:01「进程和线程的区别是什么？」 ≈ Ra82006e61614:01「进程、线程、协程三者的区别是什么？」
+- 0.800 `os.process` R73973b46052a:01「多进程之间的通信有哪些办法？」 ≈ Rd22a85d46eae:01「进程之间的通信方式有哪些？」
+- 0.800 `os.process` R73973b46052a:01「多进程之间的通信有哪些办法？」 ≈ Rb1b004afcebb:01「进程之间的通信方式有哪些？」
+- 0.800 `os.process` R25cfa642f28f:01「进程、线程、协程有什么区别？」 ≈ R536a30977e76:01「说一下进程、线程、协程的区别？」
+- 0.800 `os.process` R25cfa642f28f:01「进程、线程、协程有什么区别？」 ≈ R7f02359785fe:01「聊聊进程、线程、协程的区别。」
+- 0.800 `os.process` Rb47daf6b1758:01「进程和线程的区别是什么？」 ≈ Re342c31cb97d:01「进程/线程/协程的区别是什么？」
+- 0.800 `os.process` Rb47daf6b1758:01「进程和线程的区别是什么？」 ≈ Ra82006e61614:01「进程、线程、协程三者的区别是什么？」
+- 0.800 `os.process` R6768e2debd16:01「进程和线程有什么区别？」 ≈ R2623edde7240:01「进程和线程有什么差异？」
+- 0.800 `os.process` R36c9c8702aaf:01「进程和线程有什么区别？」 ≈ R2623edde7240:01「进程和线程有什么差异？」
+- 0.800 `os.process` R94e4d2310d73:01「进程之间的通信方式大概有哪些？」 ≈ R28b82433a3a3:01「进程间通信的方式有哪些？」
+- 0.800 `os.process` R536a30977e76:01「说一下进程、线程、协程的区别？」 ≈ R1f48ce1c91e7:01「进程、线程、协程有什么区别？」
+- 0.800 `os.process` R0344354e33ee:01「进程、线程和协程的区别是什么？」 ≈ Rae725079918c:01「协程、线程、进程的区别是什么？」
+- 0.800 `os.process` R7f02359785fe:01「聊聊进程、线程、协程的区别。」 ≈ R1f48ce1c91e7:01「进程、线程、协程有什么区别？」
+- 0.800 `os.process` R734db102f8d7:01「进程和线程有什么区别？」 ≈ R2623edde7240:01「进程和线程有什么差异？」
+- 0.800 `os.process` Re342c31cb97d:01「进程/线程/协程的区别是什么？」 ≈ R1acb21a1f54b:01「进程和线程的区别是什么？」
+- 0.800 `os.process` Re342c31cb97d:01「进程/线程/协程的区别是什么？」 ≈ R95c2312546b1:01「进程和线程的区别是什么？」
+- 0.800 `os.process` Re342c31cb97d:01「进程/线程/协程的区别是什么？」 ≈ R8dc9ff362e29:01「进程和线程的区别是什么？」
+- 0.800 `os.process` Ra82006e61614:01「进程、线程、协程三者的区别是什么？」 ≈ R1acb21a1f54b:01「进程和线程的区别是什么？」
+- 0.800 `os.process` Ra82006e61614:01「进程、线程、协程三者的区别是什么？」 ≈ R95c2312546b1:01「进程和线程的区别是什么？」
+- 0.800 `os.process` Ra82006e61614:01「进程、线程、协程三者的区别是什么？」 ≈ R8dc9ff362e29:01「进程和线程的区别是什么？」
+- 0.800 `os.process` R9a0a08a1e11f:01「线程和进程的概念、区别是什么？」 ≈ Rae725079918c:01「协程、线程、进程的区别是什么？」
+- 0.800 `os.process` R83005ba87b1f:01「进程和线程有什么区别？」 ≈ R2623edde7240:01「进程和线程有什么差异？」
+- 0.800 `os.process` Rd22a85d46eae:01「进程之间的通信方式有哪些？」 ≈ Rff70252a9303:01「进程和线程的通信方式有哪些？」
+- 0.800 `os.process` R37923e40477a:01「进程和线程有什么区别？」 ≈ R2623edde7240:01「进程和线程有什么差异？」
+- 0.800 `os.process` Rb1b004afcebb:01「进程之间的通信方式有哪些？」 ≈ Rff70252a9303:01「进程和线程的通信方式有哪些？」
+- 0.800 `os.process` R2623edde7240:01「进程和线程有什么差异？」 ≈ Ra606d9bfde36:01「进程和线程有什么区别？」
+- 0.800 `agent.multi` R57fa86b788ef:01「多 Agent 之间如何通信？」 ≈ Rd8d74ffbd4eb:01「多个 Agent 之间怎么通信？」
+- 0.800 `agent.multi` R81ade66fdbfc:01「Multi-agent 相比单 agent 有什么优势？」 ≈ Ra0882730a7fd:01「Multi-Agent 有什么优势？」
+- 0.800 `agent.multi` Rff383c0f6251:01「多 Agent 通信是怎么实现的？」 ≈ R5df825072e7f:01「多 Agent 动态路由是怎么实现的？」
+- 0.800 `agent.multi` Rbfc2bd816c84:01「多 Agent 之间怎么交互？」 ≈ Rd8d74ffbd4eb:01「多个 Agent 之间怎么通信？」
+- 0.800 `agent.multi` R198c8d32ad16:01「多 Agent 之间的路由是如何做的？」 ≈ Rbba13d6ab862:01「多 Agent 之间是如何交互的？」
+- 0.800 `java.coll.chm` Rd8c8ccc817fe:01「ConcurrentHashMap 的实现机制」 ≈ R480fbd11ab63:01「ConcurrentHashMap 的原理是什么？」
+- 0.800 `java.coll.chm` Rd8c8ccc817fe:01「ConcurrentHashMap 的实现机制」 ≈ R9b30bf79b399:01「ConcurrentHashMap 的原理是什么？」
+- 0.800 `java.conc.lock` Rdb5ec47798e9:01「Java 中常见的锁机制有哪些？」 ≈ R06836246d1ee:01「Java 中的锁都有哪些？」
+- 0.800 `java.conc.lock` R2cfa40b7bc75:01「synchronized 关键字是用来做什么的？」 ≈ Rf2f10b58008a:01「synchronized 关键字的使用场景是什么？」
+- 0.800 `java.conc.lock` Rc768b825ff0f:01「synchronized 和 Lock 的区别是什么？」 ≈ R7f8cf41dd8dc:01「synchronized 与 ReentrantLock 的区别是什么？」
+- 0.800 `java.conc.memory` R28ab74b1f4fc:01「volatile 能保证什么？」 ≈ Rd53d15949221:01「volatile 有什么用？」
+- 0.800 `java.conc.pool` Rbffc9ee312c4:01「线程池有哪些核心参数？」 ≈ R2e157f4f4bcc:01「创建线程池有哪些参数？」
+- 0.800 `java.conc.pool` R9827e43ce11c:01「Java 线程池有哪些核心参数？分别有什么作用？」 ≈ R8a4ff49742c0:01「Java 线程池有哪些核心参数？」
+- 0.800 `java.conc.pool` Ra8b44cad019c:01「线程池的工作原理是什么？」 ≈ Rd0390b8c7cc6:01「线程池的作用是什么？」
+- 0.800 `java.conc.pool` R174911a22224:01「Java 为什么需要线程池？」 ≈ Rca83d8212311:01「为什么需要线程池？」
+- 0.800 `redis.perf` R53d3dfde9f3c:01「热 key 问题怎么解决？」 ≈ R99c7a3aa57e7:01「热 key 问题怎么处理？」
+- 0.800 `redis.cache` R8d850ddf4fa6:01「Redis 缓存穿透、击穿、雪崩是什么，怎么避免？」 ≈ R52f6bb3135df:01「Redis 穿透、击穿、雪崩分别是什么？怎么解决？」
+- 0.800 `redis.cache` R512eb4778456:01「缓存击穿怎么解决？」 ≈ R16d843ea2a66:01「缓存穿透、击穿、雪崩怎么解决？」
+- 0.800 `os.linux` R86ea6f9b295f:01「Linux 常用命令有哪些？」 ≈ Rb3e5ccd0601a:01「常用的 Linux 命令有哪些？」
+- 0.800 `java.jvm.memory` R1edbfabc9c06:01「JVM 的内存分区是怎样的？」 ≈ Refd96c936adb:01「JVM 的内存分配是怎么做的？」
+- 0.800 `java.jvm.memory` Rf39e1daf415c:01「JVM 内存分布是怎样的？」 ≈ Rb6036b7c92ec:01「JVM 的内存区域划分是怎样的？」
+- 0.800 `java.jvm.gc` R3aadfbdfe4b5:01「G1 和 CMS 的区别？」 ≈ R16a3a421565f:02「G1 和 CMS 有什么区别？」
+- 0.800 `java.conc.basic` Rdc6b66c1d7ff:01「ThreadLocal 的实现原理简单说一下？」 ≈ Rdeb262b22024:01「ThreadLocal 的实现原理是什么？」
+- 0.800 `java.conc.basic` Rb78bae23d331:01「ThreadLocal 是怎么实现的？」 ≈ R1179ae289896:01「ThreadLocal 是用来做什么的？」
+- 0.800 `java.conc.basic` R1179ae289896:01「ThreadLocal 是用来做什么的？」 ≈ R55602cad3671:01「ThreadLocal 的用途是什么？」
+- 0.800 `java.conc.basic` R1179ae289896:01「ThreadLocal 是用来做什么的？」 ≈ R83bc051200eb:01「ThreadLocal 的原理是什么？」
+- 0.800 `redis.persist` Re4ba712d1516:01「Redis 的数据持久化机制有哪些？」 ≈ R760cdee848da:01「Redis 的持久化策略有哪些？」
+- 0.800 `redis.persist` R5beb4f9bc2e4:01「Redis 的持久化方式有哪些？线上用的哪种？」 ≈ R2e117cd3316e:01「Redis 的持久化方式都有哪些？」
+- 0.800 `spring.circular` R07f3c3344852:01「Spring 是怎么解决循环依赖的？」 ≈ Rb8f65e79f4b0:01「Spring 如何解决循环依赖？」
+- 0.800 `spring.circular` R7bad512246f7:01「Spring 是怎么解决循环依赖的？」 ≈ Rb8f65e79f4b0:01「Spring 如何解决循环依赖？」
+- 0.800 `java.coll.hashmap` R772a8fa47d23:01「HashMap 为什么不是线程安全的？」 ≈ Rc4a55a9958b8:01「HashMap 是否线程安全？」
+- 0.800 `java.coll.hashmap` Rf2da080a055c:01「HashMap 的实现原理是什么？」 ≈ R9173572ba085:01「HashMap 是什么？」
+- 0.800 `java.coll.hashmap` Rc4a55a9958b8:01「HashMap 是否线程安全？」 ≈ Rfef2927c9aa6:01「HashMap 为什么不是线程安全的？」
+- 0.800 `java.coll.hashmap` R9893807fd252:01「HashMap 的底层结构是什么？」 ≈ R9173572ba085:01「HashMap 是什么？」
+- 0.800 `java.coll.hashmap` R1b89649a0312:01「HashMap 和 Hashtable 的底层实现有什么区别？」 ≈ Rb22159f3e8a5:01「HashMap 和 HashTable 的区别是什么？」
+- 0.800 `java.coll.hashmap` R4c6472f2d055:01「HashMap 的底层原理是什么？」 ≈ R9173572ba085:01「HashMap 是什么？」
+- 0.800 `java.coll.hashmap` Ra50544ca784f:01「HashMap 的底层原理是什么？」 ≈ R9173572ba085:01「HashMap 是什么？」
+- 0.800 `java.coll.hashmap` R9173572ba085:01「HashMap 是什么？」 ≈ Rbc76960bcd5a:01「HashMap 的数据结构是什么？」
+- 0.800 `java.coll.hashmap` R9173572ba085:01「HashMap 是什么？」 ≈ Rafb895784aef:01「HashMap 的底层原理是什么？」
+- 0.800 `java.coll.hashmap` R9173572ba085:01「HashMap 是什么？」 ≈ R6eef75b95cf6:01「HashMap 的工作原理是什么？」
+- 0.800 `spring.aop` R425d81bc103f:01「AOP 的作用和底层原理是什么？」 ≈ R44816dfcab62:01「简单讲一下 AOP，底层的原理是什么？」
+- 0.800 `algo.dp` R4b5baf1a4d0f:01「打家劫舍 III」 ≈ Re056bd65aa47:01「打家劫舍 II（环形）」
+- 0.800 `algo.dp` Ra8109723b399:01「最大子数组和」 ≈ R944873d8e968:01「最大连续子数组的和」
+- 0.800 `algo.dp` R944873d8e968:01「最大连续子数组的和」 ≈ R9b0d6a6e49d4:01「最大子数组和」
+- 0.800 `agent.exec.compare` Raf22576b5ce9:01「ReAct 和 Plan-and-Execute 分别适合什么场景？」 ≈ Rf9b88414b4fe:01「ReAct 和 Plan-Execute 分别更适合什么类型的任务？」
+- 0.800 `agent.exec.compare` R4197009c7dcc:01「Agent 常见模式有哪些（ReAct、Plan-and-Execute 等）？」 ≈ R9c2cc45a2594:01「介绍一下 Agent 的核心执行范式，包括 ReAct、Plan-and-Execute 等。」
+- 0.800 `mysql.schema` Rc2919146ecaf:01「什么是主键？」 ≈ Rc2919146ecaf:02「什么是外键？」
+- 0.800 `db.nosql` R39540c152bdb:01「讲讲 ES 倒排索引。」 ≈ R363f9f2ce255:01「讲一下倒排索引。」
+- 0.800 `llm.train` R1d38a60a2254:01「OPD、SFT、RFT 和 RL 的区别是什么？」 ≈ R89f315aa0096:01「OPD 和 SFT 以及 RL 的区别是什么？」
+- 0.800 `algo.stack` Rd99c5b2fa618:01「最长有效括号」 ≈ Rd7dbd90b54e8:01「有效括号」
+- 0.800 `algo.stack` R8be3c649d6fc:01「最长有效括号」 ≈ Rd7dbd90b54e8:01「有效括号」

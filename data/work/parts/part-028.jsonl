@@ -1,0 +1,32 @@
+{"r":"R4992d521e8e3","q":"多服务器负载分担模拟：k 台服务器与 n 条请求，循环分配并跳过繁忙服务器，全忙则丢弃，求处理负载最高的服务器编号","t":"algo.scene"}
+{"r":"Rc0e966fea65e","t":"fund.project"}
+{"r":"Rb3058b8d3e83","t":"fund.project"}
+{"r":"Re93c11c310b9","t":"fund.project"}
+{"r":"R862a7894826a","t":"fund.project"}
+{"r":"Rbbedc6ad73f2","t":"fund.project"}
+{"r":"Rd401f3224241","q":"长度最小的子数组","t":"algo.array"}
+{"r":"Rc9b5ed0e9a4c","q":"已知换电记录表（用户 id、换电站 id、换电时间、换电电量），计算每个用户上月的换电次数和平均换电间隔","t":"mysql.sql"}
+{"r":"Re1e9dd5a6414","t":"llm.train"}
+{"r":"Ra6cfd2f0b728","q":"模拟高精度加法","t":"algo.string"}
+{"r":"R8be71be9f6f0","q":"三数之和","t":"algo.array"}
+{"r":"R7dcb9b93f7ff","t":"llm.train"}
+{"r":"R80fa83477387","t":"llm.rl"}
+{"r":"R2aabb156bfda","t":"llm.rl"}
+{"r":"R2b7fcc4a1684","t":"llm.rl"}
+{"r":"R4419d8265ad2","t":"llm.transformer"}
+{"r":"Rdaaecab62307","t":"llm.train"}
+{"r":"R89f315aa0096","t":"llm.train"}
+{"r":"R6d02cbb3359f","t":"llm.train"}
+{"r":"R66866644dbaf","t":"llm.train"}
+{"r":"R6714f1209049","q":"手撕 MHA（多头注意力）","t":"llm.attention"}
+{"r":"R18a8b43235e7","q":"最小覆盖子串","t":"algo.string"}
+{"r":"R7fe74c16d510","t":"net.tcp"}
+{"r":"R92954aafd55b","t":"net.tcp"}
+{"r":"R52fb57f7bfed","t":"lang.python"}
+{"r":"R3b9d017c84b1","t":"lang.python"}
+{"r":"R81aedfa2881b","t":"fund.project"}
+{"r":"R229850a43aae","t":"fund.project"}
+{"r":"Rc6ac8eceaab9","q":"用 Python 处理一个 CSV 大文件的数据提取问题","t":"algo.scene"}
+{"r":"Rffbf6296966a","q":"用 C++ 实现一个矩阵乘法函数","t":"lang.cpp"}
+{"r":"R2083ed0abd52","q":"用 C++ 实现 STL 库的 unique 函数","t":"lang.cpp"}
+{"r":"R02788550e528","q":"用 C++ 的 vector 实现以数组形式构建的二叉树的中序遍历","t":"algo.tree"}

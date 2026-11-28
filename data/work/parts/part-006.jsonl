@@ -1,0 +1,314 @@
+{"r": "R5694d4f627bc", "s": ["Function Calling 了解吗？", "MCP 相比 Function Calling 有什么价值？"], "ts": ["agent.tool", "agent.mcp"]}
+{"r": "Rd23d79162389", "t": "agent.plan"}
+{"r": "R28ee684ac1a9", "s": ["Skill 是怎么输入给 Agent 的？", "工具调用时大模型和 Agent 怎么交互？"], "ts": ["agent.skill", "agent.tool"]}
+{"r": "R2773317208f7", "t": "rag.failure"}
+{"r": "R3b488df939ff", "t": "redis.lock"}
+{"r": "R125b34b2999f", "t": "redis.lock"}
+{"r": "R47da7607792b", "t": "redis.cache"}
+{"r": "R293f3fa6c97b", "s": ["用户登录这里为什么要用 Redis？", "相比 Session 有什么优势？"], "ts": ["redis.cache", "redis.cache"]}
+{"r": "R0442b058e1ab", "t": "redis.cache"}
+{"r": "R4c3d4c811e28", "t": "sys.arch"}
+{"r": "R7778520aa92c", "t": "mysql.lock"}
+{"r": "Rba6d672375c5", "t": "redis.consistency"}
+{"r": "R290710e6d045", "s": ["生产者把消息放到 Redis Stream 里，但消费者消费失败了怎么办？", "Redis Stream 有哪些核心组件？"], "ts": ["mq.basic", "mq.basic"]}
+{"r": "R18d5999d7456", "t": "spring.boot"}
+{"r": "R91433e98152c", "t": "mysql.basic"}
+{"r": "R0f2ec713f995", "t": "rag.index"}
+{"r": "R09876467eb93", "t": "rag.index"}
+{"r": "Rcbdb98a789d2", "t": "agent.coding"}
+{"r": "R7c681524da0b", "t": "rag.flow"}
+{"r": "Rf5676e4357bb", "t": "rag.retrieve"}
+{"r": "R441b5efa7d4d", "t": "rag.fusion"}
+{"r": "R720f43b46d6b", "t": "rag.engineering"}
+{"r": "Rc828b6e0b37d", "t": "rag.chunk"}
+{"r": "R591031323a5d", "t": "rag.eval"}
+{"r": "R18c98bbedca1", "t": "agent.plan"}
+{"r": "Raffb2062167c", "t": "agent.memory"}
+{"r": "Re2c5086f21ad", "t": "agent.tool"}
+{"r": "R6de5d846c3fb", "t": "agent.memory"}
+{"r": "Ra315b6669fad", "t": "agent.memory"}
+{"r": "Ra6c8d62d7e9a", "t": "agent.memory"}
+{"r": "R5e38f7c7e6e0", "t": "agent.arch"}
+{"r": "R9effda8c4b69", "t": "agent.multi"}
+{"r": "R742e35af2928", "t": "agent.multi"}
+{"r": "R68d7a3f58840", "t": "agent.arch"}
+{"r": "R2cdf6582e6ef", "t": "sys.arch"}
+{"r": "Rac909796804f", "t": "sys.arch"}
+{"r": "R876f17091f17", "t": "sys.arch"}
+{"r": "Rbc626e15265f", "t": "sys.arch"}
+{"r": "R1a2349c686ab", "t": "sys.arch"}
+{"r": "Rc4bddca054df", "t": "sys.micro"}
+{"r": "R20bd721a13d6", "t": "agent.arch"}
+{"r": "Re31ec817285e", "t": "agent.multi"}
+{"r": "R4d0ce05b8e96", "t": "agent.multi"}
+{"r": "Rc59bb471358d", "t": "agent.multi"}
+{"r": "Rfb60d8059722", "t": "agent.arch"}
+{"r": "Rb0fa14bcde31", "t": "agent.arch"}
+{"r": "R265df107d72a", "t": "agent.multi"}
+{"r": "R13844f2a89ac", "t": "agent.arch"}
+{"r": "R8339798d877c", "t": "agent.context"}
+{"r": "R216ead674632", "t": "rag.engineering"}
+{"r": "Rf050f99e441a", "t": "rag.engineering"}
+{"r": "R01993b72e50b", "s": ["如何实现混合检索？", "BM25 的原理是什么？"], "ts": ["rag.retrieve", "rag.retrieve"]}
+{"r": "R5aabda27571e", "s": ["向量检索有哪些常见算法？各自适用场景是什么？", "HNSW 的原理是什么？"], "ts": ["rag.index", "rag.index"]}
+{"r": "R5a878fe13275", "t": "agent.memory"}
+{"r": "R5ddf2c6c92b2", "t": "agent.framework"}
+{"r": "R701b19859c4a", "t": "agent.exec.compare"}
+{"r": "Re9a12d1be65d", "t": "agent.basic"}
+{"r": "Rc3fc2f3e1251", "t": "agent.eval"}
+{"r": "R80fb8d982412", "t": "agent.eval"}
+{"r": "R73cc09e1fbd4", "t": "fund.project"}
+{"r": "R6bc9c6ec48bc", "t": "java.jvm.gc"}
+{"r": "R69f3921f7c80", "t": "mysql.index"}
+{"r": "R44e521b4be55", "t": "java.jvm.memory"}
+{"r": "R5cfabc87925f", "t": "java.jvm.gc"}
+{"r": "R56f2daa9208a", "t": "os.process"}
+{"r": "Rba427b6c844b", "t": "fund.oop"}
+{"r": "R37801d567f20", "t": "agent.prompt"}
+{"r": "R46076ad46a0b", "t": "rag.embed"}
+{"r": "Rb55b044db4d3", "t": "rag.chunk"}
+{"r": "R60e6e2b4e07b", "t": "rag.engineering"}
+{"r": "Rfe2494636c0b", "t": "rag.query"}
+{"r": "R3f3e226bf483", "t": "agent.intent"}
+{"r": "R78a063c6d4f9", "t": "fund.project"}
+{"r": "Rf2f5192d59e1", "t": "mysql.sql"}
+{"r": "R1f73f8a07e39", "t": "redis.data"}
+{"r": "Rc401e111cabf", "t": "redis.expire"}
+{"r": "R77750ae5c822", "t": "redis.persist"}
+{"r": "R821e1f631065", "t": "java.jvm.memory"}
+{"r": "R2fcd68642133", "t": "java.jvm.class"}
+{"r": "R580faf3b9649", "t": "db.nosql"}
+{"r": "Rb3586bf3dbc3", "t": "spring.boot"}
+{"r": "Rb561d41deabc", "t": "spring.ioc"}
+{"r": "Rd43441e1bc2f", "t": "spring.boot"}
+{"r": "R7a9a3fcbb184", "t": "spring.circular"}
+{"r": "R3926dfa73151", "t": "mybatis"}
+{"r": "Reb3951e568a8", "t": "sys.distributed.rpc"}
+{"r": "Rfe82da7d7c44", "t": "mq.basic"}
+{"r": "R9fe012adc348", "t": "mq.reliable"}
+{"r": "Ra9024b4a259c", "t": "spring.cloud"}
+{"r": "R9d2abf73a249", "t": "java.conc.pool"}
+{"r": "R1d962b504526", "t": "java.conc.pool"}
+{"r": "Rff5e4851cc0d", "t": "agent.arch"}
+{"r": "R5132a33fe706", "t": "mq.kafka"}
+{"r": "R95d2735b3289", "t": "mq.rocketmq"}
+{"r": "Rbe27ceee818a", "t": "mysql.index"}
+{"r": "Rf1140c90898d", "t": "mysql.index"}
+{"r": "R9b7ce81fe821", "t": "sys.arch"}
+{"r": "R989c23a9abf1", "t": "sys.arch"}
+{"r": "R7348a5dfa94f", "q": "合并区间", "t": "algo.array"}
+{"r": "Rf9b94b7c7ede", "q": "中心对称数的生成", "t": "algo.math"}
+{"r": "Rd2989804d121", "t": "rag.flow"}
+{"r": "Redb3d480ad78", "s": ["Agent 采用的什么框架？ReAct 是怎么实现的？", "prompt 是怎么设置的？"], "ts": ["agent.exec.react", "agent.prompt"]}
+{"r": "R41862da3245f", "t": "agent.context"}
+{"r": "Rcd41efdda6b7", "t": "fund.project"}
+{"r": "Rb98ad8dc8b49", "t": "sys.arch"}
+{"r": "R2a67a21dc0e5", "t": "sys.distributed.ratelimit"}
+{"r": "R2f729fb381fd", "t": "sys.arch"}
+{"r": "R8666d3f40092", "t": "agent.framework"}
+{"r": "Re0d0d1924a2f", "t": "agent.eval"}
+{"r": "R73e5e9872aa2", "t": "agent.memory"}
+{"r": "R615e3c909959", "s": ["Agent 项目的具体实现是怎样的？", "混合检索是如何实现的？"], "ts": ["agent.arch", "rag.retrieve"]}
+{"r": "Rdf87cf8c57c0", "t": "mq.reliable"}
+{"r": "R4350ab49a333", "t": "mq.rocketmq"}
+{"r": "R4a06ca25318c", "t": "mq.reliable"}
+{"r": "R968b6a34efd8", "t": "mysql.arch"}
+{"r": "R3e68a8046d3d", "t": "mysql.arch"}
+{"r": "R474243dfcbc3", "t": "mysql.lock"}
+{"r": "R88e29a2993b8", "t": "mysql.mvcc"}
+{"r": "R5beb4f9bc2e4", "t": "redis.persist"}
+{"r": "Rf47bbab4b15e", "t": "spring.mvc"}
+{"r": "Rbc6f9d54750a", "t": "spring.ioc"}
+{"r": "R7bad512246f7", "t": "spring.circular"}
+{"r": "Ra5ee9ea517cd", "s": ["为什么要用 ES？", "ES 的深分页怎么做？"], "ts": ["db.nosql", "db.nosql"]}
+{"r": "R5f6ce0139e4c", "t": "fund.oop"}
+{"r": "R28b799e6683f", "q": "爬楼梯，求多少种方法", "t": "algo.dp"}
+{"r": "R5f54f1ae2841", "q": "使用最小花费爬楼梯", "t": "algo.dp"}
+{"r": "Rf02006b22be5", "t": "rag.basic"}
+{"r": "R92cd5915a434", "t": "agent.framework"}
+{"r": "R19463325b64c", "t": "rag.chunk"}
+{"r": "Rc77c593ded7d", "t": "spring.boot"}
+{"r": "Rdb8c81ea7e44", "t": "spring.boot"}
+{"r": "R577f56973c33", "t": "mybatis"}
+{"r": "Ra4b63e2cbc86", "t": "db.nosql"}
+{"r": "R2e69b6229eff", "q": "最长不含重复字符的子字符串", "t": "algo.string"}
+{"r": "R8927e1b9736d", "t": "agent.basic"}
+{"r": "Re10f078ea8d0", "s": ["介绍一下 MySQL 索引", "以及索引失效的情况。"], "ts": ["mysql.index", "mysql.index"], "q": [null, "MySQL 索引失效的情况有哪些？"]}
+{"r": "Ra8b44cad019c", "t": "java.conc.pool"}
+{"r": "R5b2d818df325", "t": "sys.arch"}
+{"r": "R0959d8f6fbf1", "t": "net.tcp"}
+{"r": "R9e96d77bb7ab", "t": "sys.arch"}
+{"r": "R04b650dde293", "t": "java.conc.problem"}
+{"r": "R2f7c8e4b94b2", "t": "redis.consistency"}
+{"r": "Rc227f4682ffd", "t": "mysql.mvcc"}
+{"r": "Raaf0a253ee30", "t": "redis.basic"}
+{"r": "Rad1ff170965d", "t": "java.conc.memory"}
+{"r": "Ra76407a0a109", "t": "java.conc.memory"}
+{"r": "R1ead70c29762", "t": "net.http"}
+{"r": "R1c93a2dffc65", "q": "经典 LRU", "t": "algo.design"}
+{"r": "R5d5778a606e4", "t": "rag.engineering"}
+{"r": "Ra264be5a0307", "t": "agent.exec.compare"}
+{"r": "R2b145563815c", "t": "agent.memory"}
+{"r": "R3814a535fc6f", "t": "rag.index"}
+{"r": "R9e914f93881c", "t": "rag.index"}
+{"r": "Rf18cb5fd55ac", "t": "rag.index"}
+{"r": "Ra65db5278a56", "t": "rag.index"}
+{"r": "R6efdc466c171", "t": "rag.flow"}
+{"r": "Rd87bd6ebe04f", "t": "rag.engineering"}
+{"r": "R367ee091ed2b", "t": "agent.multi"}
+{"r": "R1b1de985d2a3", "t": "agent.skill"}
+{"r": "Rc49e66e930cc", "t": "fund.behavior"}
+{"r": "Rd66c08adde8f", "t": "rag.engineering"}
+{"r": "R8e82818dad15", "t": "agent.eval"}
+{"r": "Rbe14de807464", "t": "java.conc.pool"}
+{"r": "R62444ff7a0c9", "t": "java.conc.pool"}
+{"r": "R8d59084d6582", "t": "java.conc.pool"}
+{"r": "Ra7a757a42b56", "t": "java.conc.pool"}
+{"r": "R78a8da41dbd8", "t": "java.conc.memory"}
+{"r": "R2cb06b476f28", "t": "java.conc.memory"}
+{"r": "Rcc8009d70172", "t": "java.conc.lock"}
+{"r": "R4e1c2fcf1a73", "t": "java.conc.lock"}
+{"r": "Rc7c5dd6af169", "t": "mysql.lock"}
+{"r": "Rf7d654bf48ca", "t": "mysql.transaction"}
+{"r": "R3fca8a1dfa4e", "t": "mysql.transaction"}
+{"r": "R8b4a2069365e", "t": "mysql.transaction"}
+{"r": "R27a8a40e90f8", "t": "mysql.mvcc"}
+{"r": "Rae09b80e3040", "t": "fund.k8s"}
+{"r": "R9061a7d94fb2", "t": "fund.k8s"}
+{"r": "R6aec629e357a", "t": "fund.frontend"}
+{"r": "Rb0fda343b087", "t": "fund.frontend"}
+{"r": "R9021a0fffe33", "t": "fund.frontend"}
+{"r": "Re53d5f0db5d2", "t": "os.linux"}
+{"r": "R9968a3ed7d27", "t": "llm.hallucination"}
+{"r": "R8bfc0639a402", "t": "llm.transformer"}
+{"r": "R4aa9e6fe1558", "t": "mysql.sql"}
+{"r": "Re15660e8c295", "s": ["能不能匹配联合索引？", "联合索引的数据结构是什么？"], "ts": ["mysql.index", "mysql.index"]}
+{"r": "R89582c019058", "t": "mq.kafka"}
+{"r": "R4608c1448c8f", "t": "mq.reliable"}
+{"r": "R2e2939930b40", "t": "redis.lock"}
+{"r": "Rba478cbb53aa", "t": "redis.lock"}
+{"r": "R0c95a3ea1f76", "t": "sys.distributed.ratelimit"}
+{"r": "R0689b5f8274b", "t": "net.http"}
+{"r": "R2ddeb04d5a72", "s": ["介绍一下 Prompt 工程", "对 harness 怎么理解的？", "用过什么 harness 开源模型？"], "ts": ["agent.prompt", "agent.basic", "agent.basic"]}
+{"r": "R978d2b2ff402", "t": "java.io"}
+{"r": "R3e3dfbce7e10", "t": "java.conc.basic"}
+{"r": "R747f369affc6", "t": "java.conc.lock"}
+{"r": "R56cbbfbfaf99", "s": ["了不了解 harness？", "Agent 编排呢？"], "ts": ["agent.basic", "agent.plan"]}
+{"r": "R7471e7ae625a", "t": "agent.framework"}
+{"r": "Rb4118f5a6113", "t": "fund.project"}
+{"r": "R6cee3a42951a", "t": "fund.project"}
+{"r": "R83467f366e31", "t": "sys.arch"}
+{"r": "R4b85cca80985", "t": "sys.arch"}
+{"r": "Rc423dafaad36", "q": "手写快速排序", "t": "algo.sort"}
+{"r": "R497c63a28342", "t": "agent.prompt"}
+{"r": "Rfe38a54aadd6", "s": ["用 LLM Agent 开发项目时有什么固定流程框架吗？", "纯自然语言有什么缺点？"], "ts": ["agent.arch", "agent.prompt"]}
+{"r": "R80b73792e1e7", "t": "agent.framework"}
+{"r": "R3140df2addac", "t": "redis.lua"}
+{"r": "Rc82a12ac92f1", "t": "java.conc.problem"}
+{"r": "R3fcbd687060c", "t": "mq.reliable"}
+{"r": "R7f7f5a225ec0", "t": "mysql.index"}
+{"r": "Re2eb9ceb2e43", "t": "mysql.index"}
+{"r": "Rc1959b8cac4d", "t": "fund.test"}
+{"r": "R95f0675da1dd", "t": "redis.consistency"}
+{"r": "R8a4edb08c86a", "t": "redis.consistency"}
+{"r": "Ra0845f98c43a", "s": ["RAG", "和 MCP 在项目里是怎么样的？"], "ts": ["rag.basic", "agent.mcp"]}
+{"r": "Rcd2d72e34f3f", "t": "sys.distributed.ratelimit"}
+{"r": "R6c245f04fcbc", "t": "agent.mcp"}
+{"r": "R9b95a19dfd9c", "s": ["讲讲 RAG", "向量模型", "介绍一下 LLM 幻觉。"], "ts": ["rag.basic", "rag.embed", "llm.hallucination"], "q": ["RAG 是什么？", "向量模型是什么？", null]}
+{"r": "Re62c6cee0c93", "s": ["MySQL 架构是怎样的？怎么存储 JSON 格式？", "char 和 varchar 有什么区别？"], "ts": ["mysql.arch", "mysql.schema"]}
+{"r": "R1f9eaf66e59a", "s": ["事务怎么开启？事务的特性有哪些？", "隔离级别有哪些？"], "ts": ["mysql.transaction", "mysql.transaction"]}
+{"r": "R0e215d917187", "t": "mysql.index"}
+{"r": "Re71e19b78814", "t": "redis.data"}
+{"r": "R5ceb3ca4655d", "s": ["Java 内存管理是怎样的？堆怎么划分？", "介绍一下 G1。"], "ts": ["java.jvm.memory", "java.jvm.gc"]}
+{"r": "R25cfa642f28f", "s": ["进程、线程、协程有什么区别？", "多进程之间的通信方式有哪些？"], "ts": ["os.process", "os.process"]}
+{"r": "R80e4b19761f1", "s": ["Linux 内存分布是怎样的？", "介绍一下 IO 多路复用。"], "ts": ["os.memory", "os.io"]}
+{"r": "Rcbca92777d5d", "t": "net.osi"}
+{"r": "Rd516820b8eb2", "s": ["TCP 和 UDP 对比？", "四次挥手的过程？为什么第二次和第三次不能合并？"], "ts": ["net.tcp", "net.tcp"]}
+{"r": "R05fbb52e25d6", "s": ["介绍 HTTP 协议，不同版本有什么特性？", "介绍常见的状态码。"], "ts": ["net.http", "net.http"]}
+{"r": "R232868a60b1b", "t": "net.http"}
+{"r": "R581c89f1adc2", "t": "net.other"}
+{"r": "R82d52ffd92fb", "t": "net.websec"}
+{"r": "R97eed2c32a2e", "s": ["Docker 是什么？实现原理是什么？", "进入容器的指令是什么？"], "ts": ["fund.docker", "fund.docker"]}
+{"r": "R6fb4c021bb98", "t": "fund.docker"}
+{"r": "R09062298454c", "t": "fund.docker"}
+{"r": "R249b3db99688", "s": ["Agent 项目怎么设计的？AI 客服的流程是怎样的？", "RAG 怎么分块的？", "用的什么向量模型？"], "ts": ["agent.arch", "rag.chunk", "rag.embed"]}
+{"r": "R66961f8fabbd", "t": "rag.retrieve"}
+{"r": "Ra75a4e7ecb2c", "t": "java.version"}
+{"r": "Ra90b175e72a6", "t": "java.jvm.gc"}
+{"r": "R319f44257bf3", "t": "java.jvm.gc"}
+{"r": "R0906e143033b", "t": "java.stream"}
+{"r": "R6bac63689a77", "t": "mysql.schema"}
+{"r": "Rdd3a53fe58bc", "s": ["分库分表的话分片键怎么设置？", "多表关联的事务怎么保证？"], "ts": ["mysql.sharding", "mysql.sharding"]}
+{"r": "R35df274fa208", "t": "sys.distributed.id"}
+{"r": "Rece1297273db", "t": "java.conc.pool"}
+{"r": "R4c01b8121fb3", "t": "fund.oop"}
+{"r": "R417be8f54b80", "t": "agent.data"}
+{"r": "Red2ec2a1da32", "t": "agent.eval"}
+{"r": "R8caa54e2747c", "t": "agent.finetune"}
+{"r": "R2bad25353d4a", "t": "agent.multi"}
+{"r": "R4cd99ca9f185", "s": ["微服务架构与单体架构的优劣对比是什么？", "微服务的限流降级有什么作用？"], "ts": ["sys.micro", "sys.micro"]}
+{"r": "R0441d1d648a2", "t": "mysql.sql"}
+{"r": "R9277b238c41d", "t": "redis.basic"}
+{"r": "R5beffd958b8c", "t": "mq.reliable"}
+{"r": "Rab58f04f0e7b", "q": "Z 字形变换", "t": "algo.string"}
+{"r": "R23c8c43503df", "q": "二叉树中的最大路径和，需要返回最大路径和以及对应的路径", "t": "algo.tree"}
+{"r": "R9e3ce519d4a7", "t": "rag.engineering"}
+{"r": "R820d45e9e844", "t": "agent.basic"}
+{"r": "Rf46be4aa4e41", "t": "java.coll.list"}
+{"r": "R67003dcc550c", "t": "java.jvm.tuning"}
+{"r": "R6a4102fa283a", "t": "sys.arch"}
+{"r": "Rce971a9758e3", "t": "sys.arch"}
+{"r": "Ref4942c277de", "t": "rag.failure"}
+{"r": "R649069631ade", "t": "rag.optimize"}
+{"r": "R3af9869384c5", "t": "agent.arch"}
+{"r": "Re9e9c5dc17e3", "t": "agent.tool"}
+{"r": "Rb23aa3ccd223", "t": "fund.project"}
+{"r": "R747e0cf5595f", "t": "rag.engineering"}
+{"r": "Rd924e6e05063", "t": "agent.intent"}
+{"r": "Rdfee6c8ef77d", "t": "agent.mcp"}
+{"r": "R59170a5e7166", "t": "agent.intent"}
+{"r": "R0db828732bda", "t": "agent.framework"}
+{"r": "R4c3a47a47c44", "s": ["你刚刚提到了多路检索，那么什么时候会用到图检索？"], "ts": ["rag.kg"]}
+{"r": "R32c6d4e9751a", "t": "agent.basic"}
+{"r": "R830093ef1ffc", "s": ["如何防止或减少大模型幻觉？多轮对话场景下呢？", "记忆机制是怎么做的？"], "ts": ["llm.hallucination", "agent.memory"]}
+{"r": "R72d7945a8b6e", "t": "agent.perf"}
+{"r": "Rea0db3774cce", "s": ["降低 token 成本的方式都有哪些？", "大模型的 KV Cache 机制讲一下？"], "ts": ["agent.perf", "llm.kv"]}
+{"r": "R4a2bd7c4f87a", "t": "agent.skill"}
+{"r": "Rb2cdc540a336", "t": "rag.engineering"}
+{"r": "R8d5a20dbc6ef", "t": "agent.multi"}
+{"r": "R499ece540826", "t": "java.conc.memory"}
+{"r": "R50562a9ceb1d", "t": "fund.ds"}
+{"r": "Rb47daf6b1758", "s": ["进程和线程的区别是什么？", "JVM 中有哪些部分是线程共享的，哪些是线程独有的？"], "ts": ["os.process", "java.jvm.memory"]}
+{"r": "R97941105b375", "t": "net.http"}
+{"r": "Ra824835417ad", "t": "net.tcp"}
+{"r": "R050381070dba", "t": "rag.basic"}
+{"r": "R393449f25cf3", "t": "rag.retrieve"}
+{"r": "R737f31b5bb1f", "t": "rag.flow"}
+{"r": "R9310eeb16691", "t": "rag.embed"}
+{"r": "R3b90ecd78ffc", "t": "rag.retrieve"}
+{"r": "R3f727df34ac1", "t": "rag.basic"}
+{"r": "R2d517d26129e", "s": ["有做过 RAG 效果的评估吗？", "测试集是自动化执行还是人工测试呢？"], "ts": ["rag.eval", "rag.eval"]}
+{"r": "Rb65aa30a7c0e", "t": "agent.basic"}
+{"r": "R7fbcba31ba99", "t": "java.conc.pool"}
+{"r": "R82009d68c0b8", "t": "java.conc.pool"}
+{"r": "R30dd4e4bb853", "t": "java.conc.pool"}
+{"r": "Rcc1b09591f07", "t": "java.conc.pool"}
+{"r": "Re0aad861c437", "t": "java.conc.pool"}
+{"r": "R376a6cb260e7", "t": "java.conc.pool"}
+{"r": "R0ff688474cbc", "t": "java.basic"}
+{"r": "Rbcbd797f68dc", "t": "java.coll.hashmap"}
+{"r": "R23f2f9e0c18a", "t": "java.string"}
+{"r": "R4770e4c5d21b", "t": "java.basic"}
+{"r": "Rcbcb25e93f4b", "t": "java.basic"}
+{"r": "R015159d56678", "q": "目标和", "t": "algo.dp"}
+{"r": "Rd2bb0b24d798", "t": "agent.mcp"}
+{"r": "R83b704ec5613", "t": "fund.project"}
+{"r": "R02a0a08e7e87", "t": "java.conc.pool"}
+{"r": "Ra249aff5c71b", "t": "java.conc.pool"}
+{"r": "Rd50516d5a773", "t": "java.conc.memory"}
+{"r": "Rfe7e502b99e5", "t": "mq.kafka"}
+{"r": "R116e3242563d", "t": "spring.circular"}
+{"r": "R91e771ffbd1e", "t": "fund.project"}
+{"r": "R3b12800ebfe4", "t": "fund.oop"}
+{"r": "R5b411258f5f7", "t": "algo.concurrent"}
+{"r": "Rab1090317b7a", "t": "algo.string"}

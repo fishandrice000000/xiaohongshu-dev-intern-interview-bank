@@ -1,0 +1,415 @@
+# part-020.md  输入指纹 acec94aedacc
+格式：R编号 [类型] 原文（→ 追问 R编号 / 项目背景）
+
+
+== post 6a918ac70000000021027cb0 | agent | 字节跳动 | Agent 开发（抖音开发） | 2026-08-28 | 3
+   标题: 字节agent开发(抖音开发)一面面经
+Rcf1c898a4913 [theory #1] Multi-Agent 和 Single-Agent 最大的区别是什么？
+R5854c4b32b48 [theory #2] 多 Agent 相比单 Agent 的优势在哪里？
+Rdf704e46f86d [theory #3] 多 Agent 会带来哪些额外问题？
+Rc893960191c9 [theory #4] 为什么不能用一个 Agent + 多个 Skill 来替代 Multi-Agent？
+R03f3752b6ebd [theory #5] Agent Loop 一般什么时候结束？
+   [项目] Agent 项目（agent:6a918ac70000000021027cb0:project:0）
+   背景: 未提供
+R24e76c590a3d [project #1] 先介绍一下你做的这个 Agent 项目，主要解决什么问题？
+Rb724faf04dde [project #2] 用户输入一个 Query 以后，你整个系统的执行链路是什么？  追问← R24e76c590a3d
+R7030f572ed1e [project #3] 用户 Query 进来以后，最先进入哪个 Agent？  追问← Rb724faf04dde
+R31ca260f51ec [project #4] 最后又是哪个 Agent 负责把结果返回给用户？  追问← R7030f572ed1e
+Ra531ff61e084 [project #5] 中间如果涉及多个 Agent，是怎么决定应该路由到哪个 Agent 的？
+R63fb05d9babc [project #6] 这个路由是规则做的，还是让大模型自己判断？  追问← Ra531ff61e084
+R86c5a9e5810c [project #7] 如果用户一个 Query 里面同时包含多个任务，你们是怎么拆分的？
+R621f00cb1a4f [project #8] 任务拆分以后是串行执行还是并行执行？  追问← R86c5a9e5810c
+R04617325e44b [project #9] Plan Agent 和 Execute Agent 分别负责什么？
+R82cb3e7deb49 [project #10] 是不是所有任务都会先经过 Plan Agent？  追问← R04617325e44b
+Rb09adbf7300f [project #11] 如果只是一个非常简单的任务，还重新生成完整 Plan，会不会反而降低效率？  追问← R82cb3e7deb49
+R4b09f198c93e [project #12] 简单任务为什么不能直接用 ReAct 完成？  追问← Rb09adbf7300f
+Rbb8fd850b5a9 [project #13] Skill 和 Agent 在你这里分别承担什么职责？
+R74f4a2ba8cc6 [project #14] Agent 之间有没有做上下文隔离？
+R746d23f1d294 [project #15] 如果做了上下文隔离，Agent 之间又是怎么进行通信的？  追问← R74f4a2ba8cc6
+R474f073ccab0 [project #16] Agent A 能不能直接看到 Agent B 的完整历史上下文？  追问← R746d23f1d294
+Raf88bbe1d9f9 [project #17] Agent 之间传递的是完整对话，还是结构化的中间结果？  追问← R746d23f1d294
+R3be1d6e7346d [project #18] 为什么不直接把所有上下文都塞给每个 Agent？  追问← Raf88bbe1d9f9
+Rd3dfcdb149ee [project #19] 多 Agent 协作的时候，怎么避免上下文越来越长？  追问← R3be1d6e7346d
+Rd102f3d74dab [project #20] 如果一个 Agent 执行失败，系统怎么处理？
+R19c7e74274c0 [project #21] 如果 Agent 一直重复调用同一个工具，怎么判断它进入死循环？
+R5d42aebffd73 [project #22] 模型说自己「任务完成了」，系统就直接相信吗？还是会做结果校验？
+Re775b5eda39f [project #23] 如果模型选错工具了，你们系统怎么兜底？
+Rc5a719ae0f27 [project #24] 工具调用超时或者返回异常以后，是直接终止还是继续让 Agent 重试？  追问← Re775b5eda39f
+Rdaa89d7f314b [project #25] 如果换一个底层大模型，你们整个 Agent 架构需要改多少？
+R533e9cf609c1 [project #26] 你这个项目里的 RAG 是怎么做的？从文档进入系统开始完整讲一下。
+R1abe2fa7acd7 [project #27] 原始文档是怎么切 Chunk 的？Chunk Size 和 overlap 多少？怎么确定？  追问← R533e9cf609c1
+Rf19221ecc967 [project #28] 用户 Query 进来以后，在检索之前有没有做 Query Rewrite？  追问← R533e9cf609c1
+Rb2cd5bc1a7e2 [project #29] Query Rewrite 如果把用户原始意图改错了怎么办？  追问← Rf19221ecc967
+Rf8b3dd1123ae [project #30] 为什么你们检索要用 BM25 + Dense Retrieval，只用 Dense 不行吗？  追问← R533e9cf609c1
+Rf213a676b082 [theory #1] Agent 的流式响应是怎么实现的？为什么用 SSE？
+R58b114b48848 [theory #2] 用户主动停止生成或者网络断开以后，后端怎么终止当前 Agent 任务？
+Rfbd8f3c22599 [theory #3] Python 里多个 Tool 同时调用时，怎么做异步并发？
+R1dd5c8397faf [theory #4] FastAPI 中如果异步接口里出现阻塞操作，会有什么问题？
+R50afd9ca3158 [theory #5] Agent 任务执行时间比较长时，后端一般怎么处理这种长连接请求？
+R4830a7c2a210 [theory #6] Agent 的 Session 和对话状态一般存在哪里？
+R8d9d83e7de86 [theory #7] 多个请求同时操作同一个 Session 时，怎么保证状态不会冲突？
+R1e801537e144 [theory #8] Agent 调用外部模型或者第三方 API 超时、失败时，后端怎么做容错？
+R6b7b463ee948 [theory #9] Agent 服务怎么做接口限流和并发控制？
+R778a3ac13c7b [theory #10] 如果 Agent 需要执行高风险工具操作，后端怎么做鉴权和权限控制？
+R2e9ddaa4c343 [coding #1] 手撕：链表倒数第 K 个节点（要求尽量做到 O(n) 时间、O(1) 空间）。
+R64759d13690f [coding #2] 手撕：合并两个有序数组（类似 LeetCode 88）。
+
+== post 6a3e89ae0000000006020ed0 | agent | 闪购 | AI 应用开发 | 2026-06-26 | 3
+   标题: 闪购AI应用开发一面
+Rd8229b5ed3dc [theory #1] Prompt 层面有哪些优化手段？
+R39bb4d869d6d [theory #2] Token 与字符的区别是什么？
+R2a4c2bb57332 [theory #3] 你了解 LangChain 与 LangGraph 吗？两者有什么区别？
+R4197009c7dcc [theory #4] Agent 常见模式有哪些（ReAct、Plan-and-Execute 等）？
+R1c420904c5e7 [theory #5] Lost in the middle 问题的解决方案是什么？
+R22429c4f87ed [theory #6] Prompt 的常见结构是什么？
+   [项目] Agent 项目（agent:6a3e89ae0000000006020ed0:project:0）
+   背景: 未提供
+R05f0e7816815 [project #1] Agent 项目是否上线部署？
+R839e283d95a4 [project #2] 是否使用过 LangChain 等框架？
+Rc44f5dbe2deb [project #3] 意图识别模块如何实现？
+R44f785303bf7 [project #4] 项目用到哪些工具？
+R7ef2881a3ef4 [project #5] 如何提升工具调用正确率？  追问← R44f785303bf7
+R56e26d92feee [project #6] 知识库如何构建？
+R11157a2d13e0 [project #7] RAG 项目的分块策略有哪些？  追问← R56e26d92feee
+R672597aedb20 [project #8] 知识检索如何提升回答正确率？  追问← R56e26d92feee
+R035a94e2fca1 [project #9] 如何解析知识库中的表格/图片文件？  追问← R56e26d92feee
+R79d78afe594d [project #10] 系统是否用到 ReAct 模式？
+Rdfea0d96fcd2 [project #11] 如何提升模型回答性能？
+Rd99d7c113c19 [theory #1] 线程池的核心参数有哪些？
+Ra50544ca784f [theory #2] HashMap 的底层原理是什么？
+Re342c31cb97d [theory #1] 进程/线程/协程的区别是什么？
+Rf6690a59d5b5 [coding #1] 手撕：除自身以外数组的乘积。
+
+== post 6ad49ae2000000000c00b7cd | agent | 网易 | Agent 开发工程师 | 2026-10-24 | 3
+   标题: 网易 Agent开发一面面经
+R364b4d636e1f [theory #1] 如何理解 Agent 开发岗位？与传统后端开发有什么区别？
+R2bd8582e28cf [theory #2] 一个完整的 Agent 系统通常包含哪些核心模块？整体架构如何设计？
+R26260e56c200 [theory #3] （追问）各模块之间如何协作？
+R4d8689cb7852 [theory #4] （追问）如何选择合适的 Agent 开发框架？使用框架与自主实现相比有什么优缺点？
+R3187529709c4 [theory #5] 低代码工作流编排与原生 Agent 开发的区别是什么？
+R2c60787b2f8f [theory #6] （追问）什么场景适合使用拖拽式工作流？
+R5a9222305134 [theory #7] （追问）如何设计节点之间的输入输出、依赖关系和异常处理？
+R9c2cc45a2594 [theory #8] 介绍一下 Agent 的核心执行范式，包括 ReAct、Plan-and-Execute 等。
+R3b1613638cd5 [theory #9] （追问）不同范式的执行流程有什么区别？
+R203a0462836f [theory #10] （追问）分别适用于哪些业务场景？
+Rd04b1834419c [theory #11] 什么是 Agentic Loop？感知、规划、行动和记忆分别承担什么职责？
+R9236867d3623 [theory #12] （追问）Agent 如何判断当前任务已经完成？
+R5db594eec754 [theory #13] （追问）如何设计最大执行步数、超时和其他终止条件，避免陷入死循环？
+Rcaad940a54d6 [theory #14] 什么是 Function Calling？完整的工具调用流程是什么？
+Re91a314d3722 [theory #15] （追问）如何设计 Tool 的 description，提高模型选择工具和生成调用参数的准确率？
+R1a37913b58b6 [theory #16] （追问）工具调用失败后如何处理？如何设计重试、降级和参数修正机制？
+Rdf1463addf26 [theory #17] 什么是 MCP？与 Function Calling 的区别是什么？
+R7982846057d3 [theory #18] （追问）MCP 主要解决什么问题？
+Radde427ec0fd [theory #19] （追问）MCP 的优势和局限性分别是什么？
+R52a799dd7785 [theory #20] 当 Agent 接入大量工具时，如何避免工具描述占用过多上下文？
+Rdca3f58c94f7 [theory #21] （追问）如何实现工具的动态发现、筛选和按需加载？
+Rbf7204cee4f0 [theory #22] （追问）如何控制工具调用成本，并保证调用的准确性和安全性？
+Rf3b8b4eeced9 [theory #23] Agent 的上下文管理应该如何设计？
+R3631d984b066 [theory #24] （追问）Working Memory、短期记忆和长期记忆有什么区别？
+R51493c95191c [theory #25] （追问）如何决定哪些信息需要保留、压缩或淘汰？
+R65bafb63eb8c [theory #26] （追问）当对话历史过长、超出模型上下文窗口时，如何处理？
+Rad8f179671ff [theory #27] 如何设计 Agent 的记忆机制，使其能够在多轮交互中记住关键信息？
+Rdfc0fe550b35 [theory #28] （追问）如何实现记忆的存储、检索和更新？
+R37f5ef859365 [theory #29] （追问）如何避免过期信息或错误记忆影响后续的决策？
+Rbdc454b0be6f [theory #30] 如何解决 Agent 执行过程中的幻觉问题？
+R6b2d2b2d8410 [theory #31] （追问）如何通过结果校验、反思机制和外部工具验证降低错误率？
+Ree0346db4eca [theory #32] （追问）如何判断模型生成的结果是否可信？
+Rd4de6391c203 [theory #33] 介绍一下 RAG 的核心流程。
+R4fe3dcec32a5 [theory #34] （追问）文档切片 Chunking 有哪些策略？如何选择合适的切片粒度？
+R4a1f7e684d9e [theory #35] （追问）什么是 Query Rewrite？什么场景下需要对用户问题进行改写？
+Rf7f10d2b0d96 [theory #36] （追问）Rerank 的作用是什么？为什么需要在初步检索后进行重排序？
+R06a9345f5adc [theory #37] 当 RAG 检索结果与模型自身知识存在冲突时，应该如何处理？
+Re1ab2f2c380a [theory #38] （追问）如何确定信息的优先级和可信度？
+Rd8e3332dc486 [theory #39] （追问）如何降低检索内容不准或过时带来的影响？
+R80f8dc93c0ee [theory #40] 如何设计 Agent 的 System Prompt？
+Rbaab7ecf0155 [theory #41] （追问）System Prompt 应包含哪些关键信息？
+R3d52267222e5 [theory #42] （追问）如何通过 Few-shot 提升模型输出稳定性？
+R777d7aefc590 [theory #43] （追问）如何使用 CoT 改善复杂任务推理表现？
+Rcb4a585065e3 [theory #44] （追问）如何通过格式约束、Schema 校验和反例提示提升输出的鲁棒性？
+R57a18289edad [theory #45] （追问）当模型输出格式不符合要求时，如何进行纠错和重试？
+R8a519eee5eb1 [theory #46] 什么场景适合使用 Multi-Agent？为什么不直接使用单 Agent？
+R7facaf64b808 [theory #47] （追问）多 Agent 相比单 Agent 会引入哪些额外成本和复杂性？
+Rda9f6ac8b207 [theory #48] （追问）如何判断任务是否有必要拆分成多个 Agent？
+Rbcf611083a10 [theory #49] 如果采用 Multi-Agent 架构，应该如何进行角色划分？
+R525ba2b62729 [theory #50] （追问）如何设计多个 Agent 之间的任务分配和协作流程？
+R8b7b74daba82 [theory #51] （追问）Agent 之间如何传递消息、共享状态和同步执行结果？
+R66dd1a3571ce [theory #52] （追问）如何处理多个 Agent 之间的意见冲突？
+Rf9c43aaa5c5c [theory #53] 如何避免多个 Agent 协作时出现幻觉放大和错误传播？
+R4cff30347091 [theory #54] （追问）如何设计交叉验证机制？
+R154525de57ab [theory #55] （追问）如何保证共享状态的一致性，避免重复执行和无效协作？
+R9f362020502f [theory #56] 设计一个自动化 AI 内容创作 Agent，能够完成从需求理解、内容生成到结果交付的完整流程，整体架构如何设计？
+R6e43687b1c35 [theory #57] （追问）核心模块和执行节点应该如何划分？
+Rd304d18ae13b [theory #58] （追问）如何设计任务状态流转、失败重试和人工审核机制？
+R3bc790fbce82 [theory #59] 对于需要长期保持角色设定、视觉风格和内容连续性的生成任务，应该如何设计一致性保障方案？
+Rd0e7b084d0f6 [theory #60] （追问）应该如何管理角色设定、历史剧情以及全局约束？
+R5d34721d383a [theory #61] （追问）如何利用结构化状态、参考素材和结果校验降低前后不一致的问题？
+R0c6aee0c74da [theory #62] 如何设计一个能够根据用户行为持续调整策略的游戏 Agent？
+R5853a36f0e53 [theory #63] （追问）如何采集和分析用户行为？
+R951c2e9b3289 [theory #64] （追问）应该如何根据用户历史行为动态调整决策策略？
+R54dfe9dfbda8 [theory #65] （追问）如何避免策略调整过于频繁，从而影响用户体验？
+Rd79b9f3bfed5 [theory #66] 如何评估一个 Agent 的实际效果？
+R5b174c51ca24 [theory #67] （追问）除了任务成功率，还应该关注哪些指标？
+Rb62edbf3bdbb [theory #68] （追问）如何设计实验评估生成质量、任务完成效率和用户体验？
+R036ff10da27b [theory #69] （追问）如何区分 Agent 能力提升与单纯增加任务难度或执行成本？
+R83443b2d01d6 [theory #70] 如果需要快速上线一个 Agent MVP，应该保留哪些核心功能？
+Rb67fd85812e2 [theory #71] （追问）如何根据业务价值、开发成本和实现难度进行功能取舍？
+Rb639d7023e9b [theory #72] （追问）哪些能力应该优先实现，哪些可以在后续迭代中完善？
+R8d0c6df82aba [theory #73] 当用户反馈 Agent 表现不符合预期、无法正确完成任务时，应该如何定位问题？
+Rbf826cbc87c1 [theory #74] （追问）如何判断问题来自 Prompt、模型能力、上下文、工具调用还是任务规划？
+R0f1d035394f5 [theory #75] （追问）如何通过执行轨迹和中间结果定位具体的失败节点？
+R1ffc86299059 [theory #76] （追问）如何建立问题复现、效果评估和持续优化的闭环？
+
+== post 6ae460a7000000001100eab6 | agent | 淘天 | AI Agent 应用研发（全栈） | 2026-10-30 | 3
+   标题: 阿里淘天AI Agent全栈开发一面面经（2026）
+R167d70c2dd0d [theory #1] ReAct 和 Plan-and-Execute 两种模式的区别是什么？你项目里怎么选？各自优缺点是什么，什么时候混合使用？
+R198ee29da6af [theory #2] CoT 是不是一定能提升效果？有什么负面问题？token 成本、延迟怎么权衡？
+R22e36f9ded0c [theory #3] KV Cache 是什么？为什么能加速推理？
+R9088b9207002 [theory #4] Temperature、TopP 参数在 Agent 工具调用场景一般怎么调？为什么工具调用不能开太高 temperature？
+R332ef1de8294 [theory #5] 讲下 RAG 常见的失败 case：检索到相关文档但是回答错、召回无关文档、query 歧义，分别怎么优化？
+Raad531803387 [theory #6] 简单区分 Workflow 和 Agent：带工具调用的固定流程算不算 Agent？
+R4ba33c62c772 [theory #7] 如果上线之后，Agent 调用工具成功率暴跌，你排查思路是什么？从哪几层开始定位（模型侧/编排侧/工具服务侧/权限侧）？
+R6fbf783b2e69 [theory #8] 电商场景，用户问价格、优惠券，工具接口偶尔超时，怎么设计降级和兜底？能不能直接让大模型瞎猜？
+   [项目] 电商导购 Agent（agent:6ae460a7000000001100eab6:project:0）
+   背景: 电商知识库 RAG + 工具调用导购 Agent，使用 LangGraph 编排。
+R1e8572ac19f9 [project #1] 你这个项目是 demo 还是跑过小流量？核心解决业务什么痛点？
+Ra57a325557c0 [project #2] 你这个导购 Agent 链路是什么？每一层你做了哪些优化？  追问← R1e8572ac19f9
+R56908af6455c [project #3] 你用了 LangGraph，讲下你节点怎么划分？State 里面存什么？什么时候做持久化？  追问← Ra57a325557c0
+Rd752b82ade2a [project #4] 为什么选 LangGraph 而不是自己写编排？有没有遇到过循环死跑、空转的情况？怎么限制最大迭代轮次？  追问← R56908af6455c
+R95c94cc7bdf8 [project #5] 项目里 RAG 是怎么做的？电商商品文本、规格、活动文案混杂，chunk 策略怎么设计？纯固定窗口切分有什么问题？
+R10afc80ee640 [project #6] 召回之后做了重排吗？用的什么方案？线上怎么判断召回是好还是坏？你有哪些评估指标？  追问← R95c94cc7bdf8
+Rc91bdcbeb9b0 [project #7] 幻觉问题你怎么控？除了 prompt 约束，工程层面做了哪些校验？召回文档和输出结果的引用溯源怎么做？
+R46566c0aaf60 [project #8] 工具调用：Function Calling 经常参数错、格式乱，你怎么处理重试和校验？有没有做工具的权限隔离、沙箱？
+Ra2fa17039294 [project #9] （追问）同一个会话多轮调用多个工具，工具之间数据冲突怎么办？  追问← R46566c0aaf60
+Rfa4ec303d018 [project #10] 记忆分层你怎么设计？短期、会话、长期记忆分别存在哪里？Redis、向量库分别什么时候用？会话上下文太长 token 超限怎么压缩、摘要、遗忘？
+R0dcc0bdc5490 [project #11] 有没有做链路观测？Trace 埋哪些关键节点？线上 badcase 怎么回流迭代？
+R26335d61fd7c [theory #1] 限流怎么实现？令牌桶、漏桶区别是什么？电商高并发导购 Agent 接口适合哪一种？
+Rd3c8d640cded [theory #2] Redis 大 key 问题，你怎么排查、拆分？会话记录存在 Redis，量大之后有什么隐患？
+R50831efee301 [theory #3] MySQL 索引：联合索引的最左匹配原则（简单场景题）。
+R74bdc9e6cd56 [coding #1] 手撕算法：合并区间（现场白板写，要求考虑边界：空数组、重叠、包含）。
+
+== post 6a00a7740000000007013726 | agent | 淘天 | AI 应用开发 | 2026-05-10 | 3
+   标题: 淘天-ai应用开发-二面
+   [项目] Agent 项目（agent:6a00a7740000000007013726:project:0）
+   背景: 未提供
+R502694312799 [project #1] Agent 项目的开发背景及核心功能是什么？
+R5d1ec0c95d3f [project #2] Agent 的完整技术链路是怎么样的？使用反馈如何？你觉得和市面上的 AI 相比存在哪些优势、不足及改进方向？  追问← R502694312799
+R0915f328c4b0 [project #3] 如何从 Skill 升级为 AI Agent？关键设计是什么？  追问← R5d1ec0c95d3f
+Rc6cf858039ea [theory #1] 海量数据场景下的数据库优化思路是什么（分库分表、缓存策略）？
+R04732e229dab [theory #2] 如何解决项目中涉及的隐私安全保障措施？
+
+== post 6a5f950e00000000060121ce | agent | AI 应用开发 | 2026-07-21 | 3
+   标题: AI 应用开发一天四面面经
+R25aaa106aba0 [theory #1] Agent 的整体执行链路是怎样的？
+R7be3ffae709e [theory #2] execCtx 如何设计？
+R79c407b2ac0b [theory #3] 持久化事件流是怎么实现的？
+R63f664a1c8f3 [theory #4] checkpoint 是如何设计的？
+R04cf5972b75d [theory #5] 续跑状态机如何设计？
+R847927a770ea [theory #6] resume 执行流程如何保证一致性？
+Rd5bcd8a0a17c [theory #7] Agent 内的中间件链如何设计？
+R9fec3469844a [theory #8] skill 压缩后如何保证不失活？
+Rfa70a057c9a4 [theory #9] stateRewrite 的实现逻辑是什么？
+Rfc2f130ceda9 [theory #10] 沙箱如何设计？
+Re0f9ec9d7f7a [theory #11] 游戏平台的主 Agent 如何拿到子 Agent 返回的结果？
+Rc64aa98668c8 [theory #12] 这个拓扑如何设计？
+R45e58d0502a2 [theory #13] 子 Agent 之间的通信如何实现？
+Rce61d059cf2a [theory #14] Checkpoint 如何设计的？
+Rc3017833a181 [theory #15] Resume 执行流程是怎样的？
+Re5df40a84b85 [theory #16] 压缩是怎么做的？
+R2224439ae4ef [theory #17] skill 在整个中间件链中如何维护？
+R9670b21c6f27 [theory #18] MessageList 的 fork 场景会如何做一个好的工程处理？
+R0e8ba1b9cc2c [theory #19] 如何理解 ReAct 中的 loop？
+Rafe4736076d4 [theory #20] ReAct 中如何做异步？
+Rad92c42ee488 [theory #21] 用户请求会调用一个工具跑半个小时，这种情况如何处理？
+R1c555e6244f9 [theory #22] 模型把可调用的工具以一个很大的 JSON 串返回给你，这种方式的局限性是什么？
+R4c58dca54371 [theory #23] 如果子 Agent 调用长时工具，怎么通讯合适？
+R0580faf11998 [theory #24] 主 Agent 如何拿到子 Agent 的对话信息和进度？
+R8b62078f7871 [theory #25] 工具在会话中的隔离是怎么做的？
+R77c342a4e020 [theory #26] session id 传进去会有什么问题？
+Rf59148fe10f6 [theory #27] Tool 不考虑 session 可以吗？
+R893d8ada82b9 [theory #28] 从代码耦合的角度分析这个 Tool 的隔离设计。
+Rbb88c4c75912 [theory #29] 有什么办法让有状态的 Tool 只执行一次？
+Refff32a7fe75 [theory #30] skill 的自进化是否有了解？
+R644f95f51728 [theory #31] Hermes 如何实现这个自进化？
+R22212f8947e7 [theory #32] 是否有更好的自进化方案？
+   [项目] 犀牛鸟开源项目（agent:6a5f950e00000000060121ce:project:0）
+   背景: 未提供
+Rb52ac90e6334 [project #1] 去年犀牛鸟开源负责了哪些实现？
+Rc71bcf8d33a8 [theory #1] Redis Stream 断线重连怎么做？
+R35ad68b9eebb [theory #2] GET 和 Create 的竞态如何处理？
+R5ebefc14a9c2 [theory #3] 游戏平台的 Redis Pub/Sub 是怎么做的？
+Rae707084947f [theory #4] 使用 Redis Pub/Sub 解决了什么问题？
+Rb5ec34691549 [theory #5] 断线重连怎么做？
+Re6fa303baf3d [theory #6] MySQL 中数据类型有哪些？
+R0beb33a2660c [theory #7] 这些数据类型的适用场景是什么？
+Rc245295b0689 [theory #8] 事务的 ACID 和并发事务问题是什么？
+R12fb999886bb [theory #9] 一个事务中什么时候会出现死锁？
+Rc21ff04cba13 [theory #10] 解决死锁的方案有哪些？
+Re55e1650e486 [theory #11] order 表有 userid 和 createTime 两个索引，（userid，createTime）和（createTime，userid）两种如何选择？
+Rfd43e01b228f [theory #12] Redis 如何实现原子性？
+Rb9d695e00d02 [theory #13] 如果有多条 Redis 命令，如何处理？
+Rd8da6a5ebeae [theory #14] Redis 的管道是什么？
+Re2e6a3219433 [theory #15] 要往 Redis 存几千条数据，想按时间排序，并且性能最优、能快速灵活地删除某一条数据，用什么数据结构存？
+R760cdee848da [theory #16] Redis 的持久化策略有哪些？
+R0084e7a88034 [theory #17] Go 的闭包是什么？
+R3973b8458318 [theory #18] 启动 goroutine 的时候闭包有什么需要注意的地方？
+Rd90880b42628 [theory #19] 在这个 for 循环中有什么好的解决办法吗？
+R1b803334ecb0 [theory #20] Go 1.21 和 1.22 在循环变量作用域上有什么区别？
+R9aed477a8e7e [theory #21] 介绍一下 WaitGroup。
+Rcf7f66b202c4 [theory #22] 如何给每个 goroutine 支持超时控制？
+R97c46c9a2d07 [theory #23] 为什么每个 goroutine 可以派生出新的 ctx？
+R4ed937119a40 [theory #24] ctx 是并发安全的吗？
+R40ade2675353 [theory #25] channel 和 WaitGroup 之间怎么权衡？
+R77aa63e8ee8f [theory #26] WaitGroup 能做的 channel 能不能做？
+R252052b28688 [theory #27] 介绍一下 GMP。
+Re00b982ff0ef [theory #28] P 的数量由什么决定？
+   [项目] 实习项目（backend:6a5f950e00000000060121ce:project:0）
+   背景: 未提供
+R7b9b7b4a5620 [project #1] 实习中 RabbitMQ 是怎么用的？
+R09effcb1427d [project #2] 有没有考虑其他的方案？  追问← R7b9b7b4a5620
+R0e216d179b67 [project #3] 取消信号如何保证不丢失？
+Rf80b1129a9b3 [project #4] eino 中有没有什么没有提供的能力需要自己实现？
+Rcdaa3cb065bc [theory #1] 读写锁有什么好处？
+R6964104752ce [theory #2] 多个 session 调用一个全局变量会不会有什么问题？
+
+== post 6ac8a88d000000001b02c851 | agent | 字节跳动 | AI Agent | 2026-10-09 | 3
+   标题: 字节AI Agent一面凉经
+R719887aa9f4f [theory #1] 对于包含扫描页、参数表、电路图的 PDF，说明处理得到可检索数据的完整流程。
+Re76bf1d549c7 [theory #2] 普通文本 PDF 与扫描 PDF 如何区分，分别如何处理？
+R5466ef67fc84 [theory #3] OCR 拆散参数表后，型号、参数名的对应关系如何处理？回答的证据能否定位回原文？
+R9652d594ebbd [theory #4] 用户查询「耐压至少 100 伏器件」这类场景，仅靠向量相似度是否足够？如何解决？
+R6d4863832ec7 [theory #5] GME、千问三 VL、统一图文向量三个模型各自承担什么角色？
+R72ce28424d07 [theory #6] LoRA 与 DPO 分别优化什么？举实际训练样本的例子。
+R9310c0d4d3f4 [theory #7] LoRA 微调修改哪些网络层？
+R86be585f4141 [theory #8] 微调之后模型通用能力是否会下降？
+R5d1b4a08688c [theory #9] 为什么采用 HNSW + BM25 双路检索方案？
+Rcbd9514178fb [theory #10] 上下文召回率提升的测试方式是什么？
+Rdb04e84e6b43 [theory #11] 测试集的标准答案是否人工标注？
+R4f9d2356dd50 [theory #12] 召回率指标的分子、分母如何定义？
+R6bde4e66f27e [theory #13] Redis 短期记忆与长期向量记忆如何协同配合？
+R61ee0acf14f2 [theory #14] 旧记忆是否会覆盖新事实，如何规避？
+R46632849c0ce [theory #15] 多产品线、多用户之间如何做数据隔离？
+R51ee13cb45ff [theory #16] AI 代码平台中测试/沙箱组件的职责是什么？
+R2de81f0d4d8f [theory #17] 多个 Agent 同时修改同一个文件，如何避免文件冲突？
+R622ca5dead32 [theory #18] 多 Worker 实例争抢同一个任务，如何保证只有一个获得执行权？
+Rba76fb2506ea [theory #19] 是否了解用 Redis 实现分布式锁？
+   [项目] AI 代码平台（agent:6ac8a88d000000001b02c851:project:0）
+   背景: 未提供
+Reab2a3c525ec [project #1] 项目中的 Harness 组件具体负责哪些工作？
+R30ddc2a2f8d3 [theory #1] Redis 使用了哪些数据类型？
+R00252d35e836 [theory #2] MySQL 为什么使用索引？是否了解索引的底层原理？
+   [项目] AI 代码平台后端（ASGI 节点 + Agent Worker 架构）（backend:6ac8a88d000000001b02c851:project:0）
+   背景: 未提供
+R313f223b7565 [project #1] 这个架构里「高并发」的并发含义是什么？
+R09525d30df83 [project #2] 500 个高并发请求如何处理？  追问← R313f223b7565
+Ra82006e61614 [theory #1] 进程、线程、协程三者的区别是什么？
+R71f9279db60f [theory #2] 同一进程下多个线程能否看到同一份全局变量？不同进程中的同名全局变量是否是同一份？
+R358d08628ff8 [theory #3] 两个线程各执行 count++ 一万次，结果是否一定等于 20000？线程安全吗？
+R482b50dc2738 [theory #4] 浏览器输入网址按下回车到页面加载完成，完整过程是什么？HTTPS 相比 HTTP 多了哪些内容？
+R00e33b878846 [theory #5] Web 后端常用的 HTTP 状态码有哪些？
+R1621cd72830f [theory #6] 数组与链表的核心区别是什么（存储、随机访问、增删效率）？
+R037ee327b30c [theory #7] 哈希表根据 key 查找 value 的底层原理是什么？
+R5c40cd7fcb8c [theory #8] Python 浅拷贝和深拷贝的区别是什么？
+R3f37a566d13f [theory #9] Python async 异步接口写成 async 之后，是否就不会阻塞其他请求？
+R73bc0b839a9a [coding #1] 手撕 LeetCode 17：电话号码的字母组合。
+
+== post 6ab0c2670000000036029603 | agent | 小红书 | AI 应用开发 | 2026-09-21 | 3
+   标题: 小红书AI应用开发面经
+Red0363fb1e7b [theory #1] 说一下你对 skill 的作用和理解。
+R126e4b26eadb [theory #2] ReAct 和 Plan-Execute 的区别以及各自的使用场景是什么？
+R4034bd3c5200 [theory #3] 讲一下你对记忆机制的理解。
+Rada0e9f1b309 [theory #4] 讲一下 Claude Code 的架构。
+Re279cd740540 [theory #5] RAG 的切片策略是什么？追问场景题：文档不断更新时知识库怎么维护，如何在海量 chunk 中找出过期、冲突、错误的 chunk 进行更新？
+Rb5fb877840ee [theory #6] 工具调用有哪些方法？
+Rdb82e0886e35 [theory #7] Agent 开发中怎么处理工具调用失败？有哪几种情况，分别怎么处理？
+Rd79d64ae39cb [theory #1] 进程、线程、协程的区别是什么？Python 里为什么多线程处理 CPU 密集型任务效果不好？如果都是 IO 密集型，Python 里异步和多线程用哪个？
+R6c66ee865603 [theory #2] Python 和 C++ 的内存管理机制和垃圾回收是怎样的？
+R66fd793ef160 [coding #1] 手撕：两数之和。追问：全部都是正数时怎么减少复杂度？如果要给出所有可能的组合，数组有重复数字和没有重复数字两种情况分别怎么做？如果提供更大的空间，有没有办法用空间换时间？完全不遍历能不能解决？
+Ra255fce1acaa [coding #2] 手撕：实现一个 retry(fn, max_times=3) 函数，对一个函数重试 3 次，成功则返回结果，达到最大重试次数仍失败则抛异常。
+
+== post 6accf6c7000000001a028f08 | agent | 新凯来 | Agent 应用开发 | 2026-10-12 | 3
+   标题: 新凯来Agent开发一面 10.12
+Rd9e1acc05eb4 [theory #1] 讲一下微调中 LoRA 的原理，以及它的优势。
+R9e2a05722d8d [theory #2] LoRA 的秩是怎么选的？
+Rc0ce20b54e7d [theory #3] 模型训练时发现 GPU 利用率上不去，只有 30%，应该从哪些方面检查把利用率提上去？
+R5c84225d69d5 [theory #4] Agent 中短期记忆与摘要压缩的交界如何判定？
+R78841a3bb8cf [theory #5] LLM 异步摘要压缩失败时，对短期记忆的滑动窗口有什么影响？有什么降级或者容错策略？
+Re8c251f701f7 [theory #1] 介绍一下 Java 的集合。
+Rce32b004c5b9 [theory #2] 如果一个 Java 程序运行起来卡顿，应该怎么做 JVM 调优？
+R20d7c0e2db14 [coding #1] 手撕 LeetCode 29：两数相除。
+
+== post 6a394efc000000000803f0e8 | agent | 美团 | AI Agent 开发 | 2026-06-22 | 3
+   标题: 美团  AI Agent开发  二面面经
+Rd369b05bfdf1 [theory #1] 什么是语义分片？如何判断在哪里把文章切分？
+R568ab374a05f [theory #2] 了解 Graph RAG 吗？相比于向量检索，它在处理复杂知识关联时有什么优势？
+R24220b017a3f [theory #3] 你了解过 Lost in the Middle 现象吗？你们在检索流程里是怎么处理这种问题的？
+Rc68c64d35df7 [theory #4] 查询重写有什么方法？怎么把用户提问改成更容易被检索的形式？
+Rf7e8584e8cdc [theory #5] 讲一下 Plan-and-Solve 的流程，在处理复杂长任务时和 ReAct 有什么区别？
+Rb0b188690024 [theory #6] 怎么实现多工具并行调用？在代码里怎么控制多个 API 并发执行，并将执行结果一次性返回给模型？
+R5c4f34c4aa06 [theory #7] 随着对话轮数变多，上下文很容易超限，你一般怎么做记忆压缩？
+R303c135a44fd [theory #8] 在什么情况下应该把一个复杂的单体 Agent 拆分成多个专门的多 Agent 协同？拆分的边界是什么？
+Rd92354391a8b [theory #9] 什么是语义路由？在进入 Agent 复杂决策前，怎么用它来快速做意图分流？
+R101c505a59ce [theory #10] 怎么自动评估 Agent 的执行轨迹？如果 Agent 在工具调用里卡在死循环，你怎么在系统里监控并解决？
+   [项目] 工业图纸手写批注提取与规范检索系统（agent:6a394efc000000000803f0e8:project:0）
+   背景: 工业图纸上会有手写批注，这类非结构化的图片信息需要高精度提取；工业规范每天都在更新，系统使用向量数据库做检索。
+Rcabce2a38ef1 [project #1] 这类非结构化的图片信息你是怎么高精提取的？
+Rac19a2b6a877 [project #2] 如果工业规范每天都在更新，你的向量数据库是怎么做增量同步的？
+Rfad05c8dfbf7 [project #3] 在你的系统里，如果检索到的老版文档和新版文档规范冲突，你怎么做过滤？  追问← Rac19a2b6a877
+   [项目] 心理咨询 Agent（agent:6a394efc000000000803f0e8:project:1）
+   背景: 未提供
+Rb5d8a805fd83 [project #1] 如果用户在心理咨询聊天时突然切换话题，你的状态机怎么做上下文切换？
+R53a9daf1f5f0 [project #2] 高并发场景下，你是怎么把 Agent 的状态数据持久化，来保证服务不丢失会话？
+Rdbbe25c1ccfb [project #3] 如何利用分类模型在输入端做实时预警拦截？
+R007ec045fed1 [theory #1] 大模型 API 经常会触发限流，你用了什么工程手段去处理高并发下的限流？
+R4441cdc70f1a [theory #2] 多智能体并发向共享内存写入状态时，如何设计分布式锁防止出现状态冲突？
+
+== post 6a677c95000000001302f0fb | agent | 淘天 | AI Agent | 2026-07-27 | 3
+   标题: 淘天AI Agent一面
+R5bf32aa932e0 [theory #1] 没有 MCP 之前，大模型调工具的流程是怎样的？
+Rf65d6c192b72 [theory #2] MCP 有什么坑或者短板？
+R6c25ccdfd940 [theory #3] MCP 的返回结果能不能流式？
+   [项目] 多 Agent 主子架构项目（LangGraph + FastAPI + Qwen）（agent:6a677c95000000001302f0fb:project:0）
+   背景: 项目为多 Agent 主子架构：主管 Agent 统一调度搜索、代码、分析等子 Agent，同级 Agent 不直接通信；使用 LangGraph 图状态机、FastAPI + SSE 做流式输出，模型为 Qwen2.5-72B-Instruct 并通过阿里云 API 调用；RAG 采用 BM25 + 向量混合检索，工具以 MCP 形式接入。
+R9de62c4c2c7e [project #1] 多阶段 RAG 里 BM25 加向量混合检索，两种结果怎么合并的？实际提升在哪？
+R2bfe76dc3c39 [project #2] PDF 扫描件、OCR、表格结构化这些，踩过坑没？
+R944c94aa733a [project #3] 识别准确率能做到多少？  追问← R2bfe76dc3c39
+R38b5d86e0bb3 [project #4] State 和 Checkpoint 怎么搞的？多个 Agent 一块跑，状态不会互相覆盖吗？
+R4a98a8e307f7 [project #5] State 全局管理怎么做的？  追问← R38b5d86e0bb3
+Rb1d1c94b2260 [project #6] Choice 接口包成 MCP 工具，标准接口怎么设计？兼容性有问题吗？
+Re6455a763a46 [project #7] 现场举一个你项目里的 MCP 工具例子，入参出参怎么定义的？  追问← Rb1d1c94b2260
+Rce2e54934286 [project #8] 你项目是多 Agent 主子架构吗？
+Rbb361f5243fa [project #9] 一次会话 token 大概多少？有没有爆过上下文窗口？  追问← Rce2e54934286
+R272dc3b3defb [project #10] 用的什么模型？Qwen 是吧，哪个版本？  追问← Rce2e54934286
+Ra90dcf4287a3 [project #11] 子任务挂了，比如数据抓回来是空的，工作流怎么重试或降级？
+Re14c3b2c7916 [project #12] FastAPI 加 SSE 做流式，LangGraph 图状态机里怎么抓到每个节点的结果实时推给前端？
+R21fe70a72769 [project #13] 为什么选 LangGraph 而不直接用 LangChain？
+
+== post 6aabb8e2000000002802deff | agent | 字节跳动 | AI Agent 研发工程师 - AI 算力基础设施 | 2026-09-17 | 3
+   标题: 字节跳动Agent研发工程师基础设施27面经
+R2e109ba8e303 [theory #1] 什么是 Agent Loop？
+Re29f7a9d0726 [theory #2] 构造一个 Agent Loop 主要需要哪些模块？
+R59a845a99fc9 [theory #3] Agent Harness 最重要需要解决的问题是什么？
+Rf081049a7c8f [theory #4] 你了解哪些 Agent 开发框架？
+R0c4485a7b0fe [theory #5] LangChain 和 LangGraph 有什么区别和关联？
+Rd7908d3935b6 [theory #6] 使用 LangChain 构建 Agent 时主要有哪些模块？
+R67cd0228bf80 [theory #7] Agent Memory 通常如何分类？
+Rf00ee0c22b5a [theory #8] 对 MCP 了解多少？
+Rc75038bb6a92 [theory #9] MCP 主要解决什么问题？
+Re723ca643681 [theory #10] 是否了解 Skill？
+Rab93e31849b8 [theory #11] 对 E2B 了解多少？
+R369e7e77a04c [theory #12] 是否使用过 E2B SDK 或类似的 Sandbox 方案？
+Rfd15195a95f9 [theory #1] MySQL 有哪四种事务隔离级别？
+R6fd0b4e860e9 [theory #2] MySQL 从逻辑角度可以分为哪些索引类型？
+Re15e5fb25010 [theory #3] 唯一索引是否允许插入多个 NULL？
+Rb5d8bafc182c [theory #4] 哪些场景会导致索引失效？
+Rc5372508df74 [theory #5] 联合索引在哪些场景下会失效？
+R0393436b3357 [coding #1] 手撕 LRU Cache，写完之后介绍整体解题思路，并追问：为什么要同时使用哈希表和双向链表？get / put 为什么能做到 O(1)？如何维护最近使用顺序？容量满了以后淘汰哪个节点？更新已有 key 时应该怎么处理？
+
+== post 6ad82cec0000000033011965 | agent | 携程 | Agent | 2026-10-21 | 3
+   标题: 携程 agent一面面经
+R811f7a805025 [theory #1] 如何向完全不懂技术的人解释 RAG？
+Ra72530744e4c [theory #2] RAG 检索出了很多文档，但最终回答质量仍然很差，如何逐层排查？
+R3b8fe6de9c3f [theory #3] 什么是余弦相似度？它在 RAG 中起什么作用？
+R3b3af2912f7c [theory #4] 什么是 Embedding？为什么文本需要向量化？
+R2ee693ace1f4 [theory #5] 文档为什么要切片？chunk size 和 overlap 如何确定？
+Rea89bcfaf956 [theory #6] Top-K 过大会对生成质量产生什么影响？
+R0581f46c7ff9 [theory #7] 为什么初筛召回后还需要 Rerank？

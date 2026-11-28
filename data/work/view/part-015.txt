@@ -1,0 +1,427 @@
+# part-015.md  输入指纹 acec94aedacc
+格式：R编号 [类型] 原文（→ 追问 R编号 / 项目背景）
+
+
+== post 6ae3222f00000000070164c9 | agent | 腾讯 | AI 全栈开发（日常实习） | 2026-10-29 | 3
+   标题: 腾讯AI全栈开发 日常实习 面经
+Rd96bf9000a82 [theory #1] Agent 和 Skill 有什么差别？
+Rfbc366b34974 [theory #2] Skill 内部的结构是怎样的？
+R0881658264a2 [theory #3] 对 harness 工具的了解有多少？平时用哪些比较多？
+R0c0fa56e7f56 [theory #4] 对 CC 的中转站了解吗？它主要传输的数据结构是什么？
+Rcb4d7bfa88ac [theory #5] 中转站常见的错误码和对应的原因是什么？
+R1804a3ba7c82 [theory #6] 描述一下 Agent Loop 的循环过程。
+   [项目] 项目（原文未给出名称）（agent:6ae3222f00000000070164c9:project:0）
+   背景: 未提供
+R55f8d591c7d6 [project #1] 选一个你觉得最贴合岗位的项目讲讲。
+R11884f5e63ff [project #2] 项目的输出是什么？数据的字段怎么分析？提效的量化是怎么计算的？  追问← R55f8d591c7d6
+
+== post 6ac89ac90000000015006b6d | agent | 虾皮 | 研发岗 | 2026-10-09 | 3
+   标题: 27秋招虾皮一二面面经，研发岗
+Ra6bcb84a24a6 [theory #1] MCP 是什么？
+Rd1c406703731 [theory #2] Function Call 是什么？
+R8cad1698a16a [theory #3] 用过哪些 MCP Server？怎么用的？
+R8b112fcabcae [theory #1] 数据库主从分离是怎么做的？
+R9317f257e638 [theory #2] Redis 和 MySQL 的数据一致性怎么保证？
+R5689aed6eac6 [theory #1] 操作系统的页管理是怎样的？物理地址和虚拟地址如何映射？
+R0344354e33ee [theory #2] 进程、线程和协程的区别是什么？多线程如何保持原子性和一致性？分布式锁怎么用？
+Rd3d9183f9a29 [theory #3] 快速排序怎么做的？时间复杂度是多少？
+R76a0834cef11 [theory #4] TCP 和 UDP 的区别是什么？
+Rdb653a424f30 [theory #5] 从打开一个网页到页面展示发生了哪些事情？HTTPS 在其中起什么作用？
+Rf40e847e319e [theory #6] 接口调用用的是 IP 还是域名？
+Rabf2405ee305 [theory #7] 如果要维护一个数组中前 k 小的元素，用什么数据结构？大根堆怎么用？
+
+== post 6ad6ef8d000000002f030b93 | agent | 美团 | 后端开发（Agent） | 2026-10-20 | 3
+   标题: 美团27届秋招后端开发Agent一面面经
+Rae3d7d8f3a6f [theory #1] 这里说的「召回」，具体召回的是什么？
+Ree6b1ab55ef0 [theory #2] 检索评测的数据是怎么准备的？
+R066b8ce8601e [theory #3] 结果由大模型打分时，人工和业务方怎么参与？
+R442afb648bdd [theory #4] 评分标准如何对齐？怎么判断模型打分可以使用？
+R75a1e73b0519 [theory #5] 如何遍历不同检索策略和参数，找到更合适的组合？
+R68fe995f760d [theory #6] Agentic RAG 如何判断是否检索、选择策略，并决定什么时候停止？
+R6148d2754e2f [theory #7] 它和固定 workflow 或 skill 的区别是什么？
+Ra092813f549f [theory #8] 设计稿配合 MCP 和大模型生成前端页面，这套流程怎么用？
+Rf9be426265e0 [theory #9] 为什么会新开一个窗口 review 方案？
+R219dcf0c7818 [theory #10] AI 写代码时遇到过哪些问题？怎么处理过度设计和需求误解？
+Rd23563b98417 [theory #11] 多人一起用 AI 开发时，如何避免代码互相覆盖？
+R4aa4d012414e [theory #12] 选一个最近关注的 Agent 框架或项目，介绍它的核心思路。
+R8499b59b28d6 [theory #13] 读源码后，怎么理解 tool、skill 和子 Agent 的调度？
+R025bb40fc1e9 [theory #14] 你想做的多窗口 AI 开发协作工具是什么思路？
+   [项目] 知识库项目（agent:6ad6ef8d000000002f030b93:project:0）
+   背景: 最近一段实习中的知识库项目：文档需要经过上传、切分、向量化后才能被检索，系统支持多种检索方式，并涉及 ES 与专门的向量数据库。
+Rf4ce70449e23 [project #1] 介绍一下最近一段实习里的知识库项目。
+R691e995a70e4 [project #2] 整个系统的架构和数据流是怎样的？  追问← Rf4ce70449e23
+R47a554c0a768 [project #3] 团队负责哪些部分？你个人主要负责什么？
+Rf3f0c15c1096 [project #4] 一份文档从上传、切分、向量化到可以检索，完整链路是什么？  追问← R691e995a70e4
+Rd2fb9e4f9194 [project #5] 系统支持哪些检索方式？各自用在什么场景？  追问← Rf3f0c15c1096
+R5a31f7904afc [project #6] 为什么要引入专门的向量数据库？  追问← Rd2fb9e4f9194
+R6be9da872ce8 [project #7] ES 和向量数据库是同时使用，还是根据业务场景选择？  追问← R5a31f7904afc
+Rb64f1bcefe4c [project #8] 选型时如何比较成本、查询耗时和扩展能力？  追问← R6be9da872ce8
+Rb9393849043c [project #9] 怎么通过压测或测算判断原方案的边界？  追问← Rb64f1bcefe4c
+Radeb4f50145e [project #10] 图片向量和商品属性分别怎么存？属性过滤怎么做？
+R3cc76877f361 [project #11] 向量数据库如何接入现有平台？
+Rb1777877d131 [theory #1] 场景题：并发查询多个供应商，最多等 1 秒，如何返回已经拿到的结果？
+Ra78e6b42f421 [theory #2] 如何让请求在「全部完成」和「等待 1 秒」两个条件中先到者触发返回？
+R5ea957023963 [theory #3] 线程池、异步回调、并发容器和 JUC 组件应该怎么配合？
+R180c8bc96533 [theory #4] 主请求已经返回后，慢供应商的结果如何继续处理和保存？
+R316260ec104f [theory #1] 项目怎么测试？有没有自动化测试？上线前怎么保证质量？
+R8be969a8353c [coding #1] 算法题：两个超长数字字符串相加，不能直接转成整数；如何处理双指针、进位以及两个字符串长度不同的情况？
+
+== post 6a210a930000000022015585 | agent | 美团 | 软件开发实习生（后端方向） | 2026-06-04 | 3
+   标题: 美团软件开发实习生（后端方向）面经
+R6d4461533b0e [theory #1] MCP 协议是否了解？大概讲一下。
+R3fc7f18c2305 [theory #2] 追问：为什么其他协议（如 HTTP、WebSocket）不合适？
+R81a41335ff18 [theory #3] 现在各大平台都在部署智能客服，你认为智能客服目前有哪些不足？针对这些不足，让你设计一个智能客服系统的话会做哪些改进？
+R2b0f159b9589 [theory #1] 场景题：马上到 618 大促，面对巨大流量，如果你负责后端数据库管理，会提出哪些方法来避免出现问题？
+Rff100815d0e4 [theory #1] 什么是 CLI？怎么使用？优势是什么？
+
+== post 6a088d8c0000000036000461 | agent | 快手 | Java 开发（暑期实习） | 2026-05-16 | 3
+   标题: 快手暑期java二面面经
+R0493efa6ddb5 [theory #1] 千问大模型 32B 中的 32B 指的是什么？
+Re09a18111970 [theory #1] Redis + Token 登录是怎么做的？讲一讲。
+Rf33f422fe3e1 [theory #2] MySQL 的隔离级别有哪些？
+R7d652ccf7942 [theory #3] MVCC 解决了什么问题？什么时候 MVCC 不起作用、需要加锁？
+R9af5642c82bf [theory #4] 项目中 MySQL 用的是什么隔离级别？
+R8fcb1b21b19d [theory #5] 聚簇索引和非聚簇索引有什么区别？
+Rc3eaced038b4 [theory #6] 如何设置主键索引？
+Re17e268a6ac3 [theory #7] 乐观锁和悲观锁讲一讲。
+Rf50e846ffb22 [theory #8] synchronized 和 ReentrantLock 有什么区别？
+R5997d668e3e4 [theory #9] 了解 Java 17 的新特性吗？ZGC 和 G1 有什么区别？
+R8cedde78d52c [coding #1] 手撕：最长递增子序列。
+
+== post 6aa15148000000002803881f | agent | 2026-09-09 | 3
+   标题: 28届AI硕士日常实习面经呕心沥血自用版
+R13415d11f5f3 [theory #1] VLA 和 WAM 范式有什么区别？
+R0a421d690eaa [theory #2] 当前 VLA 范式可能存在的问题有哪些，如何改进？
+R2f184091da4d [theory #3] Qwen VL 和 Intern VL 有什么区别？
+Re39565b43bc7 [theory #4] VLM 中压缩视觉 token 的思路是什么？
+Rd1c10fb58f51 [theory #5] 场景题：设计一个用于视频创作的 Agent，可以调用商用闭源模型，设计细节怎么做？
+Rd908fddd2406 [theory #6] 针对一个长视频输入场景，如何压缩视觉 token（推理侧、结构侧和训练侧）？
+Rfe220852cf09 [theory #7] 如何对齐模型在不同帧率视频中的理解能力？
+R831cd1240133 [theory #8] 如何改进 Attention 的计算复杂度？
+R1f9f8ac94276 [theory #9] 训练数据中序列长短不一，导致每个 batch 中出现大量 pad token，造成算力浪费，如何改进？
+R00097b1e591a [theory #10] Agentic RL 和 for reasoning RL 有什么区别？
+Rc70f16c2eeef [theory #11] 场景题：设计一个用于出行的 Agent，如何考虑场景的实时变化？
+R00682772d8af [theory #12] GRPO 和 PPO 有什么区别？在 Agent 场景下，GRPO 能代替 PPO 吗，为什么？
+Rfe4f97437ffb [theory #13] GRPO 的改进有哪些（Dr. GRPO、DAPO、GSPO）？
+Rda33dd58d04f [theory #14] DAPO 的主要改进有哪些？需要加 KL 约束吗？对于有 KL 约束的场景，如何鼓励模型进行探索（动态 ref model）？
+R569c5769fa10 [theory #15] 了解 ReAct 之外的智能体编排框架吗？
+R5a83f8a70b25 [theory #16] 对于智能体，LLM 需要启用 Reasoning 格式吗？没有 CoT 时会不会更省 token？
+R67a89d29fa3d [theory #17] 场景题：设计具身场景下的视频生成 Agent，如何编码，如何检查数据质量？
+R7b5660960d80 [theory #18] 对于 VQA，DAPO 和 GSPO 会比 GRPO 更好吗？请从项目场景分析。
+R65e8e82e8b37 [theory #19] DAPO 改进了什么？
+Raa200141da61 [theory #20] RL 训练时有没有观测到熵塌缩现象，怎么缓解？
+R733c22a9db88 [theory #21] 怎么定义 RL 中的 Reward Hacking 问题？怎么发现和解决？
+Rd803a93ad3f5 [theory #22] Verifiable Reward 的场景下会发生 Reward Hacking 吗，怎么缓解？
+Rabf31377cdc0 [theory #23] 怎么判断 Reasoning 是有用的？
+R3be7f132f0b1 [theory #24] 目前主流模型的后训练范式是怎样的，具体怎么实现？
+R453dd011e26e [theory #25] 项目中 RL 的实现细节是怎样的，奖励函数设计是否合理？
+Rda98a7ca4d0a [theory #26] 对于一个视觉-语言分类任务，有必要引入 CoT 吗？怎么论证 CoT 的必要性？
+Rd3b972f5f6c4 [theory #27] 怎么证明使用 GRPO 激发 CoT 的收益？
+R9aaa6767f723 [theory #28] 对于一个搜索场景的相关性任务，进行 pairwise 的模型训练，怎么处理正逆序数据以及等序数据？loss 怎么设计？
+Rdcfcfa76169b [theory #29] 设计一个完整的搜索链路，包含粗排和精排，粗排怎么实现？精排怎么实现？
+Rf26a1fdcebf6 [theory #30] 如何保证粗排能得到用户想要的内容？怎么设计冗余？
+R6d29861aed4a [theory #31] 如何验证整套系统的收益？对搜索场景采取哪些用户指标来评价用户满意度（点击率、停留时间等）？停留时间越长越好吗？
+R8ef5fb3e7c78 [theory #32] 相关性建模和用户偏好建模有哪些区别？
+R2470d4ff9f37 [theory #33] 场景题：设计一个用于视频创作的 Agent，如何评估视频生成的创意性？
+R1072771eedab [theory #34] RLFT 训练中过于稀疏的奖励信号可能导致什么问题？
+R36a7cf5b043d [theory #35] 如何缓解熵坍塌和熵爆炸？
+R8c7547ca177d [theory #36] 场景题：图图对齐与视觉实体匹配模型的训练思路、训练框架和数据构建思路是怎样的？
+R411e667457be [theory #1] 智力题：四条长度总和为 1 米的线段，组成四边形的概率是多少？
+R8e9f87b723ab [theory #2] 智力题：一个不均衡的硬币，如何构建公平事件？
+R342749a8b36d [coding #1] 手撕：实现一个二叉树的磁盘存储与读取（前序遍历将二叉树转为字符串，再从字符串恢复二叉树）。
+Ra737465aba18 [coding #2] 手撕 MHA（多头注意力机制）。
+Rfcee62164ea5 [coding #3] 手撕两数之和。
+Rdb54fd8b863e [coding #4] 手撕岛屿数量。
+R9af560887250 [coding #5] 手撕字符串解码。
+
+== post 6aafc4080000000028003d25 | agent | 拼多多 | 服务端开发 | 2026-09-20 | 3
+   标题: 拼多多-服务端开发-秋招一面面经
+R8b78fead4d9e [theory #1] 用户点击停止生成，后端如何及时终止 LLM 推理、释放 GPU/CPU 资源？
+R1dfd86318b15 [theory #2] 后端怎么减少停止推理、减少资源浪费？
+R68a3645b9077 [theory #3] 流式返回时，有办法插入非文本事件吗？
+R5c728f4cb3c5 [theory #4] Agent 的反思机制有做从执行失败中不断学习的策略吗？从哪些方面去实现？
+Rf2adc0f43842 [theory #5] Transformer 里面 QKV 的作用是什么？
+R4f7624c3a4b3 [theory #6] 讲讲缩放点积注意力。
+R53ba91306e5a [theory #7] 在数学上怎么表达编码器和解码器的前馈神经网络？讲一下数学模型。
+Rf9cb1e216817 [theory #8] Transformer 中为什么要用 Dropout？
+Race7fa36d771 [theory #9] RAG 怎么避免检索到大量无关片段？
+R1740b9f460be [theory #10] 目前市面上有哪些分块方式？
+R149448a8303e [theory #11] 各个厂商一般用哪种分块引擎？
+Ra7e4ad64b0aa [theory #12] Langchain 有哪几种分块策略？
+Rd74ec4a2d3fd [theory #13] 你说你用了固定分块，它的类名是什么？
+R463d09f746a9 [theory #1] 高并发场景下选择 SSE 还是 WebSocket？
+R09e1ebfabe24 [theory #2] 高并发下，大量 SSE 长连接，怎么做心跳检测或连接复用？
+R1ebe2fc4437f [theory #3] Java 的反射是怎么实现的？有哪几种实现方式？
+Rb676924359cc [theory #4] AQS 里面的 State 有哪些状态？
+R00e66d09c0f7 [theory #5] AQS 里面 Node 的 waitStatus 有几种值？
+R26c6f47870be [theory #6] G1 里面哪几种状态可以和用户线程并行？G1 一共有几个过程？
+R79656dbb9e19 [theory #7] 了解 Card Table 吗？
+Rba8ac2f1435d [theory #8] 做过 JVM 调优吗？除了堆，还调整过什么具体的参数？
+R1b69677aca57 [theory #9] 你项目怎么部署的？用的 Docker？
+R77295fc7c74b [theory #10] 怎么登录 Docker 排查问题？有哪些 Docker 命令？
+R1d3f8967c1ea [theory #11] 项目用的 Gradle 构建吗？讲一下过程。
+R7aeefbbd6bc7 [theory #12] Maven 怎么查看项目依赖，查看子依赖的命令是什么？
+Re9aed721e388 [theory #1] SSE 和 WebSocket 有什么区别，使用场景是什么？
+R70aff22ff398 [coding #1] 手撕：N 个同学，每个同学一个面试时间，问最少安排多少名面试官，可以保证面试时间不发生冲突。
+
+== post 6a8711e6000000001700bcdd | agent | 滴滴 | 2026-08-20 | 3
+   标题: 滴滴实习面经
+Raa5a04a39af5 [theory #1] Token 成本是一个比较常见的问题，日常 AI 开发过程中你怎么减少 Token 的消耗？
+R1c7a0bf58db0 [theory #2] 有了解过一些可以省 Token 的插件吗？
+R3230b5c53036 [theory #3] 日常开发中新建一个 AI 会话之后，之前的上下文就没有了，这种情况你会怎么处理？
+R6b7b88379492 [theory #4] 使用 MCP 操作业务系统的数据、又写了一个 Skill，用户拿到 Skill 之后怎么保证只能访问自己有权限的数据？权限控制应该放在哪一端？
+R413d4efeb217 [theory #1] 除了 JDK 8，还了解过其他版本吗？
+Ra4aac00c18ab [theory #2] 平时开发过程中，你用得比较多的 JDK 8 特性有哪些？
+R16f8f36742e8 [theory #3] Stream 能用来干什么？
+R904fd8379fcd [theory #4] 你用过 JDK 里面的哪些锁？
+Re702cd7ec877 [theory #5] synchronized 和 ReentrantLock 有什么区别？
+R1efb32cb5dd2 [theory #6] 对象锁和类锁有什么区别？
+Rc3873c753f7d [theory #7] 你知道 JDK 自带哪些线程池吗？
+Rdf413fd40f6e [theory #8] 线程池什么时候会执行拒绝策略？
+Rb8a553839419 [theory #9] 用过 ThreadLocal 吗？你怎么理解 ThreadLocal？
+R5251a87d6b52 [theory #10] Java 方法调用过程中的值传递和引用传递有什么区别？
+Ra077d91f21d5 [theory #11] 能从存储结构上解释一下为什么吗？
+R55793ee8f6ae [theory #12] 传递的引用存放在哪里，堆还是栈？
+R69283001f206 [theory #13] 传递引用之后，最终修改的是哪里的值？
+R82afa5fe232e [theory #14] Spring Boot 中如果想对 HTTP 请求进行拦截，有哪些实现方式？
+Rb62ef43fefb4 [theory #15] 项目启动时需要执行一些业务逻辑（比如初始化系统数据或自定义代码），有哪些实现方式？
+Rdd12b98b0352 [theory #16] Spring 的事务传播你怎么理解？
+Re260e89f983e [theory #17] 简单说一下 Redis 有哪些数据类型。
+Re69603e62650 [theory #18] ZSet 是怎么实现排序的？
+Rf2f01d7333f6 [theory #19] 解释一下为什么加了索引查询就会变快？什么情况下加了索引也不一定快？
+Rbbf967949537 [theory #20] 哪些情况下可能不命中索引？
+Re5efa2a8fec6 [theory #21] MySQL 除了聚合函数，你还用过哪些其他函数？
+
+== post 6adaed88000000002403c63d | agent | 华为 | 2026-10-23 | 3
+   标题: 华为秋招一面挂
+R848900b55d97 [theory #1] 了解哪些 Attention 变体？
+R62e988abde78 [theory #2] 了解 Kimi K3 的架构吗？
+R2053834a4a86 [theory #3] 了解分布式训练吗？
+
+== post 6a5b2adb000000000f03d279 | agent | 华为 | AI技术应用实习 | 2026-07-18 | 3
+   标题: 华为2012 AI技术应用实习面经（已OC）
+   [项目] Agentic RL 项目（agent:6a5b2adb000000000f03d279:project:0）
+   背景: 简历中自己做的 Agentic RL 项目，模型选用 Qwen3-8B。
+Raabbc26a457e [project #1] 你这个项目训练的一些参数配置可以讲一下吗？为什么是这样配置？
+R1def21c39497 [project #2] 模型为什么选 Qwen3-8B？说一下你是怎么考量的？可以讲一下 Qwen3 的模型结构吗？除此之外你还了解什么模型？  追问← Raabbc26a457e
+R737845b19998 [project #3] 讲一下你所做的项目改进的思路，为什么要这样做？用一个具体的例子来讲？
+   [项目] 天池 Agent 大赛项目（agent:6a5b2adb000000000f03d279:project:1）
+   背景: 简历中的天池 Agent 大赛项目，采用 Multi-Agent 设计。
+Rb6b2bb34bc03 [project #1] 这个比赛你可以讲讲为什么设计用 Multi-Agent 吗？讲一讲你的思考。
+R2402018a0073 [project #2] 讲一下你的工具设计，挑一个你觉得最值得讲的工具，讲清楚 Agent 是怎么调用这个工具的、具体做了什么？  追问← Rb6b2bb34bc03
+Rbbb44595fec6 [project #3] 讲一讲你是怎么处理给 Agent 的上下文内容的？
+Rfa9020dbff43 [coding #1] 手撕：跳楼梯。
+
+== post 6ab6a4860000000014003aa8 | agent | 华为 | 2026-09-26 | 3
+   标题: 华为27秋招线下三面丝滑入池
+R842c081c550d [theory #1] 多模态融合识别模型的蒸馏和通道剪枝是怎么做的？
+R3d53beef8f40 [theory #2] 讲一下 Transformer 架构。
+Rceeba6f9da2b [coding #1] 手撕：判断均衡字符串（非 hot100，可用暴力 for 循环）。
+Rd41ebbcdcdea [coding #2] 手撕：不同路径（hot100）。
+
+== post 6aa17cca000000002601c603 | agent | 得物 | 2026-09-09 | 3
+   标题: 得物APP实习一面面经
+   [项目] MCP + Hierarchical Planning 项目（agent:6aa17cca000000002601c603:project:0）
+   背景: 简历中的项目，后端为 Java，采用 MCP 范式加 Hierarchical Planning 思路。
+R84345e5cdc73 [project #1] 你这个项目中提到 MCP 范式加 Hierarchical Planning 思路，这在这里是一个什么概念？怎么体现的？
+R6dd329c5c300 [project #2] 你这个 Planning 的颗粒度到底是怎样的？包括说你什么时候会去触发重新规划？重新规划具体又该如何处理？  追问← R84345e5cdc73
+R0198d8c1e4f3 [project #3] 你这一套和现在流行的 ReAct 以及 Plan-and-Execute 这种模式对比下来，有什么区别和优劣？  追问← R84345e5cdc73
+Rf25ac86e6d3c [project #4] 关于上下文管理，你们的项目是如何处理的？
+   [项目] 记忆模块项目（agent:6aa17cca000000002601c603:project:1）
+   背景: 候选人另一个项目中包含一个记忆模块，对三类记忆有不同的检索/召回方式。
+R3c32793c3aca [project #1] 你另一个项目里还提到一个有趣的记忆模块，可以具体讲一讲细节吗？
+Rdbee34e786b1 [project #2] 你这个记忆模块什么时候会触发呢？  追问← R3c32793c3aca
+Rd774304e7061 [project #3] 你的记忆模块会有一些遗忘和转存的机制吗？  追问← R3c32793c3aca
+R9b74907d0c02 [project #4] 你的记忆肯定要提炼并且检索召回吧？你这里的检索/召回方式是怎样的？  追问← R3c32793c3aca
+
+== post 6a2a24f50000000022023043 | agent | 货拉拉 | 2026-06-11 | 3
+   标题: 货拉拉agent实习二面
+   [项目] 实习项目（agent:6a2a24f50000000022023043:project:0）
+   背景: 未提供
+R8357235649e6 [project #1] ReAct 是怎么做的？
+R71a1c964f7a3 [project #2] Plan and Execute 是怎么做的？
+Rc698553e54f8 [project #3] ReAct 和 Plan and Execute 两者有什么区别？  追问← R71a1c964f7a3
+Ra4ccafa5b0aa [project #4] RAG 是怎么做的？
+Raeda99160f80 [project #5] 上下文压缩和记忆系统是怎么做的？
+R71aeabf80b46 [project #6] 文件如果太大怎么办？有没有遇到过大文件处理？
+R20392c53fe5b [project #7] 如果任务失败了怎么办？
+R663b53681935 [project #8] 如果让你重新设计你的实习项目，你会怎么做？
+Re231068e9148 [project #9] AI 语义分析是怎么做的？
+
+== post 6aabb69e000000001103ab3e | agent | 大模型算法 | 2026-09-17 | 3
+   标题: 大模型面经分享15｜27秋招
+R6dd7d72fca7c [theory #1] RAG 的原理是什么？在实际中如何应用？
+R46b4830b4a6e [theory #2] KL 散度的含义和应用是什么？
+R9df56545a5e9 [theory #3] 讲一下强化学习中的 PPO 算法。
+Re477e8881a1c [theory #4] 讲一下 BERT 的原理。
+R73d53552395a [theory #5] LLM 中常用的激活函数有什么？
+Rf2743efedc53 [theory #6] Attention 有哪几种？位置编码有哪几种？
+R960db8924d81 [theory #7] 为什么现在 MLP 的激活函数都用 ReLU，不用 Sigmoid/Tanh？
+R52c33d06afbc [theory #8] 怎么能把序关系学得更好？
+R07bfcf149716 [theory #9] AUC 和回归类 AUC 的物理含义和计算方式是什么？
+R2c199f12c1e7 [theory #10] Loss 乘 10 和学习率乘 10 之间有什么区别？
+R3b13b4fe247e [theory #11] PreNorm 和 PostNorm 是什么？有什么区别？
+R32c980ee1c46 [theory #12] 如何在加入特征以前就判断特征的加入是否会提效？
+R4cd1da0611a7 [theory #13] 两个重复的特征输入给模型会比只输入一个好么？请从数学角度具体分析。
+R6871a497b01e [theory #14] 样本类别不均衡会导致模型学不好少数类样本，要怎么解决？
+Rae52683bbb99 [theory #15] 你的模型最重要的特征是什么？你是怎么分析出来的？
+Rdf4b460fb2c8 [theory #16] 场景题：如何搭建训练数据构造的 Pipeline？
+Ra6f330b38d2e [theory #17] 讲一下 GRPO。
+R8225743d029c [theory #18] DeepSeek R1 里面的奖励是怎么设计的（奖励函数和奖励模型）？1 阶段、2 阶段如何开展？
+Re4cca4229ac2 [theory #19] MHA 的原理是什么？
+Rab43423ebff4 [theory #20] 如何把强化学习做到你现在这个业务上？
+Ra41a884fdd97 [theory #21] 大模型灾难性遗忘是什么？怎么解决？
+R73fe7d94713b [theory #22] 数据蒸馏有哪些方法？
+R3e3ac2b6506c [theory #23] 项目中是怎么做多任务学习的？有用到经验回放吗？
+Rdaacbb94e82b [theory #24] DeepSpeed 的三个阶段分别做了什么？
+R96f7a4560c6e [theory #25] 计算 attention 时为什么要除以根号 dk？还有哪些 scale 处理？
+Rf58cb3d020f1 [theory #26] 讲一下 DPO、PPO、RLHF 分别是什么。
+Raa1d56cff029 [theory #27] 什么是旋转位置编码？解决了什么问题？为什么？
+Rc94f1380666a [theory #28] 讲一下 LoRA 微调。如果是全量参数 SFT，需要多长时间？
+Rdc83ebad8164 [theory #29] 你了解 DeepSeek-R1 吗？介绍一下。
+R2206609d81a0 [theory #30] Qwen2 的架构和训练方式是什么？
+R4099a79def73 [theory #31] 数据多样性、去重、配比是怎么衡量的？
+R6325c1892d95 [theory #32] LoRA 的原理是什么？你是怎么理解的？
+Rae8487e22cea [theory #33] 你了解 DeepSpeed 吗？ZeRO-1、ZeRO-2 和 ZeRO-3 分别做了哪些优化？
+R74fed20561e2 [theory #34] Qwen 的模型结构是怎么样的？和 LLaMA、DeepSeek 的主要区别在哪里？
+Rf0a8c07e67f5 [theory #35] 在实际应用中，你会怎么缓解大模型的幻觉问题？
+R3d0d9a87228b [theory #36] 大模型的 MoE 结构相比 Dense 结构，训练难点主要是什么？你觉得 DeepSeek MoE 效果好的原因有哪些？
+R7d81a7db9018 [theory #37] FP16、BF16、FP32、INT8 这些格式有什么区别？训练和推理大模型时一般如何选择？
+Rc60a99af55c7 [theory #38] 可以讲一下 RLHF 的基本流程吗？并写一下 PPO 和 DPO 的 Loss 表达式。
+R38715dfcfd53 [theory #39] 对于超长上下文，业界一般是怎么处理的？你了解 Qwen 是怎么做的吗？
+R3e6d93446a43 [theory #40] （开放题）在你看来，目前大模型发展的上限可能在哪里？有哪些突破方向？
+R4f56b5a3dffe [theory #1] 有个圆的半径是 1，计算圆内任意一个点到圆心的距离的均值。
+R3ca88a786f0f [theory #2] 每包干脆面里有一张英雄卡，已知英雄卡共有 108 种，平均买多少包干脆面可以集齐所有卡？
+R2c13c3111791 [theory #3] 讲一下编辑距离。
+R482dc257d3ef [coding #1] 手撕：设计数据结构并实现稀疏矩阵的加法和减法（口述）。
+R8d15ce8d7f43 [coding #2] 手撕：实现多头注意力（MHA）。
+Reb0bd7435190 [coding #3] 手撕：手写 softmax 等几个机器学习常识题。
+Re9dfca1baf1e [coding #4] 手撕：LeetCode 152，乘积最大子数组。
+
+== post 6a9a852e0000000029014f62 | agent | 字节跳动 | 后端开发实习 | 2026-09-04 | 3
+   标题: 字节后端日常实习一面
+R2533f6281146 [theory #1] embedding 的原理是什么？怎么训练？
+Re53a00978cf8 [theory #2] 文档切分有哪些方法？
+R74526c882673 [theory #3] BM25 和 embedding 检索有什么区别？
+R7c11dfc21323 [theory #4] 向量数据库的原理是什么？
+   [项目] Agent 项目（agent:6a9a852e0000000029014f62:project:0）
+   背景: 未提供
+R15c3556d2ee9 [project #1] 说一下项目中 RAG 的流程。
+Rab7829692977 [project #2] skill 部分是怎么做的？
+R1ba2a2c15e84 [project #3] agent 记忆部分是怎么做的？
+Rbee79ad652b5 [theory #1] Redis 持久化策略有哪些？各自的优缺点是什么？
+   [项目] 库存扣减（Redis + MQ）（backend:6a9a852e0000000029014f62:project:0）
+   背景: 未提供
+R26106f20ad5e [project #1] 项目中 Redis Lua 脚本的流程是什么？
+Ra822b33ed736 [project #2] Redis 写成功了，但是 MQ 写失败了怎么处理？  追问← R26106f20ad5e
+R1d95718e42dd [project #3] DB 扣了 10 条库存，此时查看 Redis 扣了 12 条，能否确定真的有两条已经失败了？  追问← R26106f20ad5e
+R1d5f32dd453a [coding #1] 手撕：LC667，返回一个由 1 到 n 这 n 个数组成的数组，使相邻两个数字差值的绝对值只有 k 种。
+
+== post 6ae2ee33000000003a0215c5 | agent | 快手 | Java后端开发 | 2026-10-29 | 3
+   标题: 快手后端一面面经
+Rc62d9f33ad27 [theory #1] 介绍一下 Agent 的概念。
+R3e0299936c88 [theory #2] 介绍一下工具的定义，项目里用到了哪些工具？
+R51a0b5bab797 [theory #3] 一个 Agent 的流程是什么？
+R206d9c7a7d06 [theory #4] 怎么设置一个工具？
+Re5f3197d6691 [theory #5] 上下文管理是怎么设置的？
+R54c640ff2634 [theory #6] Agent 和 workflow 工作流有什么区别，为什么要上 Agent？
+R860e49967dd7 [theory #7] 说一下迟滞触发和 RRF 双路融合。
+R81f9fa34e846 [theory #8] 有没有了解过多模态？
+R8e8b4cc2f92d [theory #1] 介绍一下你刚刚说的双令牌认证。
+R1fe59f3a48d9 [theory #2] 点赞系统怎么设计？
+R63fa024275ed [theory #3] 计数系统怎么设计？
+R370efc82d123 [theory #4] 介绍一下 Kafka 和 MQ 的区别，为什么用 Kafka 不用 MQ？
+
+== post 6acde752000000000a020df1 | agent | Java后端 | 2026-10-13 | 3
+   标题: 10.13成都中小厂java一面
+R42f2b0314e5d [theory #1] vibe coding 的流程是什么？
+R4723ef448bff [theory #2] 评测数据集是怎么构建的？
+   [项目] Agent 项目（agent:6acde752000000000a020df1:project:0）
+   背景: 未提供
+R55db7dc20a14 [project #1] agent 项目为什么要设计多智能体，单智能体不行吗？
+Rb1cd6bb17a45 [project #2] 多智能体是并发还是串行的？并发怎么解决彼此竞争？  追问← R55db7dc20a14
+R792bb2d8e68e [theory #1] Lua 脚本的原子性由谁提供？
+R142f9820fc60 [theory #2] Redis 是单线程吗？
+R1c80abe0fb79 [theory #3] 了解 Java 的 API 模式吗？
+R9a9c0c7b7b5d [theory #4] MySQL 底层为什么采用 B+ 树？
+   [项目] 后端项目（backend:6acde752000000000a020df1:project:0）
+   背景: 未提供
+Rffea812ca883 [project #1] 介绍一下你的后端项目，遇到过什么问题？
+Rf52da348cb70 [project #2] 项目中 Nginx 的用途是什么？
+Re0eb935b9a89 [theory #1] Git 常用命令有哪些？主分支和开发分支了解吗？
+Rd1225b70ae64 [theory #2] 怎么进行代码审查，用了什么插件？
+R2d5b4d742a42 [theory #3] 了解过设计模式吗？
+R1bf84a1f061d [theory #4] MCP 用了什么设计模式？
+R1e0ca5bcf341 [theory #5] 说五个 Linux 常用命令。
+Rb1c76c145f02 [theory #6] 进程之间怎么通信？
+Rdb78dfde935a [theory #7] 三数之和怎么解？说出来思路即可。
+
+== post 6adac47300000000330219cb | agent | 百度 | 后端开发 | 2026-10-23 | 3
+   标题: 百度-后端一面面经
+   [项目] Agent / RAG 项目（agent:6adac47300000000330219cb:project:0）
+   背景: 未提供
+Race33f647281 [project #1] agent 用的自己公司自研的沙箱吗？
+R9d94fca13018 [project #2] 讲一下 RAG 的链路。
+R6d2ba2166435 [theory #1] 在上面算法题的基础上，把 HashMap 改成 ConcurrentHashMap，能保证线程安全吗？
+Rcb17fa6dff1e [theory #2] HashMap 和 ConcurrentHashMap 有什么区别？
+R86b4b9fde27b [theory #3] ArrayList 是线程安全的吗？
+Rd2bad784fab6 [theory #4] ArrayList 和 LinkedList 有什么区别？
+Raadfdde99e37 [theory #5] 删除操作适合用 ArrayList 还是 LinkedList？
+Rddac47feff5b [theory #6] MySQL 的 B+ 树有什么优势，为什么用 B+ 树做索引？
+R62970f6571d9 [theory #7] 覆盖索引和二级索引有什么区别？
+R59be80b36a57 [theory #8] Synchronized 和 ReentrantLock 有什么区别？
+R2581ff9b7aaf [theory #9] 给了一段用 volatile 修饰 count 并执行 count++ 的代码，问是否存在线程安全问题？
+Rca28577f5f9c [theory #10] 给了一条包含 select、where、group by、limit 的 SQL，适合建立什么索引？
+Rdf34ada89561 [theory #11] 上面那条 SQL 如果 limit 一百万页的数据，会不会有问题？
+R3b3db858aad3 [theory #12] 如果 select 没有索引覆盖，limit 会不会有问题？
+R566557fe8b65 [theory #13] Redis 有哪些常用的数据结构，分别是做什么的？
+R8819978c7a56 [theory #14] Redis 通常用于做什么？
+Rd1c491b1f45d [coding #1] 实现一个集合，支持 O(1) 插入、O(1) 随机获取一个元素，手写代码。
+Rbc38553bf9e5 [coding #2] 在上面基础上，如何实现 O(1) 删除元素？说出思路并手写代码。
+
+== post 6a70324d00000000220301ff | agent | 快手 | Java后端 | 2026-08-03 | 3
+   标题: 快手 java后端  一面
+   [项目] 数字人 / 记忆沉淀 Agent 项目（agent:6a70324d00000000220301ff:project:0）
+   背景: 业务中的数字人项目：涉及外部专业权威知识的引入、长期记忆的存储与沉淀、skill 封装与插件封装（环境查询、容器、知识检索、统计）。
+Rb2036ff4f70a [project #1] 这个数字人的引入，在业务背景之下解决了什么问题？
+R40e0a6b1352a [project #2] 能举一个例子吗？比如之前什么流程比较琐碎、比较占精力，通过数字人的形式就能解决？  追问← Rb2036ff4f70a
+Rf48f78795a14 [project #3] 这里边会涉及到自动化测试的内容吗？
+Rbcd4d91c80de [project #4] 记忆和知识的存储形式、沉淀流程是怎样的？
+R75db9eb087ea [project #5] 从外部引入专业权威知识的逻辑下，如何判断外部知识到底是不是对的？  追问← Rbcd4d91c80de
+R2814e4b6f74a [project #6] 抽象的业务规则、操作流程是公司长期沉淀的静态内容，还是随业务发展不断变化？
+R787f02eef451 [project #7] 如何判断新对话的内容是否对长期记忆有影响？
+R480830f10a7d [project #8] 沉淀记忆的 skill 具体内容是什么？它的结构是什么？约束了什么东西？
+Rada094f0b00f [project #9] 群聊 summary 出来的记忆会有什么差异？summary 的过程会有什么差异？怎么区分群聊属于哪种类型？
+Rbe253807c3a1 [project #10] skill 封装、插件封装（环境查询容器、知识检索、统计）里，哪个是你负责的？
+R0df5f2f479fa [project #11] 怎么写 skill？  追问← Rbe253807c3a1
+Re85f2d72656d [theory #1] Redis 的 SDS 原理实现是什么？为什么会有更高的效率？它和常规字符串有什么区别？
+   [项目] 简历后端项目（backend:6a70324d00000000220301ff:project:0）
+   背景: 未提供
+R820c3b1d30ae [project #1] 简历后端项目中的计数系统是怎么做的？
+R393b5972d92c [project #2] 简历后端项目的缓存设计是怎样的？
+R2b4f7d839bdf [coding #1] 手撕：加一。
+
+== post 6a6ca81b0000000008013a91 | agent | 爱学习 | Java后端开发 | 2026-07-31 | 3
+   标题: 爱学习 Java后端开发 一面挂
+   [项目] RAG 项目（agent:6a6ca81b0000000008013a91:project:0）
+   背景: 未提供
+R0f90a9ad8434 [project #1] RAG 项目的实现细节是怎样的？
+Rc9018cf2a505 [theory #1] Spring Boot 的启动过程是怎样的？
+R19777453def3 [theory #2] IoC 的实现方式有哪些？
+R7523faf4539a [theory #3] 建索引有哪些注意事项？索引失效有哪几种情况？
+Ra679f17b8c37 [theory #4] 类加载机制的原理是什么？
+R31419487dd8f [theory #5] jar 包 / class 文件是怎么加载的？
+R017fde5f1ebe [theory #6] ThreadLocal 有什么用？
+R2754108aa5fd [theory #7] token 存在哪里？
+R9a249891772e [theory #8] 你对哪一种垃圾回收器比较熟悉？
+R6c9f1f05e5b0 [theory #9] 对 MQ 了解吗？在项目里哪里用到了？
+Re1791f2feb3c [theory #1] 对 Linux 了解吗？知道怎么查看日志吗？
+
+== post 6adc9c6f000000002b0289f4 | agent | 小红书 | 后端开发 | 2026-10-24 | 3
+   标题: 小🍠后端开发面经
+R73203bd0b03b [theory #1] 统一 provider 接口，统一的是什么？
+R48120a50f17c [theory #2] 如果模型只支持文本、不支持图片，但业务必须输入图片，该怎么处理？
+R7104ce6acc83 [theory #3] 知识库检索的有效率如何？
+R0160e3a7f574 [theory #4] 对于信息分布不集中的长文档，后面的数据可能跨页，建立索引时怎么保留关联？
+R536aaf393164 [theory #5] 文档中没有标注怎么办？
+Ra5c352691ae9 [coding #1] 手撕：计算数组连续子数组和为 k 的数目

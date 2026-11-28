@@ -1,0 +1,315 @@
+{"r": "R69efa2eac5cb", "t": "agent.exec"}
+{"r": "R00ecc9836e51", "t": "agent.arch"}
+{"r": "Re97c730f244f", "t": "fund.project"}
+{"r": "Rd5c3b7fd322b", "t": "fund.project"}
+{"r": "R6caf5bd069ac", "t": "agent.arch"}
+{"r": "Rec4997edf043", "t": "agent.tool"}
+{"r": "R97ed35dba519", "t": "agent.tool"}
+{"r": "Rff8bf7880f18", "t": "agent.tool"}
+{"r": "R068a4dea3da3", "t": "agent.tool"}
+{"r": "Raef34fbeceed", "t": "agent.context"}
+{"r": "R43519802c050", "s": ["大结果落盘为什么采用展示预览 + 路径的方案？", "为什么要做预览？工具调用结果的价值往往在后半段，为什么要展示前面的内容？"], "ts": ["agent.context", "agent.context"]}
+{"r": "R31e7057b9415", "s": ["LLM 压缩如何实现？", "LLM 依据什么判断哪些内容需要压缩、哪些保留不压缩？"], "ts": ["agent.context", "agent.context"]}
+{"r": "R235de2d05345", "s": ["跨对话记忆提取如何实现？提取哪些信息？", "LLM 依据什么做提取，用到什么技术？"], "ts": ["agent.memory", "agent.memory"]}
+{"r": "R7eb36c003f77", "t": "agent.memory"}
+{"r": "R3d49480aa030", "t": "agent.memory"}
+{"r": "R11429bf6939a", "s": ["你提到了测试，Agent 自己写测试程序是怎么实现的？", "人工交互测试如何实现？"], "ts": ["agent.eval", "fund.test"]}
+{"r": "R94dc59077d46", "t": "agent.safety"}
+{"r": "R29a52cdc79f3", "t": "agent.safety"}
+{"r": "R65d048266b48", "t": "agent.safety"}
+{"r": "R6faa79af2fc7", "s": ["多 Agent 相比单 Agent 的优势是什么？", "为什么多 Agent 可以减轻上下文压力？是否就是依靠对话历史隔离？"], "ts": ["agent.multi", "agent.multi"]}
+{"r": "Rfdc6d1c51a6a", "t": "agent.arch"}
+{"r": "Rd9601831d65c", "t": "os.process"}
+{"r": "R2137f1791f9f", "s": ["死锁是什么？", "死锁如何解决？"], "ts": ["os.thread", "os.thread"]}
+{"r": "R127c487faafb", "t": "fund.compiler"}
+{"r": "R45483cbb9cea", "t": "net.http"}
+{"r": "Rfdbb11f3d272", "s": ["如何做接口鉴权？", "如果是在 Agent 层面不想把 token 暴露给 Agent，一般怎么处理？"], "ts": ["spring.security", "agent.safety"]}
+{"r": "R4565c8bc71d2", "s": ["怎么理解 MCP 协议？它和 function calling 的区别是什么？", "MCP 有哪些优缺点？"], "ts": ["agent.mcp", "agent.mcp"]}
+{"r": "Rdabd2e3d0d46", "s": ["SSE 协议断联会丢数据，如果让你设计，你会怎么设计？", "前端数据传输中断了，后续要怎么恢复？你会怎么存储数据？"], "ts": ["net.http", "net.http"]}
+{"r": "R6b91ad6fc4b4", "t": "redis.data"}
+{"r": "R6273e58e5e7a", "t": "agent.eval"}
+{"r": "Rd09134304d7c", "t": "agent.eval"}
+{"r": "R9334de47670c", "t": "redis.consistency"}
+{"r": "R53a7634f0a33", "t": "redis.consistency"}
+{"r": "R172cc04caad8", "t": "agent.arch"}
+{"r": "R56189ad26dde", "t": "rag.index"}
+{"r": "Rf6e7a56627e8", "t": "rag.retrieve"}
+{"r": "Rdfc48b5d0f23", "t": "mysql.transaction"}
+{"r": "R34d61fe2f82b", "t": "mysql.arch"}
+{"r": "Rc2e435f54a81", "t": "sys.arch"}
+{"r": "R276ad4c64d19", "t": "sys.arch"}
+{"r": "R1ff945ed319f", "t": "sys.arch"}
+{"r": "R6ce21eec2be2", "s": ["项目架构是怎样的？", "Java + Python 为什么做异构？"], "ts": ["fund.project", "fund.project"]}
+{"r": "R8fa05059f10d", "t": "sys.arch"}
+{"r": "R129a9f78a6aa", "t": "sys.arch"}
+{"r": "Rfe9aa941f25f", "t": "sys.arch"}
+{"r": "R637e6a8108d2", "t": "sys.arch"}
+{"r": "R29457ae608c6", "t": "sys.distributed"}
+{"r": "Re6319a0dfe9a", "t": "sys.distributed.id"}
+{"r": "Rf1823f856936", "t": "sys.distributed.id"}
+{"r": "R1c4f3c9d74b2", "t": "sys.arch"}
+{"r": "R177369f3f1aa", "t": "sys.arch"}
+{"r": "Re2db7fb8460a", "t": "fund.project"}
+{"r": "R728f2a968481", "t": "agent.mcp"}
+{"r": "R04ce0ef42fcd", "t": "agent.mcp"}
+{"r": "Rf36587622ddf", "t": "fund.project"}
+{"r": "Rb650d4b635ed", "t": "agent.exec.plan"}
+{"r": "R811c7a10c8a0", "t": "agent.plan"}
+{"r": "R94c71ddd8388", "t": "agent.exec"}
+{"r": "Rae4b391d20b7", "t": "agent.exec.compare"}
+{"r": "Rcde6eb8431bd", "t": "agent.exec.plan"}
+{"r": "R404e2cb04e3a", "t": "agent.safety"}
+{"r": "R313f056a01ec", "t": "agent.safety"}
+{"r": "R19c03a4ea988", "t": "agent.safety"}
+{"r": "R39044c53da23", "t": "rag.eval"}
+{"r": "R8b4a3a0480ea", "t": "rag.eval"}
+{"r": "Rba1f7632d163", "t": "rag.retrieve"}
+{"r": "Rf18b28ee7f57", "t": "rag.index"}
+{"r": "R9d0e7c77d68a", "t": "rag.index"}
+{"r": "Rda8969fb31e9", "t": "rag.query"}
+{"r": "Rdcefeadfdbf7", "t": "rag.query"}
+{"r": "Rc247fb7ba674", "t": "llm.basic"}
+{"r": "R38963f7c30ec", "t": "agent.perf"}
+{"r": "R880cc642b0aa", "t": "llm.basic"}
+{"r": "Re1e17e765626", "t": "java.coll.hashmap"}
+{"r": "Rb736a4e5fc8e", "t": "java.coll.hashmap"}
+{"r": "R14e7332b2f87", "t": "java.coll.hashmap"}
+{"r": "R105eda55336a", "t": "java.coll.hashmap"}
+{"r": "Rb852b9e035a1", "t": "java.coll.chm"}
+{"r": "Re93c54f4b7ba", "t": "java.conc.pool"}
+{"r": "Rccfce8e8df88", "t": "java.conc.pool"}
+{"r": "R914edd5b38ae", "t": "java.conc.pool"}
+{"r": "R65d91c657b86", "t": "java.jvm.memory"}
+{"r": "R423fd32c52a7", "t": "java.conc.pool"}
+{"r": "R06e8f5c61b9a", "t": "java.conc.basic"}
+{"r": "R59c4e8ec656f", "t": "java.conc.basic"}
+{"r": "Raaf3af975c32", "t": "java.conc.problem"}
+{"r": "Rf5c1c60fd3d9", "q": "LeetCode 1081", "t": "algo.other"}
+{"r": "R8b3785fbef22", "t": "agent.basic"}
+{"r": "R4894be902f79", "t": "agent.arch"}
+{"r": "R7dc8068446e4", "t": "agent.arch"}
+{"r": "Re0b54a083a41", "t": "agent.framework"}
+{"r": "R4b061b969adb", "t": "agent.arch"}
+{"r": "Rcffe00256387", "t": "agent.framework"}
+{"r": "R4d513880b17c", "t": "fund.project"}
+{"r": "R3a4ba8b5b88e", "t": "fund.project"}
+{"r": "Rf5e1b17ea8b8", "s": ["Agent 会不会自检结果？", "提效指标怎么判断？"], "ts": ["agent.eval", "agent.eval"]}
+{"r": "Rd366cdf60e15", "t": "rag.engineering"}
+{"r": "Rae286f7c6462", "t": "sys.arch"}
+{"r": "Rbb6443eeba8f", "t": "sys.lb"}
+{"r": "Rf9296c1b7a7d", "t": "redis.persist"}
+{"r": "R542d4bce3bfb", "s": ["RabbitMQ 如何处理消息堆积？", "如何处理消息丢失？"], "ts": ["mq.rabbitmq", "mq.reliable"]}
+{"r": "Re805da2486da", "t": "mysql.index"}
+{"r": "R1bba83040451", "t": "java.coll.hashmap"}
+{"r": "Rd3ee0de249a6", "t": "mysql.mvcc"}
+{"r": "R377ccb3f3a0f", "t": "mysql.arch"}
+{"r": "R327c3c1f573c", "t": "java.jvm.memory"}
+{"r": "R9118dc867baa", "s": ["AQS 原理是什么？", "公平锁和非公平锁有什么区别？"], "ts": ["java.conc.lock", "java.conc.lock"]}
+{"r": "Rcd283537bea9", "s": ["讲一下 RPC 项目，注册中心起到什么作用？key 和 value 分别存什么？", "网络分区会出现什么问题？"], "ts": ["sys.distributed.rpc", "sys.distributed"]}
+{"r": "R0a79952b190d", "s": ["有没有考虑到服务的版本问题？", "协议头怎么设计的？", "TCP 半包粘包怎么处理？"], "ts": ["sys.distributed.rpc", "sys.distributed.rpc", "net.tcp"]}
+{"r": "Re31d405d33fa", "t": "os.process"}
+{"r": "R417fe62d42e0", "t": "net.tcp"}
+{"r": "R43f952f6223c", "s": ["为什么线程在内核态切换开销大？", "用户态和内核态有什么区别？"], "ts": ["os.kernel", "os.kernel"]}
+{"r": "Ra83667a2bde6", "q": "二叉树的最近公共祖先（ACM 模式，自己构建数据）", "t": "algo.tree"}
+{"r": "R335088ebed1f", "t": "rag.engineering"}
+{"r": "Rd59f21832717", "t": "mysql.index"}
+{"r": "Rcfa4a38575dd", "t": "mysql.index"}
+{"r": "R3ac88fc5388c", "t": "mysql.sql"}
+{"r": "R1a06a92a63b2", "t": "sys.arch"}
+{"r": "R1208af1aef7d", "t": "fund.project"}
+{"r": "R0eddd0ee3d62", "t": "mysql.schema"}
+{"r": "R8b954fe99e84", "t": "redis.basic"}
+{"r": "R9216655813fe", "t": "redis.lock"}
+{"r": "Radc42c9582ab", "t": "redis.consistency"}
+{"r": "R32affeed4d2c", "t": "mq.reliable"}
+{"r": "Re1d67e6f403b", "t": "redis.consistency"}
+{"r": "Rc840ca9c738f", "q": "判断平衡二叉树", "t": "algo.tree"}
+{"r": "Raf52c61c4347", "t": "agent.eval"}
+{"r": "Rae9155c408d0", "t": "agent.prompt"}
+{"r": "R38268b64cd46", "t": "agent.eval"}
+{"r": "R3c4b288f7325", "t": "agent.eval"}
+{"r": "Re8ea0b710566", "t": "agent.eval"}
+{"r": "R8c7b2048c38f", "s": ["传统审核里机审加人工抽检怎么避免 bad case？怎么让漏判百分之百不出现？", "既然不能百分之百，为什么还能在线抽到它、落到 case 库？"], "ts": ["agent.eval", "agent.eval"]}
+{"r": "R5b8b8726f12d", "t": "java.basic"}
+{"r": "R2fb17fe455da", "t": "java.jvm.memory"}
+{"r": "R0a2227a72414", "s": ["字节码在 JVM 里怎么执行（解释器 + JIT）？", "启动快吗？"], "ts": ["java.jvm.class", "java.jvm.class"]}
+{"r": "Rc9fe6901f241", "t": "java.jvm.memory"}
+{"r": "Rab28f4f63646", "t": "fund.project"}
+{"r": "Rf7e0005b3f01", "t": "fund.project"}
+{"r": "Radfccc5992e1", "t": "fund.project"}
+{"r": "Rd6dbc57e4b7b", "s": ["对应日志怎么看？日志打全了吗？", "会全量打印报文吗？"], "ts": ["fund.project", "fund.project"]}
+{"r": "R3fd583bbca20", "q": "实现支持 push/pop/top/getMin 的栈，所有操作 O(1) 取最小值（辅助栈方案）", "t": "algo.design"}
+{"r": "R4f2e7fae51a3", "s": ["有没有考虑过模型微调？", "Prompt 是怎么调的？", "效果怎么评估？"], "ts": ["agent.finetune", "agent.prompt", "agent.eval"]}
+{"r": "R9adbfcedcab4", "t": "fund.project"}
+{"r": "Re5e1cb0ebbd0", "t": "fund.project"}
+{"r": "R88c1c7f04e09", "t": "fund.project"}
+{"r": "Rd77f5ecf2b80", "s": ["你的知识库/RAG 是怎么做的？", "怎么判断 RAG 效果好不好？"], "ts": ["rag.flow", "rag.eval"]}
+{"r": "Rf302987f07ae", "t": "java.jvm.gc"}
+{"r": "Ra280377fe708", "s": ["OOM 是什么？什么情况下会发生？", "StackOverflow 呢？"], "ts": ["java.jvm.memory", "java.jvm.memory"]}
+{"r": "R4b9d36128717", "t": "mysql.sql"}
+{"r": "R450c0216eb07", "t": "os.process"}
+{"r": "R5fde9532a665", "s": ["实习期间的工作内容是什么？", "你做的 Agent 有多少人使用？"], "ts": ["fund.project", "fund.project"]}
+{"r": "Rcb5dfc068889", "t": "redis.basic"}
+{"r": "Ra7eec3bee2ae", "t": "mq.basic"}
+{"r": "Ra746c41ba87d", "t": "agent.framework"}
+{"r": "Rb2152de0b064", "t": "agent.arch"}
+{"r": "R2767037539f9", "t": "fund.misc"}
+{"r": "R6ad4936fb887", "t": "fund.ds"}
+{"r": "R6234ecf27f4f", "t": "mysql.index"}
+{"r": "R8738d7f75eb0", "t": "mysql.index"}
+{"r": "Rc81631c6e42c", "t": "mysql.index"}
+{"r": "R9ce426980a95", "t": "spring.tx"}
+{"r": "R96b1e1a7feca", "t": "spring.tx"}
+{"r": "Rfe645d123fd6", "t": "spring.tx"}
+{"r": "R16adb21e8e7a", "t": "spring.tx"}
+{"r": "R28fc883bda7a", "t": "spring.tx"}
+{"r": "R24b861110d48", "t": "spring.aop"}
+{"r": "R5442ed32d44b", "t": "java.conc.pool"}
+{"r": "Rfd8b7ab4047e", "t": "java.conc.pool"}
+{"r": "R4bb1485c079b", "t": "redis.basic"}
+{"r": "R69135db99648", "t": "redis.basic"}
+{"r": "Re6e898cbe045", "t": "redis.cluster"}
+{"r": "R7c1de65b1843", "t": "redis.cluster"}
+{"r": "R35fc0e49e437", "t": "redis.cluster"}
+{"r": "Rb0579c2b5f20", "t": "redis.cluster"}
+{"r": "R3ea84c496bc2", "n": "原文承接 Redis 集群指令提交话题，具体查询未明示。", "t": "redis.cluster"}
+{"r": "Rc03fd2392ca5", "t": "agent.coding"}
+{"r": "Rdb0493711fa2", "s": ["你在实习中公司是否提倡使用 AI？有没有对比过不同模型或者 agent 在开发需求上的差异？", "你们是如何评估并选择使用哪个模型或工具的？"], "ts": ["agent.eval", "agent.eval"]}
+{"r": "R1d92908d2889", "t": "java.conc.pool"}
+{"r": "R1dc96e47202f", "t": "java.conc.pool"}
+{"r": "Rb2c678fa8b5f", "s": ["线程池的拒绝策略有哪些？", "什么时候选择什么策略？"], "ts": ["java.conc.pool", "java.conc.pool"]}
+{"r": "R11b212385858", "s": ["如果线程池队列里有很多待处理任务，这时候服务挂了，数据就丢失了吗？", "你们如何兜底？"], "ts": ["java.conc.pool", "java.conc.pool"]}
+{"r": "Rfbd0354f0ce5", "t": "java.conc.lock"}
+{"r": "R99323cbf9f0a", "s": ["ReentrantLock 的机制是什么？", "除了 ReentrantLock，还有哪些地方使用了 AQS？"], "ts": ["java.conc.lock", "java.conc.lock"]}
+{"r": "Ra1aa790f3fdb", "t": "java.conc.lock"}
+{"r": "R5941585555e6", "s": ["Metaspace 里存的数据是哪些？", "聊聊 JVM 的内存空间。"], "ts": ["java.jvm.memory", "java.jvm.memory"]}
+{"r": "R0187b267a0b7", "s": ["垃圾回收器有了解吗？", "是否在开发中选择过垃圾回收器？"], "ts": ["java.jvm.gc", "java.jvm.gc"]}
+{"r": "R4762ef74ded9", "t": "java.jvm.tuning"}
+{"r": "Rbfdfd86c4735", "t": "java.jvm.tuning"}
+{"r": "R071083011f7c", "t": "mysql.transaction"}
+{"r": "Raca6a3eb1eca", "t": "mysql.lock"}
+{"r": "R250a0a58fea4", "t": "mysql.mvcc"}
+{"r": "R4a62a533f9b2", "t": "redis.data"}
+{"r": "Rfa232662d49d", "s": ["4G 内存，Redis 占用到 3.99G 时，此时插入数据是否成功？", "如何保证能插入成功？（考查 Redis 淘汰策略）"], "ts": ["redis.expire", "redis.expire"]}
+{"r": "Rc4999dca226d", "t": "redis.perf"}
+{"r": "R87493fa6070b", "t": "algo.puzzle"}
+{"r": "R927c5d99bc14", "t": "rag.eval"}
+{"r": "Rb755c22cbb80", "s": ["Agent 运行时是否自研？", "安全防护怎么做？如何拦截危险命令？"], "ts": ["agent.sandbox", "agent.safety"]}
+{"r": "R6b04354a083b", "t": "agent.safety"}
+{"r": "Rc1efe70e0495", "s": ["上下文膨胀、响应变慢如何处理？", "本地记忆存储方案是什么？"], "ts": ["agent.context", "agent.memory"]}
+{"r": "R9917bd2df5bb", "t": "agent.skill"}
+{"r": "R0c0d3cca6e28", "t": "redis.cache"}
+{"r": "Rdb04efed4bfd", "s": ["Redis 与 MySQL 的数据同步策略是什么？", "缓存更新时机怎么选？"], "ts": ["redis.consistency", "redis.consistency"]}
+{"r": "R665e3399522d", "s": ["defer 与 return 的执行顺序是怎样的？返回值会如何变化？", "实际使用场景有哪些？"], "ts": ["lang.go", "lang.go"]}
+{"r": "Re4ee94d8becd", "s": ["Go 的参数传递是值传递还是引用传递？", "指针传参是什么含义？* 和 & 分别是什么意思？"], "ts": ["lang.go", "lang.go"]}
+{"r": "Rd3c270afbe56", "s": ["Slice 的底层结构是什么？扩容的触发条件和扩容行为是怎样的？", "下标越界会怎样？"], "ts": ["lang.go", "lang.go"]}
+{"r": "Rff22c3bee424", "s": ["Map 的底层结构是什么？它是有序的吗？遍历有什么特性？", "并发安全问题及解决方案是什么？"], "ts": ["lang.go", "lang.go"]}
+{"r": "R5305de76899c", "t": "lang.go"}
+{"r": "Rf048c39644a1", "s": ["空接口 interface{} 如何取值、如何获取实际类型？类型断言怎么用？", "reflect 与类型断言有什么区别？"], "ts": ["lang.go", "lang.go"]}
+{"r": "R80af21581f7c", "s": ["panic 和 recover 的原理是什么？如何用 defer + recover 实现异常恢复？", "项目中在什么场景使用？"], "ts": ["lang.go", "lang.go"]}
+{"r": "R835084c031c4", "s": ["Goroutine 之间有哪些通信方式？有缓冲和无缓冲 channel 有什么区别？", "关闭 channel 后的读写行为是怎样的？channel 底层如何实现？"], "ts": ["lang.go", "lang.go"]}
+{"r": "R1b21da8e8e85", "t": "lang.go"}
+{"r": "Rbe53626d9128", "s": ["MySQL MVCC 的原理和优势是什么？什么是快照读？", "MVCC 和锁有什么区别？事务是如何实现的？"], "ts": ["mysql.mvcc", "mysql.mvcc"]}
+{"r": "R267533440643", "s": ["云原生和微服务的概念是什么？为什么选用这个架构？", "微服务有什么优势？"], "ts": ["sys.micro", "sys.micro"]}
+{"r": "R756f81e56e73", "s": ["微服务如何扩容？服务注册与发现怎么做？", "etcd 在其中起什么作用？分布式部署需要关注哪些点？"], "ts": ["sys.micro", "sys.micro"]}
+{"r": "R909347e87050", "s": ["多轮实时交互如何设计？", "如何用 Go 实现 SSE？"], "ts": ["net.http", "lang.go"]}
+{"r": "R2fd59ad67cc7", "t": "fund.project"}
+{"r": "Rb63f794da60a", "s": ["如何查看 Docker 容器的内存占用？ps 命令怎么用？", "容器与宿主机的资源关系是怎样的？"], "ts": ["fund.docker", "fund.docker"]}
+{"r": "Red10e6b3a7b6", "s": ["SSE 是什么？它支持全双工吗？", "SSE 与 WebSocket 有什么区别？"], "ts": ["net.http", "net.http"]}
+{"r": "R94653c30341b", "s": ["请举一个必须经过多步时序推理才能回答的问题", "并说明 Agent 从规划、思考、工具调用到最终回复的完整数据链路。"], "ts": ["agent.exec.react", "agent.arch"], "q": [null, "Agent 从规划、思考、工具调用到最终回复的完整数据链路是什么？"]}
+{"r": "Rcfea0148a641", "s": ["为什么普通 RAG 的一次 Top-K 检索无法解决问题？", "为什么最终选择 Top-15？"], "ts": ["rag.retrieve", "rag.retrieve"]}
+{"r": "Rdafe98ceb096", "t": "rag.retrieve"}
+{"r": "Rd670ed8585b8", "t": "rag.retrieve"}
+{"r": "R4e7323731083", "t": "rag.kg"}
+{"r": "R518e22999087", "s": ["如何将事实映射成四元组？", "四元组是在何时建立的？"], "ts": ["rag.kg", "rag.kg"]}
+{"r": "R6be56a19a5b4", "t": "rag.engineering"}
+{"r": "R11865e2ab4e4", "s": ["SFT 为模型增加了什么能力？", "为什么只使用 Prompt 和 Agent 不够？"], "ts": ["llm.sft", "llm.sft"]}
+{"r": "R784c8270c809", "t": "llm.rl"}
+{"r": "R2ba8342c59a2", "t": "agent.eval"}
+{"r": "R91c90185b979", "t": "java.conc.lock"}
+{"r": "Rcf9066babec6", "s": ["公平锁和非公平锁哪个性能更好？", "为什么？"], "ts": ["java.conc.lock", "java.conc.lock"]}
+{"r": "R0db7428fd2c5", "t": "java.conc.tool"}
+{"r": "R67da00ba3d58", "t": "llm.attention"}
+{"r": "Rcaaa49554062", "t": "rag.basic"}
+{"r": "R8c4b029bb296", "s": ["Agent 项目为什么要分成多个 worker agent？单个 agent 不能解决吗？", "如果不能，会出现什么问题？"], "ts": ["agent.multi", "agent.multi"]}
+{"r": "Rb58720e856e6", "t": "agent.eval"}
+{"r": "R17a9b7a45f75", "t": "agent.eval"}
+{"r": "R1494150a61fc", "t": "agent.eval"}
+{"r": "R6b7aad9ae699", "s": ["数据量有多少？", "假如上线有百万条数据，你这套评估还扛得住吗？扛不住该怎么做？"], "ts": ["agent.eval", "agent.eval"]}
+{"r": "R258b0d4ba2f5", "t": "agent.perf"}
+{"r": "R92e44535c0a0", "t": "redis.cache"}
+{"r": "R012a7ad409d3", "s": ["插件讲讲背景？", "是你发现这个问题并且做的吗？"], "ts": ["fund.project", "fund.project"]}
+{"r": "R08f9e6a015ac", "s": ["针对新分支首次构建 commit range 不稳，能讲讲是什么问题吗？", "你是怎么思考解决的？"], "ts": ["fund.project", "fund.project"]}
+{"r": "R382618d02aa6", "s": ["复合索引是怎么建的？为什么要这么建？", "如果一个分支上有多个提交，能保证不重复关联吗？"], "ts": ["mysql.index", "fund.project"]}
+{"r": "Ra5fdc949d8e6", "t": "fund.project"}
+{"r": "R315b7d05050b", "s": ["回到插件项目，鉴权是怎么做的？", "当时为什么要考虑这个？最后解决了吗？"], "ts": ["spring.security", "spring.security"]}
+{"r": "R1e53bb1ea8b9", "t": "fund.project"}
+{"r": "R86886d2d4a8f", "s": ["讲讲另一个业务的背景", "全链路从端到端是怎么做的？"], "ts": ["fund.project", "fund.project"]}
+{"r": "Rfcac5dd5f5ac", "s": ["为什么要用 Redis？", "如果在 TTL 的时候来了第三个线程，会出现超次数的问题吗？"], "ts": ["redis.expire", "redis.expire"]}
+{"r": "R3574eda49d9c", "t": "sys.arch"}
+{"r": "Rb3c158980381", "t": "net.other"}
+{"r": "Rea1613ee5d1e", "t": "net.other"}
+{"r": "R1131abd6754b", "t": "net.other"}
+{"r": "Re127f91bd623", "t": "net.https"}
+{"r": "Rd8ea267835cb", "t": "net.http"}
+{"r": "R35ae8cf5f236", "t": "agent.basic"}
+{"r": "R1a08ac234bd9", "t": "fund.project"}
+{"r": "R77770cd7b1f2", "q": "不使用 MQ 等中间件设计一个简单的异步系统实现数据存取，说明从发起请求到数据存储和获取的全过程", "t": "sys.arch"}
+{"r": "R60f15e255972", "t": "sys.arch"}
+{"r": "R37d476eee472", "t": "lang.go"}
+{"r": "R2177d508d2d2", "t": "redis.perf"}
+{"r": "Re4ba712d1516", "t": "redis.persist"}
+{"r": "R2c5a3fedf764", "t": "redis.basic"}
+{"r": "Re619fa508238", "t": "redis.basic"}
+{"r": "Rfc4361887b11", "t": "mq.basic"}
+{"r": "R14b71b5ee142", "t": "mq.basic"}
+{"r": "R3a984dca4516", "t": "os.process"}
+{"r": "R28fd68a0c8aa", "t": "os.process"}
+{"r": "Rd5020804201f", "s": ["进程间的常用通信方式（IPC）有哪些？", "在终端输入 ls 指令属于哪种？"], "ts": ["os.linux", "os.linux"]}
+{"r": "R504003f79e9e", "t": "os.kernel"}
+{"r": "Rda86756edbf7", "s": ["说下 TCP 的三次握手", "并分析为什么不用两次或四次？"], "ts": ["net.tcp", "net.tcp"], "q": ["TCP 的三次握手过程是怎样的？", "TCP 为什么不用两次或四次握手？"]}
+{"r": "R9ab8d76e089f", "t": "net.tcp"}
+{"r": "R51990f40e6d1", "s": ["说明 TCP 和 UDP 的区别", "如果想用 UDP 实现可靠传输怎么处理？"], "ts": ["net.tcp", "net.tcp"], "q": ["TCP 和 UDP 有什么区别？", "如果想用 UDP 实现可靠传输，应该怎么处理？"]}
+{"r": "R69b5383e1db7", "s": ["HTTP 的常见状态码有哪些？", "了解 429 是什么吗？"], "ts": ["net.http", "net.http"]}
+{"r": "Rd155a2f588b7", "t": "net.http"}
+{"r": "R029d00a3c6ea", "t": "os.io"}
+{"r": "R37b913603a22", "t": "os.io"}
+{"r": "Rf6266b3f6985", "q": "LRU 缓存", "t": "algo.design"}
+{"r": "R21a85fcdd668", "t": "agent.basic"}
+{"r": "R96f402ff6c44", "t": "agent.exec.react"}
+{"r": "Rb3057bf1e896", "t": "agent.arch"}
+{"r": "Re5bedc746a06", "s": ["一个工单分析场景（分析最近七天工单、找出最常见的三个问题并给处理建议），模型、程序、工具分别怎么做？", "流程里还有哪些东西需要保存？"], "ts": ["agent.arch", "agent.arch"]}
+{"r": "Rcb0c166dcbc1", "s": ["工具一般用 JSON（Function Calling 范式）来描述，不用 JSON 可以实现吗？", "更本质的是用什么？"], "ts": ["agent.tool", "agent.tool"]}
+{"r": "Rdb189af6fa58", "t": "mq.basic"}
+{"r": "R225d31fdb494", "s": ["消息发出去之后存在哪里？", "如果消费者在阻塞，消息存在 MQ 的什么地方？"], "ts": ["mq.basic", "mq.basic"]}
+{"r": "Rc3b4e10ce0fb", "t": "fund.project"}
+{"r": "Rbfd969235333", "t": "algo.hash"}
+{"r": "Rb2a57e1cc6ff", "t": "algo.hash"}
+{"r": "R8d89f043b794", "t": "algo.hash"}
+{"r": "Ra90bfca71933", "t": "algo.string"}
+{"r": "R2292256b63f1", "s": ["三数之和返回结果用动态数组还是静态数组？", "二者在计算机底层的区别是什么？"], "ts": ["algo.array", "fund.ds"]}
+{"r": "R44907726ed43", "t": "os.process"}
+{"r": "R73973b46052a", "t": "os.process"}
+{"r": "R00d139ecbf89", "t": "os.thread"}
+{"r": "R335775fd3e9f", "t": "os.memory"}
+{"r": "Raa6f62eaa1e5", "t": "os.thread"}
+{"r": "Rd43eef7d1e4d", "q": "三数之和", "t": "algo.array"}
+{"r": "Rf989b1290073", "t": "algo.string"}
+{"r": "R98315cbd4534", "s": ["Agent 项目的主要目的是什么？", "使用了现成的 Agent 框架吗？"], "ts": ["fund.project", "agent.framework"]}
+{"r": "R16febb66f98c", "t": "agent.perf"}
+{"r": "Rd86164aa953c", "t": "agent.perf"}
+{"r": "Rf5574d3c3c8e", "s": ["短期记忆和长期记忆分别存什么", "怎么参与对话？"], "ts": ["agent.memory", "agent.memory"]}
+{"r": "R4c19b5cbcf0a", "t": "fund.project"}
+{"r": "Rd4f2261ee7d9", "s": ["秒杀场景中，怎么防止库存超卖", "和一人一单？"], "ts": ["redis.consistency", "redis.consistency"], "q": ["秒杀场景中，怎么防止库存超卖？", "秒杀场景中，怎么防止一人一单？"]}
+{"r": "R689847ec0046", "t": "mq.basic"}
+{"r": "R76da1b07da27", "t": "mq.reliable"}
+{"r": "R7370556ac0f8", "t": "redis.consistency"}
+{"r": "Rebd3c577e589", "t": "sys.arch"}
+{"r": "R67f5b3224339", "t": "sys.arch"}
+{"r": "Ra32c5f1c2098", "t": "mysql.lock"}
+{"r": "R1cb7081d33fe", "t": "mysql.lock"}
+{"r": "R47ac6fbdc414", "t": "mysql.lock"}
+{"r": "Re65ba9a93ad4", "t": "redis.lock"}
+{"r": "R30c37eca4a61", "t": "redis.cache"}
+{"r": "R0c0cfb5b6333", "t": "redis.consistency"}
+{"r": "R37315f6e623f", "q": "字符串解码", "t": "algo.string"}

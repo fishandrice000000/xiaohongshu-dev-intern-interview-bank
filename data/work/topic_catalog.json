@@ -1,0 +1,1262 @@
+{
+  "agent.basic": {
+    "path": [
+      "Agent",
+      "基础",
+      "概念与组成"
+    ]
+  },
+  "agent.arch": {
+    "path": [
+      "Agent",
+      "工程",
+      "架构与设计"
+    ]
+  },
+  "agent.exec": {
+    "path": [
+      "Agent",
+      "执行机制",
+      "执行模式"
+    ]
+  },
+  "agent.exec.react": {
+    "path": [
+      "Agent",
+      "执行机制",
+      "ReAct"
+    ]
+  },
+  "agent.exec.plan": {
+    "path": [
+      "Agent",
+      "执行机制",
+      "Plan-and-Execute"
+    ]
+  },
+  "agent.exec.compare": {
+    "path": [
+      "Agent",
+      "执行机制",
+      "模式比较"
+    ]
+  },
+  "agent.tool": {
+    "path": [
+      "Agent",
+      "工具",
+      "工具调用"
+    ]
+  },
+  "agent.mcp": {
+    "path": [
+      "Agent",
+      "工具",
+      "MCP"
+    ]
+  },
+  "agent.skill": {
+    "path": [
+      "Agent",
+      "工具",
+      "Skill"
+    ]
+  },
+  "agent.memory": {
+    "path": [
+      "Agent",
+      "记忆",
+      "记忆系统"
+    ]
+  },
+  "agent.context": {
+    "path": [
+      "Agent",
+      "上下文",
+      "上下文管理"
+    ]
+  },
+  "agent.prompt": {
+    "path": [
+      "Agent",
+      "Prompt",
+      "Prompt 工程"
+    ]
+  },
+  "agent.cache": {
+    "path": [
+      "Agent",
+      "Prompt",
+      "Prompt Cache"
+    ]
+  },
+  "agent.intent": {
+    "path": [
+      "Agent",
+      "意图",
+      "意图识别"
+    ]
+  },
+  "agent.plan": {
+    "path": [
+      "Agent",
+      "规划",
+      "任务规划"
+    ]
+  },
+  "agent.multi": {
+    "path": [
+      "Agent",
+      "多智能体",
+      "协作"
+    ]
+  },
+  "agent.framework": {
+    "path": [
+      "Agent",
+      "框架",
+      "LangChain/LangGraph"
+    ]
+  },
+  "agent.sandbox": {
+    "path": [
+      "Agent",
+      "工程",
+      "沙箱与执行环境"
+    ]
+  },
+  "agent.coding": {
+    "path": [
+      "Agent",
+      "应用",
+      "代码 Agent"
+    ]
+  },
+  "agent.eval": {
+    "path": [
+      "Agent",
+      "评估",
+      "Agent/LLM 应用评估"
+    ]
+  },
+  "agent.safety": {
+    "path": [
+      "Agent",
+      "安全",
+      "幻觉与防护"
+    ]
+  },
+  "agent.perf": {
+    "path": [
+      "Agent",
+      "工程",
+      "性能与成本"
+    ]
+  },
+  "agent.finetune": {
+    "path": [
+      "Agent",
+      "模型",
+      "微调"
+    ]
+  },
+  "agent.data": {
+    "path": [
+      "Agent",
+      "数据",
+      "数据构造"
+    ]
+  },
+  "rag.basic": {
+    "path": [
+      "RAG",
+      "基础",
+      "原理与流程"
+    ]
+  },
+  "rag.flow": {
+    "path": [
+      "RAG",
+      "基础",
+      "完整流程"
+    ]
+  },
+  "rag.chunk": {
+    "path": [
+      "RAG",
+      "索引",
+      "切分 Chunk"
+    ]
+  },
+  "rag.embed": {
+    "path": [
+      "RAG",
+      "索引",
+      "Embedding"
+    ]
+  },
+  "rag.index": {
+    "path": [
+      "RAG",
+      "检索",
+      "向量索引与 ANN"
+    ]
+  },
+  "rag.retrieve": {
+    "path": [
+      "RAG",
+      "检索",
+      "召回策略"
+    ]
+  },
+  "rag.query": {
+    "path": [
+      "RAG",
+      "检索",
+      "查询改写与扩展"
+    ]
+  },
+  "rag.rerank": {
+    "path": [
+      "RAG",
+      "检索",
+      "重排"
+    ]
+  },
+  "rag.fusion": {
+    "path": [
+      "RAG",
+      "检索",
+      "多路融合 RRF/MMR"
+    ]
+  },
+  "rag.eval": {
+    "path": [
+      "RAG",
+      "评估",
+      "RAG 效果评估"
+    ]
+  },
+  "rag.failure": {
+    "path": [
+      "RAG",
+      "评估",
+      "效果不佳排查"
+    ]
+  },
+  "rag.optimize": {
+    "path": [
+      "RAG",
+      "优化",
+      "效果优化"
+    ]
+  },
+  "rag.kg": {
+    "path": [
+      "RAG",
+      "变体",
+      "GraphRAG/知识图谱"
+    ]
+  },
+  "rag.multi": {
+    "path": [
+      "RAG",
+      "变体",
+      "多模态/多路 RAG"
+    ]
+  },
+  "rag.memory": {
+    "path": [
+      "RAG",
+      "变体",
+      "长/短期记忆检索"
+    ]
+  },
+  "rag.engineering": {
+    "path": [
+      "RAG",
+      "工程",
+      "系统实现"
+    ]
+  },
+  "llm.basic": {
+    "path": [
+      "LLM",
+      "基础",
+      "原理"
+    ]
+  },
+  "llm.transformer": {
+    "path": [
+      "LLM",
+      "基础",
+      "Transformer"
+    ]
+  },
+  "llm.attention": {
+    "path": [
+      "LLM",
+      "基础",
+      "Attention"
+    ]
+  },
+  "llm.tokenizer": {
+    "path": [
+      "LLM",
+      "基础",
+      "Tokenizer"
+    ]
+  },
+  "llm.context": {
+    "path": [
+      "LLM",
+      "基础",
+      "长上下文"
+    ]
+  },
+  "llm.train": {
+    "path": [
+      "LLM",
+      "训练",
+      "预训练与流程"
+    ]
+  },
+  "llm.sft": {
+    "path": [
+      "LLM",
+      "训练",
+      "SFT"
+    ]
+  },
+  "llm.rl": {
+    "path": [
+      "LLM",
+      "训练",
+      "RLHF/DPO"
+    ]
+  },
+  "llm.lora": {
+    "path": [
+      "LLM",
+      "训练",
+      "LoRA/参数高效微调"
+    ]
+  },
+  "llm.infer": {
+    "path": [
+      "LLM",
+      "推理",
+      "推理与解码"
+    ]
+  },
+  "llm.kv": {
+    "path": [
+      "LLM",
+      "推理",
+      "KV Cache"
+    ]
+  },
+  "llm.serving": {
+    "path": [
+      "LLM",
+      "推理",
+      "推理框架与部署"
+    ]
+  },
+  "llm.eval": {
+    "path": [
+      "LLM",
+      "评估",
+      "模型评估"
+    ]
+  },
+  "llm.hallucination": {
+    "path": [
+      "LLM",
+      "评估",
+      "幻觉"
+    ]
+  },
+  "llm.moe": {
+    "path": [
+      "LLM",
+      "基础",
+      "MoE"
+    ]
+  },
+  "java.basic": {
+    "path": [
+      "Java",
+      "语言基础",
+      "语法与特性"
+    ]
+  },
+  "java.oop": {
+    "path": [
+      "Java",
+      "语言基础",
+      "面向对象"
+    ]
+  },
+  "java.string": {
+    "path": [
+      "Java",
+      "语言基础",
+      "String"
+    ]
+  },
+  "java.generic": {
+    "path": [
+      "Java",
+      "语言基础",
+      "泛型"
+    ]
+  },
+  "java.reflect": {
+    "path": [
+      "Java",
+      "语言基础",
+      "反射"
+    ]
+  },
+  "java.proxy": {
+    "path": [
+      "Java",
+      "语言基础",
+      "代理"
+    ]
+  },
+  "java.exception": {
+    "path": [
+      "Java",
+      "语言基础",
+      "异常"
+    ]
+  },
+  "java.io": {
+    "path": [
+      "Java",
+      "语言基础",
+      "IO/NIO"
+    ]
+  },
+  "java.stream": {
+    "path": [
+      "Java",
+      "语言基础",
+      "Stream"
+    ]
+  },
+  "java.version": {
+    "path": [
+      "Java",
+      "语言基础",
+      "版本特性"
+    ]
+  },
+  "java.coll.hashmap": {
+    "path": [
+      "Java",
+      "集合",
+      "HashMap"
+    ]
+  },
+  "java.coll.chm": {
+    "path": [
+      "Java",
+      "集合",
+      "ConcurrentHashMap"
+    ]
+  },
+  "java.coll.list": {
+    "path": [
+      "Java",
+      "集合",
+      "List"
+    ]
+  },
+  "java.coll.set": {
+    "path": [
+      "Java",
+      "集合",
+      "Set"
+    ]
+  },
+  "java.coll.other": {
+    "path": [
+      "Java",
+      "集合",
+      "其他容器"
+    ]
+  },
+  "java.conc.basic": {
+    "path": [
+      "Java",
+      "并发",
+      "线程基础"
+    ]
+  },
+  "java.conc.pool": {
+    "path": [
+      "Java",
+      "并发",
+      "线程池"
+    ]
+  },
+  "java.conc.lock": {
+    "path": [
+      "Java",
+      "并发",
+      "锁与 AQS"
+    ]
+  },
+  "java.conc.cas": {
+    "path": [
+      "Java",
+      "并发",
+      "CAS 与原子类"
+    ]
+  },
+  "java.conc.memory": {
+    "path": [
+      "Java",
+      "并发",
+      "JMM 与 volatile"
+    ]
+  },
+  "java.conc.tool": {
+    "path": [
+      "Java",
+      "并发",
+      "并发工具类"
+    ]
+  },
+  "java.conc.async": {
+    "path": [
+      "Java",
+      "并发",
+      "Future/CompletableFuture"
+    ]
+  },
+  "java.conc.problem": {
+    "path": [
+      "Java",
+      "并发",
+      "并发问题与排查"
+    ]
+  },
+  "java.jvm.memory": {
+    "path": [
+      "Java",
+      "JVM",
+      "内存结构"
+    ]
+  },
+  "java.jvm.gc": {
+    "path": [
+      "Java",
+      "JVM",
+      "垃圾回收"
+    ]
+  },
+  "java.jvm.class": {
+    "path": [
+      "Java",
+      "JVM",
+      "类加载"
+    ]
+  },
+  "java.jvm.tuning": {
+    "path": [
+      "Java",
+      "JVM",
+      "调优与排查"
+    ]
+  },
+  "spring.ioc": {
+    "path": [
+      "Spring",
+      "核心",
+      "IoC"
+    ]
+  },
+  "spring.aop": {
+    "path": [
+      "Spring",
+      "核心",
+      "AOP"
+    ]
+  },
+  "spring.circular": {
+    "path": [
+      "Spring",
+      "核心",
+      "循环依赖"
+    ]
+  },
+  "spring.ext": {
+    "path": [
+      "Spring",
+      "核心",
+      "扩展点"
+    ]
+  },
+  "spring.tx": {
+    "path": [
+      "Spring",
+      "数据",
+      "事务"
+    ]
+  },
+  "spring.mvc": {
+    "path": [
+      "Spring",
+      "Web",
+      "Spring MVC"
+    ]
+  },
+  "spring.boot": {
+    "path": [
+      "Spring",
+      "框架",
+      "Spring Boot"
+    ]
+  },
+  "spring.cloud": {
+    "path": [
+      "Spring",
+      "框架",
+      "Spring Cloud"
+    ]
+  },
+  "spring.security": {
+    "path": [
+      "Spring",
+      "安全",
+      "认证授权"
+    ]
+  },
+  "mybatis": {
+    "path": [
+      "Java",
+      "持久层",
+      "MyBatis"
+    ]
+  },
+  "mysql.index": {
+    "path": [
+      "数据库",
+      "MySQL",
+      "索引"
+    ]
+  },
+  "mysql.transaction": {
+    "path": [
+      "数据库",
+      "MySQL",
+      "事务"
+    ]
+  },
+  "mysql.lock": {
+    "path": [
+      "数据库",
+      "MySQL",
+      "锁"
+    ]
+  },
+  "mysql.mvcc": {
+    "path": [
+      "数据库",
+      "MySQL",
+      "MVCC"
+    ]
+  },
+  "mysql.sql": {
+    "path": [
+      "数据库",
+      "MySQL",
+      "SQL 与优化"
+    ]
+  },
+  "mysql.arch": {
+    "path": [
+      "数据库",
+      "MySQL",
+      "存储与日志"
+    ]
+  },
+  "mysql.replication": {
+    "path": [
+      "数据库",
+      "MySQL",
+      "主从与复制"
+    ]
+  },
+  "mysql.sharding": {
+    "path": [
+      "数据库",
+      "MySQL",
+      "分库分表"
+    ]
+  },
+  "mysql.schema": {
+    "path": [
+      "数据库",
+      "MySQL",
+      "表结构设计"
+    ]
+  },
+  "mysql.basic": {
+    "path": [
+      "数据库",
+      "MySQL",
+      "基础"
+    ]
+  },
+  "db.nosql": {
+    "path": [
+      "数据库",
+      "NoSQL",
+      "其他数据库"
+    ]
+  },
+  "redis.data": {
+    "path": [
+      "缓存",
+      "Redis",
+      "数据结构"
+    ]
+  },
+  "redis.persist": {
+    "path": [
+      "缓存",
+      "Redis",
+      "持久化"
+    ]
+  },
+  "redis.expire": {
+    "path": [
+      "缓存",
+      "Redis",
+      "过期与淘汰"
+    ]
+  },
+  "redis.cluster": {
+    "path": [
+      "缓存",
+      "Redis",
+      "高可用与集群"
+    ]
+  },
+  "redis.cache": {
+    "path": [
+      "缓存",
+      "Redis",
+      "缓存问题"
+    ]
+  },
+  "redis.consistency": {
+    "path": [
+      "缓存",
+      "Redis",
+      "一致性与补偿"
+    ]
+  },
+  "redis.lock": {
+    "path": [
+      "缓存",
+      "Redis",
+      "分布式锁"
+    ]
+  },
+  "redis.perf": {
+    "path": [
+      "缓存",
+      "Redis",
+      "性能与运维"
+    ]
+  },
+  "redis.basic": {
+    "path": [
+      "缓存",
+      "Redis",
+      "基础"
+    ]
+  },
+  "mq.basic": {
+    "path": [
+      "消息队列",
+      "基础",
+      "原理"
+    ]
+  },
+  "mq.kafka": {
+    "path": [
+      "消息队列",
+      "Kafka",
+      "原理与使用"
+    ]
+  },
+  "mq.rocketmq": {
+    "path": [
+      "消息队列",
+      "RocketMQ",
+      "原理与使用"
+    ]
+  },
+  "mq.reliable": {
+    "path": [
+      "消息队列",
+      "可靠性",
+      "不丢不重与顺序"
+    ]
+  },
+  "sys.arch": {
+    "path": [
+      "系统设计",
+      "架构",
+      "高并发与场景设计"
+    ]
+  },
+  "sys.distributed": {
+    "path": [
+      "系统设计",
+      "分布式",
+      "理论与一致性"
+    ]
+  },
+  "sys.distributed.id": {
+    "path": [
+      "系统设计",
+      "分布式",
+      "唯一 ID"
+    ]
+  },
+  "sys.distributed.lock": {
+    "path": [
+      "系统设计",
+      "分布式",
+      "分布式锁"
+    ]
+  },
+  "sys.distributed.ratelimit": {
+    "path": [
+      "系统设计",
+      "分布式",
+      "限流与熔断"
+    ]
+  },
+  "sys.distributed.rpc": {
+    "path": [
+      "系统设计",
+      "分布式",
+      "RPC 与注册中心"
+    ]
+  },
+  "sys.micro": {
+    "path": [
+      "系统设计",
+      "微服务",
+      "服务治理"
+    ]
+  },
+  "os.process": {
+    "path": [
+      "操作系统",
+      "进程",
+      "进程与调度"
+    ]
+  },
+  "os.thread": {
+    "path": [
+      "操作系统",
+      "线程",
+      "线程与同步"
+    ]
+  },
+  "os.memory": {
+    "path": [
+      "操作系统",
+      "内存",
+      "虚拟内存"
+    ]
+  },
+  "os.io": {
+    "path": [
+      "操作系统",
+      "IO",
+      "IO 模型"
+    ]
+  },
+  "os.linux": {
+    "path": [
+      "操作系统",
+      "Linux",
+      "常用命令与原理"
+    ]
+  },
+  "net.tcp": {
+    "path": [
+      "计算机网络",
+      "传输层",
+      "TCP/UDP"
+    ]
+  },
+  "net.http": {
+    "path": [
+      "计算机网络",
+      "应用层",
+      "HTTP"
+    ]
+  },
+  "net.https": {
+    "path": [
+      "计算机网络",
+      "应用层",
+      "HTTPS/TLS"
+    ]
+  },
+  "net.dns": {
+    "path": [
+      "计算机网络",
+      "应用层",
+      "DNS"
+    ]
+  },
+  "net.osi": {
+    "path": [
+      "计算机网络",
+      "基础",
+      "分层模型"
+    ]
+  },
+  "net.other": {
+    "path": [
+      "计算机网络",
+      "应用层",
+      "其他协议"
+    ]
+  },
+  "algo.array": {
+    "path": [
+      "编程题",
+      "数组",
+      "数组与矩阵"
+    ]
+  },
+  "algo.string": {
+    "path": [
+      "编程题",
+      "字符串",
+      "字符串处理"
+    ]
+  },
+  "algo.linkedlist": {
+    "path": [
+      "编程题",
+      "链表",
+      "链表操作"
+    ]
+  },
+  "algo.tree": {
+    "path": [
+      "编程题",
+      "树",
+      "二叉树与遍历"
+    ]
+  },
+  "algo.graph": {
+    "path": [
+      "编程题",
+      "图",
+      "图与搜索"
+    ]
+  },
+  "algo.dp": {
+    "path": [
+      "编程题",
+      "动态规划",
+      "DP"
+    ]
+  },
+  "algo.sort": {
+    "path": [
+      "编程题",
+      "排序",
+      "排序与查找"
+    ]
+  },
+  "algo.stack": {
+    "path": [
+      "编程题",
+      "栈与队列",
+      "栈/队列"
+    ]
+  },
+  "algo.heap": {
+    "path": [
+      "编程题",
+      "堆",
+      "堆与 TopK"
+    ]
+  },
+  "algo.greedy": {
+    "path": [
+      "编程题",
+      "贪心",
+      "贪心与模拟"
+    ]
+  },
+  "algo.backtrack": {
+    "path": [
+      "编程题",
+      "回溯",
+      "回溯与 DFS"
+    ]
+  },
+  "algo.binary": {
+    "path": [
+      "编程题",
+      "二分",
+      "二分查找"
+    ]
+  },
+  "algo.math": {
+    "path": [
+      "编程题",
+      "数学",
+      "位运算与数学"
+    ]
+  },
+  "algo.design": {
+    "path": [
+      "编程题",
+      "设计题",
+      "数据结构设计"
+    ]
+  },
+  "algo.concurrent": {
+    "path": [
+      "编程题",
+      "并发",
+      "并发编程实现"
+    ]
+  },
+  "algo.scene": {
+    "path": [
+      "编程题",
+      "场景题",
+      "海量数据与系统场景"
+    ]
+  },
+  "fund.oop": {
+    "path": [
+      "计算机基础",
+      "程序设计",
+      "面向对象与设计模式"
+    ]
+  },
+  "fund.ds": {
+    "path": [
+      "计算机基础",
+      "数据结构",
+      "基础结构"
+    ]
+  },
+  "fund.git": {
+    "path": [
+      "工程实践",
+      "工具",
+      "Git"
+    ]
+  },
+  "fund.docker": {
+    "path": [
+      "工程实践",
+      "部署",
+      "Docker"
+    ]
+  },
+  "fund.k8s": {
+    "path": [
+      "工程实践",
+      "部署",
+      "Kubernetes"
+    ]
+  },
+  "fund.test": {
+    "path": [
+      "工程实践",
+      "质量",
+      "测试"
+    ]
+  },
+  "fund.project": {
+    "path": [
+      "项目",
+      "通用",
+      "项目与经历追问"
+    ]
+  },
+  "fund.behavior": {
+    "path": [
+      "软技能",
+      "面试",
+      "求职与表达"
+    ]
+  },
+  "fund.misc": {
+    "path": [
+      "其他",
+      "未归类",
+      "待细分"
+    ]
+  },
+  "redis.lua": {
+    "path": [
+      "缓存",
+      "Redis",
+      "Lua 脚本与原子性"
+    ]
+  },
+  "mq.rabbitmq": {
+    "path": [
+      "消息队列",
+      "RabbitMQ",
+      "原理与使用"
+    ]
+  },
+  "sys.gateway": {
+    "path": [
+      "系统设计",
+      "网关",
+      "网关与反向代理"
+    ]
+  },
+  "sys.lb": {
+    "path": [
+      "系统设计",
+      "负载均衡",
+      "策略与场景"
+    ]
+  },
+  "algo.puzzle": {
+    "path": [
+      "编程题",
+      "智力题",
+      "智力与推算"
+    ]
+  },
+  "llm.cnn": {
+    "path": [
+      "LLM",
+      "基础",
+      "CNN 与模型对比"
+    ]
+  },
+  "lang.go": {
+    "path": [
+      "Go",
+      "并发",
+      "Channel 与并发原语"
+    ]
+  },
+  "fund.compiler": {
+    "path": [
+      "计算机基础",
+      "编译原理",
+      "基础"
+    ]
+  },
+  "algo.other": {
+    "path": [
+      "编程题",
+      "其他",
+      "未细分题"
+    ]
+  },
+  "os.kernel": {
+    "path": [
+      "操作系统",
+      "内核",
+      "内核态与用户态"
+    ]
+  },
+  "algo.hash": {
+    "path": [
+      "编程题",
+      "哈希",
+      "哈希与相似判定"
+    ]
+  },
+  "lang.python": {
+    "path": [
+      "Python",
+      "语言",
+      "基础与并发"
+    ]
+  },
+  "llm.rnn": {
+    "path": [
+      "LLM",
+      "基础",
+      "RNN/LSTM"
+    ]
+  },
+  "net.websec": {
+    "path": [
+      "计算机网络",
+      "Web 安全",
+      "常见攻击"
+    ]
+  },
+  "fund.frontend": {
+    "path": [
+      "工程实践",
+      "前端",
+      "框架与部署"
+    ]
+  },
+  "lang.cpp": {
+    "path": [
+      "C++",
+      "语言",
+      "基础与内存"
+    ]
+  },
+  "llm.vlm": {
+    "path": [
+      "LLM",
+      "多模态",
+      "VLM/VLA"
+    ]
+  },
+  "fund.build": {
+    "path": [
+      "工程实践",
+      "构建",
+      "Maven/Gradle"
+    ]
+  },
+  "lang.rust": {
+    "path": [
+      "Rust",
+      "语言",
+      "基础与性能"
+    ]
+  },
+  "llm.asr": {
+    "path": [
+      "LLM",
+      "多模态",
+      "语音 ASR"
+    ]
+  },
+  "lang.go.general": {
+    "path": [
+      "Go",
+      "语言",
+      "基础与对比"
+    ]
+  }
+}
