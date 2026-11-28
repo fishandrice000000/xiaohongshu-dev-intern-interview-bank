@@ -85,7 +85,7 @@ python3 scripts/audit_question_bank.py --report data/prepared-audit.json
 - 在 `data/work/global_review.md` 记录实际检查过的边界和真实候选的合并/不合并理由。不能只写“已检查”。
 - 最终全局合并完成后分配 Q 编号，再回填相关题号，避免中间编号错乱。
 
-### 阶段三：交付与自查
+### 阶段三：交付与自
 
 正式交付：
 
