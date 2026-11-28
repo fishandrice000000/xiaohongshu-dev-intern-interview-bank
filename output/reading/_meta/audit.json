@@ -1,0 +1,796 @@
+{
+  "status": "pass",
+  "reading_root": "output/reading",
+  "bank_input_fingerprint": "acec94aedacc3c89c04c8e34169650b186acd020ca58c69228356dd6127169e6",
+  "inputs": {
+    "output/question_bank.json": {
+      "sha256": "d442b5b86b0cab682a3293dfbed84ebea5d8deb05fcbf79046dedd2faddd61f1",
+      "bytes": 3731109
+    },
+    "output/source_mapping.jsonl": {
+      "sha256": "0a5c9a738559083aeb23f10b510fd914db49340d31d5a0e630fe14c92a638110",
+      "bytes": 4715374
+    },
+    "data/prepared/projects.jsonl": {
+      "sha256": "fc813dd7c9ee1838ad6225879858d3c62f9cd027817976437467dd3df311e5ee",
+      "bytes": 271650
+    }
+  },
+  "counts": {
+    "standard_questions_total": 8740,
+    "excluded_standard_questions": 550,
+    "retained_standard_questions": 8190,
+    "body_questions": 8190,
+    "missing_ids": 0,
+    "duplicate_ids": 0,
+    "high_frequency_questions": 84,
+    "invalid_navigation_links": 0,
+    "frequency_errors": 0,
+    "excluded_topic_leaks": 0,
+    "anchor_errors": 0,
+    "high_frequency_errors": 0,
+    "markdown_files": 144,
+    "topic_directories": 14,
+    "empty_files": 0,
+    "cluster_order_errors": 0
+  },
+  "topics": {
+    "计算机网络": 299,
+    "编程题": 449,
+    "Java": 881,
+    "消息队列": 222,
+    "操作系统": 235,
+    "Spring": 166,
+    "Agent": 2535,
+    "数据库": 704,
+    "RAG": 654,
+    "缓存": 701,
+    "计算机基础": 173,
+    "系统设计": 558,
+    "项目": 422,
+    "工程实践": 191
+  },
+  "excluded_topics": {
+    "LLM": 415,
+    "Python": 37,
+    "C++": 44,
+    "Go": 51,
+    "其他": 1,
+    "软技能": 1,
+    "Rust": 1
+  },
+  "files": [
+    {
+      "path": "Agent/Prompt-工程与缓存.md",
+      "questions": 77,
+      "high_frequency": 1
+    },
+    {
+      "path": "Agent/上下文-上下文管理.md",
+      "questions": 250,
+      "high_frequency": 1
+    },
+    {
+      "path": "Agent/基础-概念与组成.md",
+      "questions": 111,
+      "high_frequency": 1
+    },
+    {
+      "path": "Agent/多智能体-协作.md",
+      "questions": 160,
+      "high_frequency": 1
+    },
+    {
+      "path": "Agent/安全-幻觉与防护.md",
+      "questions": 100,
+      "high_frequency": 0
+    },
+    {
+      "path": "Agent/工具-MCP.md",
+      "questions": 71,
+      "high_frequency": 3
+    },
+    {
+      "path": "Agent/工具-Skill.md",
+      "questions": 135,
+      "high_frequency": 1
+    },
+    {
+      "path": "Agent/工具-工具调用.md",
+      "questions": 173,
+      "high_frequency": 1
+    },
+    {
+      "path": "Agent/工程-性能与成本.md",
+      "questions": 54,
+      "high_frequency": 0
+    },
+    {
+      "path": "Agent/工程-架构与设计.md",
+      "questions": 466,
+      "high_frequency": 1
+    },
+    {
+      "path": "Agent/工程-沙箱与执行环境.md",
+      "questions": 34,
+      "high_frequency": 0
+    },
+    {
+      "path": "Agent/应用-代码Agent.md",
+      "questions": 122,
+      "high_frequency": 0
+    },
+    {
+      "path": "Agent/应用评估.md",
+      "questions": 311,
+      "high_frequency": 1
+    },
+    {
+      "path": "Agent/意图-意图识别.md",
+      "questions": 34,
+      "high_frequency": 0
+    },
+    {
+      "path": "Agent/执行机制-Plan-and-Execute.md",
+      "questions": 9,
+      "high_frequency": 0
+    },
+    {
+      "path": "Agent/执行机制-ReAct.md",
+      "questions": 30,
+      "high_frequency": 0
+    },
+    {
+      "path": "Agent/执行机制-执行模式.md",
+      "questions": 14,
+      "high_frequency": 0
+    },
+    {
+      "path": "Agent/执行机制-模式比较.md",
+      "questions": 51,
+      "high_frequency": 2
+    },
+    {
+      "path": "Agent/数据构造.md",
+      "questions": 18,
+      "high_frequency": 0
+    },
+    {
+      "path": "Agent/框架-LangChain-LangGraph.md",
+      "questions": 79,
+      "high_frequency": 1
+    },
+    {
+      "path": "Agent/模型-微调.md",
+      "questions": 12,
+      "high_frequency": 0
+    },
+    {
+      "path": "Agent/规划-任务规划.md",
+      "questions": 31,
+      "high_frequency": 0
+    },
+    {
+      "path": "Agent/记忆-记忆系统.md",
+      "questions": 193,
+      "high_frequency": 0
+    },
+    {
+      "path": "Java/JVM-内存结构.md",
+      "questions": 60,
+      "high_frequency": 1
+    },
+    {
+      "path": "Java/JVM-垃圾回收.md",
+      "questions": 91,
+      "high_frequency": 0
+    },
+    {
+      "path": "Java/JVM-类加载.md",
+      "questions": 20,
+      "high_frequency": 1
+    },
+    {
+      "path": "Java/JVM-调优与排查.md",
+      "questions": 57,
+      "high_frequency": 0
+    },
+    {
+      "path": "Java/并发-CAS与原子类.md",
+      "questions": 13,
+      "high_frequency": 0
+    },
+    {
+      "path": "Java/并发-Future-CompletableFuture.md",
+      "questions": 13,
+      "high_frequency": 0
+    },
+    {
+      "path": "Java/并发-JMM与volatile.md",
+      "questions": 39,
+      "high_frequency": 1
+    },
+    {
+      "path": "Java/并发-并发工具类.md",
+      "questions": 19,
+      "high_frequency": 0
+    },
+    {
+      "path": "Java/并发-并发问题与排查.md",
+      "questions": 29,
+      "high_frequency": 0
+    },
+    {
+      "path": "Java/并发-线程基础.md",
+      "questions": 44,
+      "high_frequency": 2
+    },
+    {
+      "path": "Java/并发-线程池.md",
+      "questions": 159,
+      "high_frequency": 4
+    },
+    {
+      "path": "Java/并发-锁与AQS.md",
+      "questions": 106,
+      "high_frequency": 4
+    },
+    {
+      "path": "Java/持久层-MyBatis.md",
+      "questions": 6,
+      "high_frequency": 0
+    },
+    {
+      "path": "Java/语言基础.md",
+      "questions": 84,
+      "high_frequency": 1
+    },
+    {
+      "path": "Java/集合-ConcurrentHashMap.md",
+      "questions": 27,
+      "high_frequency": 2
+    },
+    {
+      "path": "Java/集合-HashMap.md",
+      "questions": 83,
+      "high_frequency": 4
+    },
+    {
+      "path": "Java/集合-List.md",
+      "questions": 9,
+      "high_frequency": 1
+    },
+    {
+      "path": "Java/集合-Set.md",
+      "questions": 2,
+      "high_frequency": 0
+    },
+    {
+      "path": "Java/集合-其他容器.md",
+      "questions": 20,
+      "high_frequency": 0
+    },
+    {
+      "path": "RAG/优化-效果优化.md",
+      "questions": 38,
+      "high_frequency": 0
+    },
+    {
+      "path": "RAG/变体-多模态与GraphRAG.md",
+      "questions": 48,
+      "high_frequency": 0
+    },
+    {
+      "path": "RAG/基础-原理与完整流程.md",
+      "questions": 73,
+      "high_frequency": 2
+    },
+    {
+      "path": "RAG/工程-系统实现.md",
+      "questions": 70,
+      "high_frequency": 0
+    },
+    {
+      "path": "RAG/检索-召回策略.md",
+      "questions": 93,
+      "high_frequency": 0
+    },
+    {
+      "path": "RAG/检索-向量索引与ANN.md",
+      "questions": 88,
+      "high_frequency": 0
+    },
+    {
+      "path": "RAG/检索-多路融合RRF与MMR.md",
+      "questions": 20,
+      "high_frequency": 0
+    },
+    {
+      "path": "RAG/检索-查询改写与扩展.md",
+      "questions": 28,
+      "high_frequency": 0
+    },
+    {
+      "path": "RAG/检索-重排.md",
+      "questions": 18,
+      "high_frequency": 0
+    },
+    {
+      "path": "RAG/索引-切分与Embedding.md",
+      "questions": 97,
+      "high_frequency": 1
+    },
+    {
+      "path": "RAG/评估-效果与排查.md",
+      "questions": 81,
+      "high_frequency": 0
+    },
+    {
+      "path": "Spring/Web-Spring-MVC.md",
+      "questions": 8,
+      "high_frequency": 0
+    },
+    {
+      "path": "Spring/安全-认证授权.md",
+      "questions": 44,
+      "high_frequency": 0
+    },
+    {
+      "path": "Spring/数据-事务.md",
+      "questions": 33,
+      "high_frequency": 0
+    },
+    {
+      "path": "Spring/核心机制.md",
+      "questions": 51,
+      "high_frequency": 2
+    },
+    {
+      "path": "Spring/框架-SpringBoot与SpringCloud.md",
+      "questions": 30,
+      "high_frequency": 1
+    },
+    {
+      "path": "工程实践/前端-框架与部署.md",
+      "questions": 43,
+      "high_frequency": 0
+    },
+    {
+      "path": "工程实践/工具-Git.md",
+      "questions": 10,
+      "high_frequency": 0
+    },
+    {
+      "path": "工程实践/构建-Maven与Gradle.md",
+      "questions": 3,
+      "high_frequency": 0
+    },
+    {
+      "path": "工程实践/质量-测试.md",
+      "questions": 114,
+      "high_frequency": 0
+    },
+    {
+      "path": "工程实践/部署-Docker与Kubernetes.md",
+      "questions": 21,
+      "high_frequency": 0
+    },
+    {
+      "path": "操作系统/IO-IO模型.md",
+      "questions": 40,
+      "high_frequency": 0
+    },
+    {
+      "path": "操作系统/Linux-常用命令与原理.md",
+      "questions": 30,
+      "high_frequency": 0
+    },
+    {
+      "path": "操作系统/内存-虚拟内存.md",
+      "questions": 38,
+      "high_frequency": 1
+    },
+    {
+      "path": "操作系统/内核-内核态与用户态.md",
+      "questions": 8,
+      "high_frequency": 1
+    },
+    {
+      "path": "操作系统/线程-线程与同步.md",
+      "questions": 63,
+      "high_frequency": 0
+    },
+    {
+      "path": "操作系统/进程-进程与调度.md",
+      "questions": 56,
+      "high_frequency": 3
+    },
+    {
+      "path": "数据库/MySQL-MVCC.md",
+      "questions": 38,
+      "high_frequency": 1
+    },
+    {
+      "path": "数据库/MySQL-SQL与优化.md",
+      "questions": 118,
+      "high_frequency": 1
+    },
+    {
+      "path": "数据库/MySQL-主从与复制.md",
+      "questions": 11,
+      "high_frequency": 0
+    },
+    {
+      "path": "数据库/MySQL-事务.md",
+      "questions": 77,
+      "high_frequency": 2
+    },
+    {
+      "path": "数据库/MySQL-分库分表.md",
+      "questions": 27,
+      "high_frequency": 0
+    },
+    {
+      "path": "数据库/MySQL-基础.md",
+      "questions": 12,
+      "high_frequency": 0
+    },
+    {
+      "path": "数据库/MySQL-存储与日志.md",
+      "questions": 46,
+      "high_frequency": 1
+    },
+    {
+      "path": "数据库/MySQL-索引.md",
+      "questions": 220,
+      "high_frequency": 5
+    },
+    {
+      "path": "数据库/MySQL-表结构设计.md",
+      "questions": 50,
+      "high_frequency": 0
+    },
+    {
+      "path": "数据库/MySQL-锁.md",
+      "questions": 76,
+      "high_frequency": 1
+    },
+    {
+      "path": "数据库/NoSQL-其他数据库.md",
+      "questions": 29,
+      "high_frequency": 0
+    },
+    {
+      "path": "消息队列/Kafka-原理与使用.md",
+      "questions": 27,
+      "high_frequency": 1
+    },
+    {
+      "path": "消息队列/RabbitMQ-原理与使用.md",
+      "questions": 22,
+      "high_frequency": 0
+    },
+    {
+      "path": "消息队列/RocketMQ-原理与使用.md",
+      "questions": 9,
+      "high_frequency": 0
+    },
+    {
+      "path": "消息队列/可靠性-不丢不重与顺序.md",
+      "questions": 85,
+      "high_frequency": 0
+    },
+    {
+      "path": "消息队列/基础-原理.md",
+      "questions": 79,
+      "high_frequency": 0
+    },
+    {
+      "path": "系统设计/分布式-RPC与注册中心.md",
+      "questions": 21,
+      "high_frequency": 0
+    },
+    {
+      "path": "系统设计/分布式-唯一ID.md",
+      "questions": 12,
+      "high_frequency": 0
+    },
+    {
+      "path": "系统设计/分布式-理论与一致性.md",
+      "questions": 47,
+      "high_frequency": 0
+    },
+    {
+      "path": "系统设计/分布式-限流与熔断.md",
+      "questions": 47,
+      "high_frequency": 0
+    },
+    {
+      "path": "系统设计/分布式锁.md",
+      "questions": 26,
+      "high_frequency": 0
+    },
+    {
+      "path": "系统设计/微服务-服务治理.md",
+      "questions": 13,
+      "high_frequency": 0
+    },
+    {
+      "path": "系统设计/架构-高并发与场景设计.md",
+      "questions": 375,
+      "high_frequency": 0
+    },
+    {
+      "path": "系统设计/网关-网关与反向代理.md",
+      "questions": 5,
+      "high_frequency": 0
+    },
+    {
+      "path": "系统设计/负载均衡-策略与场景.md",
+      "questions": 12,
+      "high_frequency": 0
+    },
+    {
+      "path": "缓存/Redis-Lua脚本与原子性.md",
+      "questions": 44,
+      "high_frequency": 0
+    },
+    {
+      "path": "缓存/Redis-一致性与补偿.md",
+      "questions": 150,
+      "high_frequency": 1
+    },
+    {
+      "path": "缓存/Redis-分布式锁.md",
+      "questions": 76,
+      "high_frequency": 1
+    },
+    {
+      "path": "缓存/Redis-基础.md",
+      "questions": 49,
+      "high_frequency": 0
+    },
+    {
+      "path": "缓存/Redis-性能与运维.md",
+      "questions": 60,
+      "high_frequency": 1
+    },
+    {
+      "path": "缓存/Redis-持久化.md",
+      "questions": 26,
+      "high_frequency": 1
+    },
+    {
+      "path": "缓存/Redis-数据结构.md",
+      "questions": 106,
+      "high_frequency": 2
+    },
+    {
+      "path": "缓存/Redis-缓存问题.md",
+      "questions": 103,
+      "high_frequency": 0
+    },
+    {
+      "path": "缓存/Redis-过期与淘汰.md",
+      "questions": 34,
+      "high_frequency": 1
+    },
+    {
+      "path": "缓存/Redis-高可用与集群.md",
+      "questions": 53,
+      "high_frequency": 0
+    },
+    {
+      "path": "编程题/二分查找.md",
+      "questions": 12,
+      "high_frequency": 0
+    },
+    {
+      "path": "编程题/二叉树与遍历.md",
+      "questions": 33,
+      "high_frequency": 1
+    },
+    {
+      "path": "编程题/位运算与数学.md",
+      "questions": 14,
+      "high_frequency": 0
+    },
+    {
+      "path": "编程题/其他编程题.md",
+      "questions": 6,
+      "high_frequency": 0
+    },
+    {
+      "path": "编程题/动态规划.md",
+      "questions": 38,
+      "high_frequency": 1
+    },
+    {
+      "path": "编程题/哈希与相似判定.md",
+      "questions": 6,
+      "high_frequency": 0
+    },
+    {
+      "path": "编程题/回溯与DFS.md",
+      "questions": 12,
+      "high_frequency": 0
+    },
+    {
+      "path": "编程题/图与搜索.md",
+      "questions": 17,
+      "high_frequency": 1
+    },
+    {
+      "path": "编程题/堆与TopK.md",
+      "questions": 23,
+      "high_frequency": 0
+    },
+    {
+      "path": "编程题/字符串处理.md",
+      "questions": 43,
+      "high_frequency": 2
+    },
+    {
+      "path": "编程题/并发编程实现.md",
+      "questions": 19,
+      "high_frequency": 0
+    },
+    {
+      "path": "编程题/排序与查找.md",
+      "questions": 33,
+      "high_frequency": 1
+    },
+    {
+      "path": "编程题/数据结构设计.md",
+      "questions": 62,
+      "high_frequency": 2
+    },
+    {
+      "path": "编程题/数组与矩阵.md",
+      "questions": 53,
+      "high_frequency": 4
+    },
+    {
+      "path": "编程题/智力与推算.md",
+      "questions": 9,
+      "high_frequency": 0
+    },
+    {
+      "path": "编程题/栈与队列.md",
+      "questions": 8,
+      "high_frequency": 1
+    },
+    {
+      "path": "编程题/海量数据与系统场景.md",
+      "questions": 24,
+      "high_frequency": 0
+    },
+    {
+      "path": "编程题/贪心与模拟.md",
+      "questions": 2,
+      "high_frequency": 0
+    },
+    {
+      "path": "编程题/链表操作.md",
+      "questions": 35,
+      "high_frequency": 3
+    },
+    {
+      "path": "计算机基础/数据结构-基础结构.md",
+      "questions": 99,
+      "high_frequency": 0
+    },
+    {
+      "path": "计算机基础/程序设计-面向对象与设计模式.md",
+      "questions": 71,
+      "high_frequency": 0
+    },
+    {
+      "path": "计算机基础/编译原理-基础.md",
+      "questions": 3,
+      "high_frequency": 0
+    },
+    {
+      "path": "计算机网络/Web安全-常见攻击.md",
+      "questions": 2,
+      "high_frequency": 0
+    },
+    {
+      "path": "计算机网络/传输层-TCP-UDP.md",
+      "questions": 97,
+      "high_frequency": 2
+    },
+    {
+      "path": "计算机网络/基础-分层模型.md",
+      "questions": 15,
+      "high_frequency": 0
+    },
+    {
+      "path": "计算机网络/应用层-DNS.md",
+      "questions": 11,
+      "high_frequency": 0
+    },
+    {
+      "path": "计算机网络/应用层-HTTP.md",
+      "questions": 114,
+      "high_frequency": 0
+    },
+    {
+      "path": "计算机网络/应用层-HTTPS-TLS.md",
+      "questions": 34,
+      "high_frequency": 1
+    },
+    {
+      "path": "计算机网络/应用层-其他协议.md",
+      "questions": 26,
+      "high_frequency": 0
+    },
+    {
+      "path": "项目/Agent平台与多智能体.md",
+      "questions": 58,
+      "high_frequency": 0
+    },
+    {
+      "path": "项目/Agent应用与大模型项目.md",
+      "questions": 68,
+      "high_frequency": 0
+    },
+    {
+      "path": "项目/Coding-Agent与代码智能体.md",
+      "questions": 22,
+      "high_frequency": 0
+    },
+    {
+      "path": "项目/IM客服与社交.md",
+      "questions": 15,
+      "high_frequency": 0
+    },
+    {
+      "path": "项目/RAG与知识库.md",
+      "questions": 14,
+      "high_frequency": 0
+    },
+    {
+      "path": "项目/业务平台与全栈系统.md",
+      "questions": 20,
+      "high_frequency": 0
+    },
+    {
+      "path": "项目/其他与背景未注明项目.md",
+      "questions": 72,
+      "high_frequency": 0
+    },
+    {
+      "path": "项目/电商营销与支付.md",
+      "questions": 62,
+      "high_frequency": 0
+    },
+    {
+      "path": "项目/算法数据与科研.md",
+      "questions": 34,
+      "high_frequency": 0
+    },
+    {
+      "path": "项目/通用项目与研发流程.md",
+      "questions": 19,
+      "high_frequency": 0
+    },
+    {
+      "path": "项目/高并发分布式与基础架构.md",
+      "questions": 38,
+      "high_frequency": 0
+    }
+  ],
+  "errors": [],
+  "checks": {
+    "retained_set_exact": true,
+    "frequency_exact": true,
+    "high_frequency_complete": true,
+    "high_frequency_links_valid": true,
+    "navigation_links_valid": true,
+    "readme_covers_all_files": true,
+    "no_excluded_topic_leaks": true,
+    "anchors_unique": true,
+    "topic_clusters_contiguous": true
+  }
+}

@@ -1,0 +1,2217 @@
+{
+  "primary_order": [
+    "计算机基础",
+    "编程题",
+    "计算机网络",
+    "操作系统",
+    "Java",
+    "Spring",
+    "数据库",
+    "缓存",
+    "消息队列",
+    "系统设计",
+    "工程实践",
+    "RAG",
+    "Agent",
+    "项目"
+  ],
+  "excluded_primaries": [
+    "C++",
+    "Go",
+    "LLM",
+    "Python",
+    "Rust",
+    "其他",
+    "软技能"
+  ],
+  "topic_counts": {
+    "计算机网络": 299,
+    "编程题": 449,
+    "Java": 881,
+    "消息队列": 222,
+    "操作系统": 235,
+    "Spring": 166,
+    "Agent": 2535,
+    "数据库": 704,
+    "RAG": 654,
+    "缓存": 701,
+    "计算机基础": 173,
+    "系统设计": 558,
+    "项目": 422,
+    "工程实践": 191
+  },
+  "total_questions": 8190,
+  "total_high_frequency": 84,
+  "files": [
+    {
+      "path": "计算机基础/数据结构-基础结构.md",
+      "title": "数据结构：基础结构",
+      "link_title": "数据结构：基础结构",
+      "primary": "计算机基础",
+      "secondary": "数据结构",
+      "tertiaries": [
+        "基础结构"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 99,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "计算机基础/程序设计-面向对象与设计模式.md",
+      "title": "程序设计：面向对象与设计模式",
+      "link_title": "程序设计：面向对象与设计模式",
+      "primary": "计算机基础",
+      "secondary": "程序设计",
+      "tertiaries": [
+        "面向对象与设计模式"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 71,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "计算机基础/编译原理-基础.md",
+      "title": "编译原理：基础",
+      "link_title": "编译原理：基础",
+      "primary": "计算机基础",
+      "secondary": "编译原理",
+      "tertiaries": [
+        "基础"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 3,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "编程题/数组与矩阵.md",
+      "title": "数组与矩阵",
+      "link_title": "数组与矩阵",
+      "primary": "编程题",
+      "secondary": "数组",
+      "tertiaries": [
+        "数组与矩阵"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 53,
+      "high_frequency": 4,
+      "projects": 0
+    },
+    {
+      "path": "编程题/字符串处理.md",
+      "title": "字符串处理",
+      "link_title": "字符串处理",
+      "primary": "编程题",
+      "secondary": "字符串",
+      "tertiaries": [
+        "字符串处理"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 43,
+      "high_frequency": 2,
+      "projects": 0
+    },
+    {
+      "path": "编程题/链表操作.md",
+      "title": "链表操作",
+      "link_title": "链表操作",
+      "primary": "编程题",
+      "secondary": "链表",
+      "tertiaries": [
+        "链表操作"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 35,
+      "high_frequency": 3,
+      "projects": 0
+    },
+    {
+      "path": "编程题/栈与队列.md",
+      "title": "栈/队列",
+      "link_title": "栈/队列",
+      "primary": "编程题",
+      "secondary": "栈与队列",
+      "tertiaries": [
+        "栈/队列"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 8,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "编程题/哈希与相似判定.md",
+      "title": "哈希与相似判定",
+      "link_title": "哈希与相似判定",
+      "primary": "编程题",
+      "secondary": "哈希",
+      "tertiaries": [
+        "哈希与相似判定"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 6,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "编程题/堆与TopK.md",
+      "title": "堆与 TopK",
+      "link_title": "堆与 TopK",
+      "primary": "编程题",
+      "secondary": "堆",
+      "tertiaries": [
+        "堆与 TopK"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 23,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "编程题/二叉树与遍历.md",
+      "title": "二叉树与遍历",
+      "link_title": "二叉树与遍历",
+      "primary": "编程题",
+      "secondary": "树",
+      "tertiaries": [
+        "二叉树与遍历"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 33,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "编程题/图与搜索.md",
+      "title": "图与搜索",
+      "link_title": "图与搜索",
+      "primary": "编程题",
+      "secondary": "图",
+      "tertiaries": [
+        "图与搜索"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 17,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "编程题/排序与查找.md",
+      "title": "排序与查找",
+      "link_title": "排序与查找",
+      "primary": "编程题",
+      "secondary": "排序",
+      "tertiaries": [
+        "排序与查找"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 33,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "编程题/二分查找.md",
+      "title": "二分查找",
+      "link_title": "二分查找",
+      "primary": "编程题",
+      "secondary": "二分",
+      "tertiaries": [
+        "二分查找"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 12,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "编程题/动态规划.md",
+      "title": "DP",
+      "link_title": "DP",
+      "primary": "编程题",
+      "secondary": "动态规划",
+      "tertiaries": [
+        "DP"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 38,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "编程题/回溯与DFS.md",
+      "title": "回溯与 DFS",
+      "link_title": "回溯与 DFS",
+      "primary": "编程题",
+      "secondary": "回溯",
+      "tertiaries": [
+        "回溯与 DFS"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 12,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "编程题/贪心与模拟.md",
+      "title": "贪心与模拟",
+      "link_title": "贪心与模拟",
+      "primary": "编程题",
+      "secondary": "贪心",
+      "tertiaries": [
+        "贪心与模拟"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 2,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "编程题/位运算与数学.md",
+      "title": "位运算与数学",
+      "link_title": "位运算与数学",
+      "primary": "编程题",
+      "secondary": "数学",
+      "tertiaries": [
+        "位运算与数学"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 14,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "编程题/数据结构设计.md",
+      "title": "数据结构设计",
+      "link_title": "数据结构设计",
+      "primary": "编程题",
+      "secondary": "设计题",
+      "tertiaries": [
+        "数据结构设计"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 62,
+      "high_frequency": 2,
+      "projects": 0
+    },
+    {
+      "path": "编程题/并发编程实现.md",
+      "title": "并发编程实现",
+      "link_title": "并发编程实现",
+      "primary": "编程题",
+      "secondary": "并发",
+      "tertiaries": [
+        "并发编程实现"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 19,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "编程题/海量数据与系统场景.md",
+      "title": "海量数据与系统场景",
+      "link_title": "海量数据与系统场景",
+      "primary": "编程题",
+      "secondary": "场景题",
+      "tertiaries": [
+        "海量数据与系统场景"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 24,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "编程题/智力与推算.md",
+      "title": "智力与推算",
+      "link_title": "智力与推算",
+      "primary": "编程题",
+      "secondary": "智力题",
+      "tertiaries": [
+        "智力与推算"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 9,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "编程题/其他编程题.md",
+      "title": "未细分题",
+      "link_title": "未细分题",
+      "primary": "编程题",
+      "secondary": "其他",
+      "tertiaries": [
+        "未细分题"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 6,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "计算机网络/基础-分层模型.md",
+      "title": "基础：分层模型",
+      "link_title": "基础：分层模型",
+      "primary": "计算机网络",
+      "secondary": "基础",
+      "tertiaries": [
+        "分层模型"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 15,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "计算机网络/传输层-TCP-UDP.md",
+      "title": "传输层：TCP/UDP",
+      "link_title": "传输层：TCP/UDP",
+      "primary": "计算机网络",
+      "secondary": "传输层",
+      "tertiaries": [
+        "TCP/UDP"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 97,
+      "high_frequency": 2,
+      "projects": 0
+    },
+    {
+      "path": "计算机网络/应用层-HTTP.md",
+      "title": "应用层：HTTP",
+      "link_title": "应用层：HTTP",
+      "primary": "计算机网络",
+      "secondary": "应用层",
+      "tertiaries": [
+        "HTTP"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 114,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "计算机网络/应用层-HTTPS-TLS.md",
+      "title": "应用层：HTTPS/TLS",
+      "link_title": "应用层：HTTPS/TLS",
+      "primary": "计算机网络",
+      "secondary": "应用层",
+      "tertiaries": [
+        "HTTPS/TLS"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 34,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "计算机网络/应用层-DNS.md",
+      "title": "应用层：DNS",
+      "link_title": "应用层：DNS",
+      "primary": "计算机网络",
+      "secondary": "应用层",
+      "tertiaries": [
+        "DNS"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 11,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "计算机网络/应用层-其他协议.md",
+      "title": "应用层：其他协议",
+      "link_title": "应用层：其他协议",
+      "primary": "计算机网络",
+      "secondary": "应用层",
+      "tertiaries": [
+        "其他协议"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 26,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "计算机网络/Web安全-常见攻击.md",
+      "title": "Web 安全：常见攻击",
+      "link_title": "Web 安全：常见攻击",
+      "primary": "计算机网络",
+      "secondary": "Web 安全",
+      "tertiaries": [
+        "常见攻击"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 2,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "操作系统/进程-进程与调度.md",
+      "title": "进程：进程与调度",
+      "link_title": "进程：进程与调度",
+      "primary": "操作系统",
+      "secondary": "进程",
+      "tertiaries": [
+        "进程与调度"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 56,
+      "high_frequency": 3,
+      "projects": 0
+    },
+    {
+      "path": "操作系统/线程-线程与同步.md",
+      "title": "线程：线程与同步",
+      "link_title": "线程：线程与同步",
+      "primary": "操作系统",
+      "secondary": "线程",
+      "tertiaries": [
+        "线程与同步"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 63,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "操作系统/内存-虚拟内存.md",
+      "title": "内存：虚拟内存",
+      "link_title": "内存：虚拟内存",
+      "primary": "操作系统",
+      "secondary": "内存",
+      "tertiaries": [
+        "虚拟内存"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 38,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "操作系统/IO-IO模型.md",
+      "title": "IO：IO 模型",
+      "link_title": "IO：IO 模型",
+      "primary": "操作系统",
+      "secondary": "IO",
+      "tertiaries": [
+        "IO 模型"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 40,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "操作系统/Linux-常用命令与原理.md",
+      "title": "Linux：常用命令与原理",
+      "link_title": "Linux：常用命令与原理",
+      "primary": "操作系统",
+      "secondary": "Linux",
+      "tertiaries": [
+        "常用命令与原理"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 30,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "操作系统/内核-内核态与用户态.md",
+      "title": "内核：内核态与用户态",
+      "link_title": "内核：内核态与用户态",
+      "primary": "操作系统",
+      "secondary": "内核",
+      "tertiaries": [
+        "内核态与用户态"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 8,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "Java/语言基础.md",
+      "title": "语言基础",
+      "link_title": "语言基础",
+      "primary": "Java",
+      "secondary": "语言基础",
+      "tertiaries": [
+        "语法与特性",
+        "版本特性",
+        "异常",
+        "String",
+        "泛型",
+        "面向对象",
+        "反射",
+        "Stream",
+        "IO/NIO"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 84,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "Java/集合-HashMap.md",
+      "title": "集合：HashMap",
+      "link_title": "集合：HashMap",
+      "primary": "Java",
+      "secondary": "集合",
+      "tertiaries": [
+        "HashMap"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 83,
+      "high_frequency": 4,
+      "projects": 0
+    },
+    {
+      "path": "Java/集合-ConcurrentHashMap.md",
+      "title": "集合：ConcurrentHashMap",
+      "link_title": "集合：ConcurrentHashMap",
+      "primary": "Java",
+      "secondary": "集合",
+      "tertiaries": [
+        "ConcurrentHashMap"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 27,
+      "high_frequency": 2,
+      "projects": 0
+    },
+    {
+      "path": "Java/集合-其他容器.md",
+      "title": "集合：其他容器",
+      "link_title": "集合：其他容器",
+      "primary": "Java",
+      "secondary": "集合",
+      "tertiaries": [
+        "其他容器"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 20,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "Java/集合-List.md",
+      "title": "集合：List",
+      "link_title": "集合：List",
+      "primary": "Java",
+      "secondary": "集合",
+      "tertiaries": [
+        "List"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 9,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "Java/集合-Set.md",
+      "title": "集合：Set",
+      "link_title": "集合：Set",
+      "primary": "Java",
+      "secondary": "集合",
+      "tertiaries": [
+        "Set"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 2,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "Java/并发-线程基础.md",
+      "title": "并发：线程基础",
+      "link_title": "并发：线程基础",
+      "primary": "Java",
+      "secondary": "并发",
+      "tertiaries": [
+        "线程基础"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 44,
+      "high_frequency": 2,
+      "projects": 0
+    },
+    {
+      "path": "Java/并发-线程池.md",
+      "title": "并发：线程池",
+      "link_title": "并发：线程池",
+      "primary": "Java",
+      "secondary": "并发",
+      "tertiaries": [
+        "线程池"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 159,
+      "high_frequency": 4,
+      "projects": 0
+    },
+    {
+      "path": "Java/并发-锁与AQS.md",
+      "title": "并发：锁与 AQS",
+      "link_title": "并发：锁与 AQS",
+      "primary": "Java",
+      "secondary": "并发",
+      "tertiaries": [
+        "锁与 AQS"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 106,
+      "high_frequency": 4,
+      "projects": 0
+    },
+    {
+      "path": "Java/并发-JMM与volatile.md",
+      "title": "并发：JMM 与 volatile",
+      "link_title": "并发：JMM 与 volatile",
+      "primary": "Java",
+      "secondary": "并发",
+      "tertiaries": [
+        "JMM 与 volatile"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 39,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "Java/并发-CAS与原子类.md",
+      "title": "并发：CAS 与原子类",
+      "link_title": "并发：CAS 与原子类",
+      "primary": "Java",
+      "secondary": "并发",
+      "tertiaries": [
+        "CAS 与原子类"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 13,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "Java/并发-并发工具类.md",
+      "title": "并发：并发工具类",
+      "link_title": "并发：并发工具类",
+      "primary": "Java",
+      "secondary": "并发",
+      "tertiaries": [
+        "并发工具类"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 19,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "Java/并发-Future-CompletableFuture.md",
+      "title": "并发：Future/CompletableFuture",
+      "link_title": "并发：Future/CompletableFuture",
+      "primary": "Java",
+      "secondary": "并发",
+      "tertiaries": [
+        "Future/CompletableFuture"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 13,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "Java/并发-并发问题与排查.md",
+      "title": "并发：并发问题与排查",
+      "link_title": "并发：并发问题与排查",
+      "primary": "Java",
+      "secondary": "并发",
+      "tertiaries": [
+        "并发问题与排查"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 29,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "Java/JVM-内存结构.md",
+      "title": "JVM：内存结构",
+      "link_title": "JVM：内存结构",
+      "primary": "Java",
+      "secondary": "JVM",
+      "tertiaries": [
+        "内存结构"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 60,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "Java/JVM-垃圾回收.md",
+      "title": "JVM：垃圾回收",
+      "link_title": "JVM：垃圾回收",
+      "primary": "Java",
+      "secondary": "JVM",
+      "tertiaries": [
+        "垃圾回收"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 91,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "Java/JVM-类加载.md",
+      "title": "JVM：类加载",
+      "link_title": "JVM：类加载",
+      "primary": "Java",
+      "secondary": "JVM",
+      "tertiaries": [
+        "类加载"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 20,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "Java/JVM-调优与排查.md",
+      "title": "JVM：调优与排查",
+      "link_title": "JVM：调优与排查",
+      "primary": "Java",
+      "secondary": "JVM",
+      "tertiaries": [
+        "调优与排查"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 57,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "Java/持久层-MyBatis.md",
+      "title": "持久层：MyBatis",
+      "link_title": "持久层：MyBatis",
+      "primary": "Java",
+      "secondary": "持久层",
+      "tertiaries": [
+        "MyBatis"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 6,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "Spring/核心机制.md",
+      "title": "核心：IoC / AOP / 循环依赖 / 扩展点",
+      "link_title": "核心：IoC / AOP / 循环依赖 / 扩展点",
+      "primary": "Spring",
+      "secondary": "核心",
+      "tertiaries": [
+        "IoC",
+        "AOP",
+        "循环依赖",
+        "扩展点"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 51,
+      "high_frequency": 2,
+      "projects": 0
+    },
+    {
+      "path": "Spring/数据-事务.md",
+      "title": "数据：事务",
+      "link_title": "数据：事务",
+      "primary": "Spring",
+      "secondary": "数据",
+      "tertiaries": [
+        "事务"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 33,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "Spring/Web-Spring-MVC.md",
+      "title": "Web：Spring MVC",
+      "link_title": "Web：Spring MVC",
+      "primary": "Spring",
+      "secondary": "Web",
+      "tertiaries": [
+        "Spring MVC"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 8,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "Spring/安全-认证授权.md",
+      "title": "安全：认证授权",
+      "link_title": "安全：认证授权",
+      "primary": "Spring",
+      "secondary": "安全",
+      "tertiaries": [
+        "认证授权"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 44,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "Spring/框架-SpringBoot与SpringCloud.md",
+      "title": "框架：Spring Boot / Spring Cloud",
+      "link_title": "框架：Spring Boot / Spring Cloud",
+      "primary": "Spring",
+      "secondary": "框架",
+      "tertiaries": [
+        "Spring Boot",
+        "Spring Cloud"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 30,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "数据库/MySQL-基础.md",
+      "title": "MySQL：基础",
+      "link_title": "MySQL：基础",
+      "primary": "数据库",
+      "secondary": "MySQL",
+      "tertiaries": [
+        "基础"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 12,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "数据库/MySQL-索引.md",
+      "title": "MySQL：索引",
+      "link_title": "MySQL：索引",
+      "primary": "数据库",
+      "secondary": "MySQL",
+      "tertiaries": [
+        "索引"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 220,
+      "high_frequency": 5,
+      "projects": 0
+    },
+    {
+      "path": "数据库/MySQL-事务.md",
+      "title": "MySQL：事务",
+      "link_title": "MySQL：事务",
+      "primary": "数据库",
+      "secondary": "MySQL",
+      "tertiaries": [
+        "事务"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 77,
+      "high_frequency": 2,
+      "projects": 0
+    },
+    {
+      "path": "数据库/MySQL-MVCC.md",
+      "title": "MySQL：MVCC",
+      "link_title": "MySQL：MVCC",
+      "primary": "数据库",
+      "secondary": "MySQL",
+      "tertiaries": [
+        "MVCC"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 38,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "数据库/MySQL-锁.md",
+      "title": "MySQL：锁",
+      "link_title": "MySQL：锁",
+      "primary": "数据库",
+      "secondary": "MySQL",
+      "tertiaries": [
+        "锁"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 76,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "数据库/MySQL-SQL与优化.md",
+      "title": "MySQL：SQL 与优化",
+      "link_title": "MySQL：SQL 与优化",
+      "primary": "数据库",
+      "secondary": "MySQL",
+      "tertiaries": [
+        "SQL 与优化"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 118,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "数据库/MySQL-表结构设计.md",
+      "title": "MySQL：表结构设计",
+      "link_title": "MySQL：表结构设计",
+      "primary": "数据库",
+      "secondary": "MySQL",
+      "tertiaries": [
+        "表结构设计"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 50,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "数据库/MySQL-存储与日志.md",
+      "title": "MySQL：存储与日志",
+      "link_title": "MySQL：存储与日志",
+      "primary": "数据库",
+      "secondary": "MySQL",
+      "tertiaries": [
+        "存储与日志"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 46,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "数据库/MySQL-分库分表.md",
+      "title": "MySQL：分库分表",
+      "link_title": "MySQL：分库分表",
+      "primary": "数据库",
+      "secondary": "MySQL",
+      "tertiaries": [
+        "分库分表"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 27,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "数据库/MySQL-主从与复制.md",
+      "title": "MySQL：主从与复制",
+      "link_title": "MySQL：主从与复制",
+      "primary": "数据库",
+      "secondary": "MySQL",
+      "tertiaries": [
+        "主从与复制"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 11,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "数据库/NoSQL-其他数据库.md",
+      "title": "NoSQL：其他数据库",
+      "link_title": "NoSQL：其他数据库",
+      "primary": "数据库",
+      "secondary": "NoSQL",
+      "tertiaries": [
+        "其他数据库"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 29,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "缓存/Redis-基础.md",
+      "title": "Redis：基础",
+      "link_title": "Redis：基础",
+      "primary": "缓存",
+      "secondary": "Redis",
+      "tertiaries": [
+        "基础"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 49,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "缓存/Redis-数据结构.md",
+      "title": "Redis：数据结构",
+      "link_title": "Redis：数据结构",
+      "primary": "缓存",
+      "secondary": "Redis",
+      "tertiaries": [
+        "数据结构"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 106,
+      "high_frequency": 2,
+      "projects": 0
+    },
+    {
+      "path": "缓存/Redis-缓存问题.md",
+      "title": "Redis：缓存问题",
+      "link_title": "Redis：缓存问题",
+      "primary": "缓存",
+      "secondary": "Redis",
+      "tertiaries": [
+        "缓存问题"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 103,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "缓存/Redis-一致性与补偿.md",
+      "title": "Redis：一致性与补偿",
+      "link_title": "Redis：一致性与补偿",
+      "primary": "缓存",
+      "secondary": "Redis",
+      "tertiaries": [
+        "一致性与补偿"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 150,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "缓存/Redis-过期与淘汰.md",
+      "title": "Redis：过期与淘汰",
+      "link_title": "Redis：过期与淘汰",
+      "primary": "缓存",
+      "secondary": "Redis",
+      "tertiaries": [
+        "过期与淘汰"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 34,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "缓存/Redis-持久化.md",
+      "title": "Redis：持久化",
+      "link_title": "Redis：持久化",
+      "primary": "缓存",
+      "secondary": "Redis",
+      "tertiaries": [
+        "持久化"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 26,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "缓存/Redis-分布式锁.md",
+      "title": "Redis：分布式锁",
+      "link_title": "Redis：分布式锁",
+      "primary": "缓存",
+      "secondary": "Redis",
+      "tertiaries": [
+        "分布式锁"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 76,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "缓存/Redis-Lua脚本与原子性.md",
+      "title": "Redis：Lua 脚本与原子性",
+      "link_title": "Redis：Lua 脚本与原子性",
+      "primary": "缓存",
+      "secondary": "Redis",
+      "tertiaries": [
+        "Lua 脚本与原子性"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 44,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "缓存/Redis-高可用与集群.md",
+      "title": "Redis：高可用与集群",
+      "link_title": "Redis：高可用与集群",
+      "primary": "缓存",
+      "secondary": "Redis",
+      "tertiaries": [
+        "高可用与集群"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 53,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "缓存/Redis-性能与运维.md",
+      "title": "Redis：性能与运维",
+      "link_title": "Redis：性能与运维",
+      "primary": "缓存",
+      "secondary": "Redis",
+      "tertiaries": [
+        "性能与运维"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 60,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "消息队列/基础-原理.md",
+      "title": "基础：原理",
+      "link_title": "基础：原理",
+      "primary": "消息队列",
+      "secondary": "基础",
+      "tertiaries": [
+        "原理"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 79,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "消息队列/可靠性-不丢不重与顺序.md",
+      "title": "可靠性：不丢不重与顺序",
+      "link_title": "可靠性：不丢不重与顺序",
+      "primary": "消息队列",
+      "secondary": "可靠性",
+      "tertiaries": [
+        "不丢不重与顺序"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 85,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "消息队列/Kafka-原理与使用.md",
+      "title": "Kafka：原理与使用",
+      "link_title": "Kafka：原理与使用",
+      "primary": "消息队列",
+      "secondary": "Kafka",
+      "tertiaries": [
+        "原理与使用"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 27,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "消息队列/RabbitMQ-原理与使用.md",
+      "title": "RabbitMQ：原理与使用",
+      "link_title": "RabbitMQ：原理与使用",
+      "primary": "消息队列",
+      "secondary": "RabbitMQ",
+      "tertiaries": [
+        "原理与使用"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 22,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "消息队列/RocketMQ-原理与使用.md",
+      "title": "RocketMQ：原理与使用",
+      "link_title": "RocketMQ：原理与使用",
+      "primary": "消息队列",
+      "secondary": "RocketMQ",
+      "tertiaries": [
+        "原理与使用"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 9,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "系统设计/架构-高并发与场景设计.md",
+      "title": "架构：高并发与场景设计",
+      "link_title": "架构：高并发与场景设计",
+      "primary": "系统设计",
+      "secondary": "架构",
+      "tertiaries": [
+        "高并发与场景设计"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 375,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "系统设计/分布式-理论与一致性.md",
+      "title": "分布式：理论与一致性",
+      "link_title": "分布式：理论与一致性",
+      "primary": "系统设计",
+      "secondary": "分布式",
+      "tertiaries": [
+        "理论与一致性"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 47,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "系统设计/分布式-限流与熔断.md",
+      "title": "分布式：限流与熔断",
+      "link_title": "分布式：限流与熔断",
+      "primary": "系统设计",
+      "secondary": "分布式",
+      "tertiaries": [
+        "限流与熔断"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 47,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "系统设计/分布式锁.md",
+      "title": "分布式：分布式锁",
+      "link_title": "分布式：分布式锁",
+      "primary": "系统设计",
+      "secondary": "分布式",
+      "tertiaries": [
+        "分布式锁"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 26,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "系统设计/分布式-唯一ID.md",
+      "title": "分布式：唯一 ID",
+      "link_title": "分布式：唯一 ID",
+      "primary": "系统设计",
+      "secondary": "分布式",
+      "tertiaries": [
+        "唯一 ID"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 12,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "系统设计/分布式-RPC与注册中心.md",
+      "title": "分布式：RPC 与注册中心",
+      "link_title": "分布式：RPC 与注册中心",
+      "primary": "系统设计",
+      "secondary": "分布式",
+      "tertiaries": [
+        "RPC 与注册中心"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 21,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "系统设计/微服务-服务治理.md",
+      "title": "微服务：服务治理",
+      "link_title": "微服务：服务治理",
+      "primary": "系统设计",
+      "secondary": "微服务",
+      "tertiaries": [
+        "服务治理"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 13,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "系统设计/负载均衡-策略与场景.md",
+      "title": "负载均衡：策略与场景",
+      "link_title": "负载均衡：策略与场景",
+      "primary": "系统设计",
+      "secondary": "负载均衡",
+      "tertiaries": [
+        "策略与场景"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 12,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "系统设计/网关-网关与反向代理.md",
+      "title": "网关：网关与反向代理",
+      "link_title": "网关：网关与反向代理",
+      "primary": "系统设计",
+      "secondary": "网关",
+      "tertiaries": [
+        "网关与反向代理"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 5,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "工程实践/构建-Maven与Gradle.md",
+      "title": "构建：Maven/Gradle",
+      "link_title": "构建：Maven/Gradle",
+      "primary": "工程实践",
+      "secondary": "构建",
+      "tertiaries": [
+        "Maven/Gradle"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 3,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "工程实践/工具-Git.md",
+      "title": "工具：Git",
+      "link_title": "工具：Git",
+      "primary": "工程实践",
+      "secondary": "工具",
+      "tertiaries": [
+        "Git"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 10,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "工程实践/质量-测试.md",
+      "title": "质量：测试",
+      "link_title": "质量：测试",
+      "primary": "工程实践",
+      "secondary": "质量",
+      "tertiaries": [
+        "测试"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 114,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "工程实践/部署-Docker与Kubernetes.md",
+      "title": "部署：Docker / Kubernetes",
+      "link_title": "部署：Docker / Kubernetes",
+      "primary": "工程实践",
+      "secondary": "部署",
+      "tertiaries": [
+        "Docker",
+        "Kubernetes"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 21,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "工程实践/前端-框架与部署.md",
+      "title": "前端：框架与部署",
+      "link_title": "前端：框架与部署",
+      "primary": "工程实践",
+      "secondary": "前端",
+      "tertiaries": [
+        "框架与部署"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 43,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "RAG/基础-原理与完整流程.md",
+      "title": "基础：原理与完整流程",
+      "link_title": "基础：原理与完整流程",
+      "primary": "RAG",
+      "secondary": "基础",
+      "tertiaries": [
+        "原理与流程",
+        "完整流程"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 73,
+      "high_frequency": 2,
+      "projects": 0
+    },
+    {
+      "path": "RAG/索引-切分与Embedding.md",
+      "title": "索引：切分与 Embedding",
+      "link_title": "索引：切分与 Embedding",
+      "primary": "RAG",
+      "secondary": "索引",
+      "tertiaries": [
+        "切分 Chunk",
+        "Embedding"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 97,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "RAG/检索-召回策略.md",
+      "title": "检索：召回策略",
+      "link_title": "检索：召回策略",
+      "primary": "RAG",
+      "secondary": "检索",
+      "tertiaries": [
+        "召回策略"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 93,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "RAG/检索-查询改写与扩展.md",
+      "title": "检索：查询改写与扩展",
+      "link_title": "检索：查询改写与扩展",
+      "primary": "RAG",
+      "secondary": "检索",
+      "tertiaries": [
+        "查询改写与扩展"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 28,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "RAG/检索-向量索引与ANN.md",
+      "title": "检索：向量索引与 ANN",
+      "link_title": "检索：向量索引与 ANN",
+      "primary": "RAG",
+      "secondary": "检索",
+      "tertiaries": [
+        "向量索引与 ANN"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 88,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "RAG/检索-多路融合RRF与MMR.md",
+      "title": "检索：多路融合 RRF/MMR",
+      "link_title": "检索：多路融合 RRF/MMR",
+      "primary": "RAG",
+      "secondary": "检索",
+      "tertiaries": [
+        "多路融合 RRF/MMR"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 20,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "RAG/检索-重排.md",
+      "title": "检索：重排",
+      "link_title": "检索：重排",
+      "primary": "RAG",
+      "secondary": "检索",
+      "tertiaries": [
+        "重排"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 18,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "RAG/优化-效果优化.md",
+      "title": "优化：效果优化",
+      "link_title": "优化：效果优化",
+      "primary": "RAG",
+      "secondary": "优化",
+      "tertiaries": [
+        "效果优化"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 38,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "RAG/评估-效果与排查.md",
+      "title": "评估：效果与排查",
+      "link_title": "评估：效果与排查",
+      "primary": "RAG",
+      "secondary": "评估",
+      "tertiaries": [
+        "RAG 效果评估",
+        "效果不佳排查"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 81,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "RAG/工程-系统实现.md",
+      "title": "工程：系统实现",
+      "link_title": "工程：系统实现",
+      "primary": "RAG",
+      "secondary": "工程",
+      "tertiaries": [
+        "系统实现"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 70,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "RAG/变体-多模态与GraphRAG.md",
+      "title": "变体：多模态与 GraphRAG",
+      "link_title": "变体：多模态与 GraphRAG",
+      "primary": "RAG",
+      "secondary": "变体",
+      "tertiaries": [
+        "多模态/多路 RAG",
+        "GraphRAG/知识图谱"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 48,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "Agent/基础-概念与组成.md",
+      "title": "基础：概念与组成",
+      "link_title": "基础：概念与组成",
+      "primary": "Agent",
+      "secondary": "基础",
+      "tertiaries": [
+        "概念与组成"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 111,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "Agent/执行机制-执行模式.md",
+      "title": "执行机制：执行模式",
+      "link_title": "执行机制：执行模式",
+      "primary": "Agent",
+      "secondary": "执行机制",
+      "tertiaries": [
+        "执行模式"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 14,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "Agent/执行机制-ReAct.md",
+      "title": "执行机制：ReAct",
+      "link_title": "执行机制：ReAct",
+      "primary": "Agent",
+      "secondary": "执行机制",
+      "tertiaries": [
+        "ReAct"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 30,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "Agent/执行机制-Plan-and-Execute.md",
+      "title": "执行机制：Plan-and-Execute",
+      "link_title": "执行机制：Plan-and-Execute",
+      "primary": "Agent",
+      "secondary": "执行机制",
+      "tertiaries": [
+        "Plan-and-Execute"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 9,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "Agent/执行机制-模式比较.md",
+      "title": "执行机制：模式比较",
+      "link_title": "执行机制：模式比较",
+      "primary": "Agent",
+      "secondary": "执行机制",
+      "tertiaries": [
+        "模式比较"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 51,
+      "high_frequency": 2,
+      "projects": 0
+    },
+    {
+      "path": "Agent/工程-架构与设计.md",
+      "title": "工程：架构与设计",
+      "link_title": "工程：架构与设计",
+      "primary": "Agent",
+      "secondary": "工程",
+      "tertiaries": [
+        "架构与设计"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 466,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "Agent/工程-沙箱与执行环境.md",
+      "title": "工程：沙箱与执行环境",
+      "link_title": "工程：沙箱与执行环境",
+      "primary": "Agent",
+      "secondary": "工程",
+      "tertiaries": [
+        "沙箱与执行环境"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 34,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "Agent/工程-性能与成本.md",
+      "title": "工程：性能与成本",
+      "link_title": "工程：性能与成本",
+      "primary": "Agent",
+      "secondary": "工程",
+      "tertiaries": [
+        "性能与成本"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 54,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "Agent/上下文-上下文管理.md",
+      "title": "上下文：上下文管理",
+      "link_title": "上下文：上下文管理",
+      "primary": "Agent",
+      "secondary": "上下文",
+      "tertiaries": [
+        "上下文管理"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 250,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "Agent/记忆-记忆系统.md",
+      "title": "记忆：记忆系统",
+      "link_title": "记忆：记忆系统",
+      "primary": "Agent",
+      "secondary": "记忆",
+      "tertiaries": [
+        "记忆系统"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 193,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "Agent/工具-工具调用.md",
+      "title": "工具：工具调用",
+      "link_title": "工具：工具调用",
+      "primary": "Agent",
+      "secondary": "工具",
+      "tertiaries": [
+        "工具调用"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 173,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "Agent/工具-Skill.md",
+      "title": "工具：Skill",
+      "link_title": "工具：Skill",
+      "primary": "Agent",
+      "secondary": "工具",
+      "tertiaries": [
+        "Skill"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 135,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "Agent/工具-MCP.md",
+      "title": "工具：MCP",
+      "link_title": "工具：MCP",
+      "primary": "Agent",
+      "secondary": "工具",
+      "tertiaries": [
+        "MCP"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 71,
+      "high_frequency": 3,
+      "projects": 0
+    },
+    {
+      "path": "Agent/规划-任务规划.md",
+      "title": "规划：任务规划",
+      "link_title": "规划：任务规划",
+      "primary": "Agent",
+      "secondary": "规划",
+      "tertiaries": [
+        "任务规划"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 31,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "Agent/意图-意图识别.md",
+      "title": "意图：意图识别",
+      "link_title": "意图：意图识别",
+      "primary": "Agent",
+      "secondary": "意图",
+      "tertiaries": [
+        "意图识别"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 34,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "Agent/多智能体-协作.md",
+      "title": "多智能体：协作",
+      "link_title": "多智能体：协作",
+      "primary": "Agent",
+      "secondary": "多智能体",
+      "tertiaries": [
+        "协作"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 160,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "Agent/应用-代码Agent.md",
+      "title": "应用：代码 Agent",
+      "link_title": "应用：代码 Agent",
+      "primary": "Agent",
+      "secondary": "应用",
+      "tertiaries": [
+        "代码 Agent"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 122,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "Agent/安全-幻觉与防护.md",
+      "title": "安全：幻觉与防护",
+      "link_title": "安全：幻觉与防护",
+      "primary": "Agent",
+      "secondary": "安全",
+      "tertiaries": [
+        "幻觉与防护"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 100,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "Agent/应用评估.md",
+      "title": "应用评估",
+      "link_title": "应用评估",
+      "primary": "Agent",
+      "secondary": "评估",
+      "tertiaries": [
+        "Agent/LLM 应用评估"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 311,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "Agent/框架-LangChain-LangGraph.md",
+      "title": "框架：LangChain / LangGraph",
+      "link_title": "框架：LangChain / LangGraph",
+      "primary": "Agent",
+      "secondary": "框架",
+      "tertiaries": [
+        "LangChain/LangGraph"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 79,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "Agent/Prompt-工程与缓存.md",
+      "title": "Prompt：工程与缓存",
+      "link_title": "Prompt：工程与缓存",
+      "primary": "Agent",
+      "secondary": "Prompt",
+      "tertiaries": [
+        "Prompt 工程",
+        "Prompt Cache"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 77,
+      "high_frequency": 1,
+      "projects": 0
+    },
+    {
+      "path": "Agent/数据构造.md",
+      "title": "数据构造",
+      "link_title": "数据构造",
+      "primary": "Agent",
+      "secondary": "数据",
+      "tertiaries": [
+        "数据构造"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 18,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "Agent/模型-微调.md",
+      "title": "模型：微调",
+      "link_title": "模型：微调",
+      "primary": "Agent",
+      "secondary": "模型",
+      "tertiaries": [
+        "微调"
+      ],
+      "kind": "topic",
+      "project_type": null,
+      "questions": 12,
+      "high_frequency": 0,
+      "projects": 0
+    },
+    {
+      "path": "项目/Coding-Agent与代码智能体.md",
+      "title": "项目：Coding Agent 与代码智能体",
+      "link_title": "Coding Agent 与代码智能体",
+      "primary": "项目",
+      "secondary": "通用",
+      "tertiaries": [],
+      "kind": "project",
+      "project_type": "Coding Agent 与代码智能体",
+      "questions": 22,
+      "high_frequency": 0,
+      "projects": 14
+    },
+    {
+      "path": "项目/Agent平台与多智能体.md",
+      "title": "项目：Agent 平台与多智能体",
+      "link_title": "Agent 平台与多智能体",
+      "primary": "项目",
+      "secondary": "通用",
+      "tertiaries": [],
+      "kind": "project",
+      "project_type": "Agent 平台与多智能体",
+      "questions": 58,
+      "high_frequency": 0,
+      "projects": 33
+    },
+    {
+      "path": "项目/Agent应用与大模型项目.md",
+      "title": "项目：Agent 应用与大模型项目",
+      "link_title": "Agent 应用与大模型项目",
+      "primary": "项目",
+      "secondary": "通用",
+      "tertiaries": [],
+      "kind": "project",
+      "project_type": "Agent 应用与大模型项目",
+      "questions": 68,
+      "high_frequency": 0,
+      "projects": 44
+    },
+    {
+      "path": "项目/RAG与知识库.md",
+      "title": "项目：RAG 与知识库",
+      "link_title": "RAG 与知识库",
+      "primary": "项目",
+      "secondary": "通用",
+      "tertiaries": [],
+      "kind": "project",
+      "project_type": "RAG 与知识库",
+      "questions": 14,
+      "high_frequency": 0,
+      "projects": 9
+    },
+    {
+      "path": "项目/电商营销与支付.md",
+      "title": "项目：电商、营销与支付",
+      "link_title": "电商、营销与支付",
+      "primary": "项目",
+      "secondary": "通用",
+      "tertiaries": [],
+      "kind": "project",
+      "project_type": "电商、营销与支付",
+      "questions": 62,
+      "high_frequency": 0,
+      "projects": 30
+    },
+    {
+      "path": "项目/IM客服与社交.md",
+      "title": "项目：IM、客服与社交",
+      "link_title": "IM、客服与社交",
+      "primary": "项目",
+      "secondary": "通用",
+      "tertiaries": [],
+      "kind": "project",
+      "project_type": "IM、客服与社交",
+      "questions": 15,
+      "high_frequency": 0,
+      "projects": 5
+    },
+    {
+      "path": "项目/高并发分布式与基础架构.md",
+      "title": "项目：高并发、分布式与基础架构",
+      "link_title": "高并发、分布式与基础架构",
+      "primary": "项目",
+      "secondary": "通用",
+      "tertiaries": [],
+      "kind": "project",
+      "project_type": "高并发、分布式与基础架构",
+      "questions": 38,
+      "high_frequency": 0,
+      "projects": 21
+    },
+    {
+      "path": "项目/业务平台与全栈系统.md",
+      "title": "项目：业务平台与全栈系统",
+      "link_title": "业务平台与全栈系统",
+      "primary": "项目",
+      "secondary": "通用",
+      "tertiaries": [],
+      "kind": "project",
+      "project_type": "业务平台与全栈系统",
+      "questions": 20,
+      "high_frequency": 0,
+      "projects": 11
+    },
+    {
+      "path": "项目/算法数据与科研.md",
+      "title": "项目：算法、数据与科研",
+      "link_title": "算法、数据与科研",
+      "primary": "项目",
+      "secondary": "通用",
+      "tertiaries": [],
+      "kind": "project",
+      "project_type": "算法、数据与科研",
+      "questions": 34,
+      "high_frequency": 0,
+      "projects": 18
+    },
+    {
+      "path": "项目/其他与背景未注明项目.md",
+      "title": "项目：其他与背景未注明项目",
+      "link_title": "其他与背景未注明项目",
+      "primary": "项目",
+      "secondary": "通用",
+      "tertiaries": [],
+      "kind": "project",
+      "project_type": "其他与背景未注明项目",
+      "questions": 72,
+      "high_frequency": 0,
+      "projects": 47
+    },
+    {
+      "path": "项目/通用项目与研发流程.md",
+      "title": "项目：通用项目与研发流程",
+      "link_title": "通用项目与研发流程",
+      "primary": "项目",
+      "secondary": "通用",
+      "tertiaries": [],
+      "kind": "project",
+      "project_type": "通用项目与研发流程",
+      "questions": 19,
+      "high_frequency": 0,
+      "projects": 0
+    }
+  ],
+  "input_hashes": {
+    "output/question_bank.json": {
+      "sha256": "d442b5b86b0cab682a3293dfbed84ebea5d8deb05fcbf79046dedd2faddd61f1",
+      "bytes": 3731109
+    },
+    "output/source_mapping.jsonl": {
+      "sha256": "0a5c9a738559083aeb23f10b510fd914db49340d31d5a0e630fe14c92a638110",
+      "bytes": 4715374
+    },
+    "data/prepared/projects.jsonl": {
+      "sha256": "fc813dd7c9ee1838ad6225879858d3c62f9cd027817976437467dd3df311e5ee",
+      "bytes": 271650
+    }
+  }
+}
